@@ -1,6 +1,6 @@
 {
   "base": {
-    "key": "14edaa4d10660c1f0a66c0f85961cd62",
+    "key": "a02399120a1c04a78ffb2c830c77f35a",
     "own_screens": false,
     "summary": "GPS location tracker & parental control app. Track & find my family location",
     "title": "Findmykids: Location tracker",
@@ -23,9 +23,9 @@
       "currency": "ARS",
       "iap": "ARS 358.80 - ARS 1,489,999.99 per item",
       "max_local": 1489999.99,
-      "max_usd": 945.46,
+      "max_usd": 930.74,
       "min_local": 358.8,
-      "min_usd": 0.23
+      "min_usd": 0.22
     },
     "at": {
       "available": true,
@@ -33,7 +33,7 @@
       "currency": "EUR",
       "iap": "€ 0,29 - € 719,99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -43,7 +43,7 @@
       "currency": "AUD",
       "iap": "$0.39 - $1,150.99 per item",
       "max_local": 1150.99,
-      "max_usd": 763.76,
+      "max_usd": 764.89,
       "min_local": 0.39,
       "min_usd": 0.26
     },
@@ -53,7 +53,7 @@
       "currency": "BDT",
       "iap": "BDT 20.00 - BDT 83,900.00 per item",
       "max_local": 83900.0,
-      "max_usd": 674.3,
+      "max_usd": 671.03,
       "min_local": 20.0,
       "min_usd": 0.16
     },
@@ -63,7 +63,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -73,7 +73,7 @@
       "currency": "EUR",
       "iap": "€0.25 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.25,
       "min_usd": 0.27
     },
@@ -83,9 +83,9 @@
       "currency": "BRL",
       "iap": "R$1.19 - R$2,790.90 per item",
       "max_local": 2790.9,
-      "max_usd": 469.43,
+      "max_usd": 503.52,
       "min_local": 1.19,
-      "min_usd": 0.2
+      "min_usd": 0.21
     },
     "ca": {
       "available": true,
@@ -93,7 +93,7 @@
       "currency": "CAD",
       "iap": "$0.29 - $911.76 per item",
       "max_local": 911.76,
-      "max_usd": 636.15,
+      "max_usd": 639.8,
       "min_local": 0.29,
       "min_usd": 0.2
     },
@@ -103,7 +103,7 @@
       "currency": "CHF",
       "iap": "CHF 0.20 - CHF 575.99 per item",
       "max_local": 575.99,
-      "max_usd": 685.36,
+      "max_usd": 688.55,
       "min_local": 0.2,
       "min_usd": 0.24
     },
@@ -113,9 +113,9 @@
       "currency": "CLP",
       "iap": "CLP 240 - CLP 719,000 per item",
       "max_local": 719000.0,
-      "max_usd": 707.27,
+      "max_usd": 692.76,
       "min_local": 240.0,
-      "min_usd": 0.24
+      "min_usd": 0.23
     },
     "co": {
       "available": true,
@@ -123,9 +123,9 @@
       "currency": "COP",
       "iap": "COP 1,000 - COP 2,850,000 per item",
       "max_local": 2850000.0,
-      "max_usd": 829.11,
+      "max_usd": 809.56,
       "min_local": 1000.0,
-      "min_usd": 0.29
+      "min_usd": 0.28
     },
     "cz": {
       "available": true,
@@ -133,7 +133,7 @@
       "currency": "CZK",
       "iap": "6,99 CZK - 18 900,99 CZK if billed through Play",
       "max_local": 18900.99,
-      "max_usd": 848.22,
+      "max_usd": 846.79,
       "min_local": 6.99,
       "min_usd": 0.31
     },
@@ -143,7 +143,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -153,7 +153,7 @@
       "currency": "DKK",
       "iap": "2,00 kr. - 5.750,00 kr. if billed through Play",
       "max_local": 5750.0,
-      "max_usd": 844.74,
+      "max_usd": 842.76,
       "min_local": 2.0,
       "min_usd": 0.29
     },
@@ -163,7 +163,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -173,7 +173,7 @@
       "currency": "EGP",
       "iap": "EGP 4.39 - EGP 48,999.99 per item",
       "max_local": 48999.99,
-      "max_usd": 904.62,
+      "max_usd": 896.02,
       "min_local": 4.39,
       "min_usd": 0.08
     },
@@ -183,7 +183,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -193,7 +193,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -203,7 +203,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -213,7 +213,7 @@
       "currency": "GBP",
       "iap": "£0.19 - £649.99 if billed through Play",
       "max_local": 649.99,
-      "max_usd": 851.24,
+      "max_usd": 851.39,
       "min_local": 0.19,
       "min_usd": 0.25
     },
@@ -223,7 +223,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -233,7 +233,7 @@
       "currency": "HKD",
       "iap": "HK$1.81 - HK$5,290.99 per item",
       "max_local": 5290.99,
-      "max_usd": 674.96,
+      "max_usd": 675.86,
       "min_local": 1.81,
       "min_usd": 0.23
     },
@@ -243,7 +243,7 @@
       "currency": "EUR",
       "iap": "€0.27 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.27,
       "min_usd": 0.3
     },
@@ -253,7 +253,7 @@
       "currency": "HUF",
       "iap": "99 HUF - 309 000 HUF if billed through Play",
       "max_local": 309000.0,
-      "max_usd": 908.74,
+      "max_usd": 913.42,
       "min_local": 99.0,
       "min_usd": 0.29
     },
@@ -263,7 +263,7 @@
       "currency": "IDR",
       "iap": "Rp 3.400 - Rp 9.990.000 per item",
       "max_local": 9990000.0,
-      "max_usd": 546.62,
+      "max_usd": 544.65,
       "min_local": 3400.0,
       "min_usd": 0.19
     },
@@ -273,7 +273,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -283,7 +283,7 @@
       "currency": "ILS",
       "iap": "₪0.80 - ₪2,650.90 per item",
       "max_local": 2650.9,
-      "max_usd": 790.85,
+      "max_usd": 800.16,
       "min_local": 0.8,
       "min_usd": 0.24
     },
@@ -293,7 +293,7 @@
       "currency": "INR",
       "iap": "₹10.00 - ₹64,500.00 per item",
       "max_local": 64500.0,
-      "max_usd": 695.39,
+      "max_usd": 692.4,
       "min_local": 10.0,
       "min_usd": 0.11
     },
@@ -303,7 +303,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -313,7 +313,7 @@
       "currency": "JPY",
       "iap": "¥30 - ¥99,800 per item",
       "max_local": 99800.0,
-      "max_usd": 628.85,
+      "max_usd": 625.54,
       "min_local": 30.0,
       "min_usd": 0.19
     },
@@ -323,7 +323,7 @@
       "currency": "KES",
       "iap": "Ksh 32.09 - Ksh 119,000.00 per item",
       "max_local": 119000.0,
-      "max_usd": 915.98,
+      "max_usd": 913.78,
       "min_local": 32.09,
       "min_usd": 0.25
     },
@@ -333,7 +333,7 @@
       "currency": "KRW",
       "iap": "₩300 - ₩600,000 per item",
       "max_local": 600000.0,
-      "max_usd": 446.56,
+      "max_usd": 449.68,
       "min_local": 300.0,
       "min_usd": 0.22
     },
@@ -343,7 +343,7 @@
       "currency": "KZT",
       "iap": "KZT 120.00 - KZT 349,000.00 per item",
       "max_local": 349000.0,
-      "max_usd": 765.86,
+      "max_usd": 761.77,
       "min_local": 120.0,
       "min_usd": 0.26
     },
@@ -353,7 +353,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -363,7 +363,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -373,7 +373,7 @@
       "currency": "MAD",
       "iap": "MAD 2.89 - MAD 8,150.99 per item",
       "max_local": 8150.99,
-      "max_usd": 817.52,
+      "max_usd": 811.78,
       "min_local": 2.89,
       "min_usd": 0.29
     },
@@ -383,9 +383,9 @@
       "currency": "MXN",
       "iap": "MX$4.99 - MX$13,900.00 per item",
       "max_local": 13900.0,
-      "max_usd": 727.24,
+      "max_usd": 707.95,
       "min_local": 4.99,
-      "min_usd": 0.26
+      "min_usd": 0.25
     },
     "my": {
       "available": true,
@@ -393,7 +393,7 @@
       "currency": "MYR",
       "iap": "RM 0.99 - RM 3,190.99 per item",
       "max_local": 3190.99,
-      "max_usd": 775.95,
+      "max_usd": 774.09,
       "min_local": 0.99,
       "min_usd": 0.24
     },
@@ -403,7 +403,7 @@
       "currency": "NGN",
       "iap": "₦99.00 - ₦769,000.00 per item",
       "max_local": 769000.0,
-      "max_usd": 562.28,
+      "max_usd": 565.48,
       "min_local": 99.0,
       "min_usd": 0.07
     },
@@ -413,7 +413,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -423,7 +423,7 @@
       "currency": "NOK",
       "iap": "3,00 kr - 9 090,00 kr if billed through Play",
       "max_local": 9090.0,
-      "max_usd": 932.2,
+      "max_usd": 927.48,
       "min_local": 3.0,
       "min_usd": 0.31
     },
@@ -433,7 +433,7 @@
       "currency": "NZD",
       "iap": "$0.39 - $1,350.99 per item",
       "max_local": 1350.99,
-      "max_usd": 739.5,
+      "max_usd": 738.22,
       "min_local": 0.39,
       "min_usd": 0.21
     },
@@ -443,7 +443,7 @@
       "currency": "PEN",
       "iap": "PEN 0.89 - PEN 3,451.49 per item",
       "max_local": 3451.49,
-      "max_usd": 1002.59,
+      "max_usd": 994.63,
       "min_local": 0.89,
       "min_usd": 0.26
     },
@@ -453,7 +453,7 @@
       "currency": "PHP",
       "iap": "₱13.00 - ₱36,900.00 per item",
       "max_local": 36900.0,
-      "max_usd": 577.39,
+      "max_usd": 578.35,
       "min_local": 13.0,
       "min_usd": 0.2
     },
@@ -463,7 +463,7 @@
       "currency": "PKR",
       "iap": "Rs 49.00 - Rs 185,000.00 per item",
       "max_local": 185000.0,
-      "max_usd": 668.97,
+      "max_usd": 669.1,
       "min_local": 49.0,
       "min_usd": 0.18
     },
@@ -473,7 +473,7 @@
       "currency": "PLN",
       "iap": "1,29 PLN - 3.350,99 PLN if billed through Play",
       "max_local": 3350.99,
-      "max_usd": 824.51,
+      "max_usd": 820.38,
       "min_local": 1.29,
       "min_usd": 0.32
     },
@@ -483,7 +483,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -503,7 +503,7 @@
       "currency": "RON",
       "iap": "1,29 RON - 3.690,99 RON if billed through Play",
       "max_local": 3690.99,
-      "max_usd": 757.85,
+      "max_usd": 756.97,
       "min_local": 1.29,
       "min_usd": 0.26
     },
@@ -513,7 +513,7 @@
       "currency": "RSD",
       "iap": "RSD 49.00 - RSD 105,000.00 per item",
       "max_local": 105000.0,
-      "max_usd": 980.32,
+      "max_usd": 978.17,
       "min_local": 49.0,
       "min_usd": 0.46
     },
@@ -533,7 +533,7 @@
       "currency": "SEK",
       "iap": "3,00 kr - 8 850,00 kr if billed through Play",
       "max_local": 8850.0,
-      "max_usd": 865.85,
+      "max_usd": 862.43,
       "min_local": 3.0,
       "min_usd": 0.29
     },
@@ -543,7 +543,7 @@
       "currency": "SGD",
       "iap": "$0.48 - $1,281.49 per item",
       "max_local": 1281.49,
-      "max_usd": 994.11,
+      "max_usd": 992.9,
       "min_local": 0.48,
       "min_usd": 0.37
     },
@@ -553,7 +553,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -563,7 +563,7 @@
       "currency": "EUR",
       "iap": "€0.29 - €719.99 if billed through Play",
       "max_local": 719.99,
-      "max_usd": 790.21,
+      "max_usd": 787.46,
       "min_local": 0.29,
       "min_usd": 0.32
     },
@@ -573,7 +573,7 @@
       "currency": "THB",
       "iap": "THB 9.00 - THB 33,900.00 per item",
       "max_local": 33900.0,
-      "max_usd": 998.72,
+      "max_usd": 999.38,
       "min_local": 9.0,
       "min_usd": 0.27
     },
@@ -583,7 +583,7 @@
       "currency": "TRY",
       "iap": "TRY 1.79 - TRY 24,900.00 per item",
       "max_local": 24900.0,
-      "max_usd": 492.25,
+      "max_usd": 490.21,
       "min_local": 1.79,
       "min_usd": 0.04
     },
@@ -593,7 +593,7 @@
       "currency": "TWD",
       "iap": "NT$7.35 - NT$32,500.00 per item",
       "max_local": 32500.0,
-      "max_usd": 985.8,
+      "max_usd": 985.9,
       "min_local": 7.35,
       "min_usd": 0.22
     },
@@ -603,7 +603,7 @@
       "currency": "UAH",
       "iap": "5,00 UAH - 23 900,00 UAH per item",
       "max_local": 23900.0,
-      "max_usd": 531.67,
+      "max_usd": 530.73,
       "min_local": 5.0,
       "min_usd": 0.11
     },
@@ -623,7 +623,7 @@
       "currency": "VND",
       "iap": "₫5,500 - ₫24,900,000 per item",
       "max_local": 24900000.0,
-      "max_usd": 965.89,
+      "max_usd": 964.04,
       "min_local": 5500.0,
       "min_usd": 0.21
     },
@@ -633,12 +633,12 @@
       "currency": "ZAR",
       "iap": "R 4,49 - R 16 667,49 per item",
       "max_local": 16667.49,
-      "max_usd": 951.7,
+      "max_usd": 959.72,
       "min_local": 4.49,
       "min_usd": 0.26
     }
   },
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "errors": [],
   "first_seen": {
     "countries": {
@@ -867,44 +867,44 @@
   ],
   "listings": {
     "af": {
-      "key": "3a45948413ecfe995f905d17d592fab7",
+      "key": "10307f5e8dfde04204cc34f045601c37",
       "own_screens": false,
       "summary": "GPS-liggingopsporing en ouerlike beheer-app. Spoor op en vind my gesin se ligging.",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "am": {
-      "key": "b3854ee98dd8adaeb4b0980696d777de",
+      "key": "0256ab73ece2571e7fbb51253a0c47d8",
       "own_screens": false,
       "summary": "የጂፒኤስ አካባቢ መከታተያ እና የወላጅ ቁጥጥር መተግበሪያ። የቤተሰቤን አካባቢ ይከታተሉ እና ያግኙ",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "ar": {
-      "key": "f1a818c792a96dad05f7a754266efc7d",
+      "key": "ae9a028501807510f078bad8115a5adf",
       "own_screens": true,
       "summary": "Find my kids - تطبيق للاتصال بطفلك وتعقب حركته باستخدام هاتفه وساعة تتبعه \"GPS\"",
       "title": "Find my kids تتبع موقع أطفالك",
       "v": 2
     },
     "az": {
-      "key": "590a66cb9374255b38ad8351c21f8e1f",
+      "key": "b5a7873974b5bb12473a29c3e4c0cb69",
       "own_screens": true,
       "summary": "Ailə izləyicisi - Uşaq GPS saatı & telefon lokator. Ətrafdakı səslər",
-      "title": "Find my kids:Uşağın İzləyicisi",
+      "title": "Findmykids: Uşağın İzləyicisi",
       "v": 2
     },
     "be": {
-      "key": "ad1ae6e92c9a0af191a49535e6392d91",
+      "key": "e42d8b179c9b118cb2b413357cf1f93a",
       "own_screens": true,
-      "summary": "Выбар рэдактара! Месцазнаходжання дзiцяцi, гук вакол тэлефона i gps гадзiннiка",
-      "title": "Find my kids: семейный локатор",
+      "summary": "Месцазнаходжанне дзіцяці, гук вакол тэлефона і GPS-гадзінніка",
+      "title": "Find my kids: сямейны лакатар",
       "v": 2
     },
     "bg": {
-      "key": "9cb74a2b92e49117d05443240bfdbf9f",
+      "key": "6b34638d1eb68c8ed49a60301bdef52d",
       "own_screens": true,
-      "summary": "GPS тракер за детска безопасност. Местоположение на детето и звуците около него",
+      "summary": "GPS тракер и родителски контрол: проследяване на местоположението на детето",
       "title": "Find my kids: GPS координати",
       "v": 2
     },
@@ -916,100 +916,100 @@
       "v": 2
     },
     "ca": {
-      "key": "a8397e94bcca6075432c7c8f6eb7f522",
+      "key": "8a330c3d1bbbacc57177d418f02d6f40",
       "own_screens": true,
       "summary": "Rastrejador de nens per rellotge GPS o telèfon. Control parental. So al voltant",
       "title": "Findmykids: Rastrejador mòbil",
       "v": 2
     },
     "cs": {
-      "key": "367b17465006747a725674192ac7183e",
+      "key": "c64c62c73ced2acb0bfbfc2c38115d92",
       "own_screens": true,
-      "summary": "Rodinný lokátor－sledování telefonu a urceni polohy. Lokátor telefonu－gps poloha.",
+      "summary": "Rodinný lokátor: sledování telefonu a určení polohy. Rodičovská kontrola a GPS",
       "title": "Find my kids: Sledování Polohy",
       "v": 2
     },
     "da": {
-      "key": "776f683d1357c038601eef987bb06d26",
+      "key": "af2874e7f8d990864c103e3cdfe4bc43",
       "own_screens": true,
-      "summary": "Familie-tracker: GPS til børneur og telefonsporing. Lokalisering. Lyt med.",
+      "summary": "Familie-tracker: GPS til børneur og telefonsporing. Lokalisering. Omgivelseslyd.",
       "title": "Findmykids: Skole GPS sporing",
       "v": 2
     },
     "de": {
-      "key": "6463ce12c38b18c07a4e748a9bc58bb1",
+      "key": "9ac730da226f33f58c17bd5a2c479eae",
       "own_screens": true,
-      "summary": "Kind orten per GPS: Live-Standort sehen und mit der Familie verbunden bleiben",
-      "title": "Findmykids: Kind orten",
+      "summary": "Kindersicherung und Live-Standort des Kindes: Standort in der Familie teilen",
+      "title": "Findmykids: Kind orten per GPS",
       "v": 2
     },
     "el": {
-      "key": "06bf96ce2389f32a67432e5459ef7761",
+      "key": "b3822e0fd55f30d4e7930273066ca65d",
       "own_screens": true,
-      "summary": "Ιχνηλάτης οικογένειας - Ρολόι-GPS & εντοπισμός κινητού. Ήχος περιβάλλοντος",
+      "summary": "Ιχνηλάτης οικογένειας - Ρολόι-GPS & εντοπισμός κινητού. Γονικός έλεγχος",
       "title": "Find my kids: GPS ιχνηλάτης",
       "v": 2
     },
     "en-AU": {
-      "key": "4ce04195c035f0992abab1c916e1a7f7",
+      "key": "7bb632bc19abe6745925a219226c9b03",
       "own_screens": false,
-      "summary": "Parental control app lock & GPS family locarion tracker. Track & app blocker",
+      "summary": "Parental control app lock & GPS family location tracker. Track & app blocker",
       "title": "Find my kids: GPS tracking app",
       "v": 2
     },
     "en-GB": {
-      "key": "029ad51213dc0f3014b1e9a4e2cca3a0",
+      "key": "fc3097328b8d2bffb9e1bc527a6acd80",
       "own_screens": false,
-      "summary": "Get alerts. GPS tracker for kids & families. Find live location & stay connected",
+      "summary": "GPS tracker & parental control for kids and families. Live location and alerts",
       "title": "Findmykids: GPS Tracker app",
       "v": 2
     },
     "en-IN": {
-      "key": "9ca32f11749ba4d8b37517340c84a86d",
+      "key": "ca0539a786fe6f390afd93e46442b2e1",
       "own_screens": false,
       "summary": "GPS location mobile tracker: Share location with family, see kid's live location",
       "title": "Find my kids: Share Location",
       "v": 2
     },
     "es": {
-      "key": "6554ec8e9c0fd5a5adeecc12b5c81974",
+      "key": "81110c8560b3df1b66cf9703e6c25ce7",
       "own_screens": true,
-      "summary": "GPS localizador familiar y rastreo app. Control parental y app lock",
+      "summary": "GPS localizador familiar y rastreo de ubicación. Control parental y app lock",
       "title": "Find my kids: GPS Tracker",
       "v": 2
     },
     "es-419": {
-      "key": "566f466c5ab9ab1cc81df25d2badbdfc",
+      "key": "43121e52e3155581cf8c6794e85c3a2d",
       "own_screens": true,
-      "summary": "GPS localizador familiar y rastreo app. Control parental y app lock",
+      "summary": "Ubicación en tiempo real: rastreador de celular, localizador y control parental",
       "title": "Find my kids: GPS Tracker",
       "v": 2
     },
     "et": {
-      "key": "caee28ef2ac3cbcc964004f4e5d3da47",
+      "key": "afa118c6c6ca4e8c6fd2e2f24814b42e",
       "own_screens": true,
-      "summary": "Pere jälgija -Lapse GPS-kell & telefoni lokaator. Online asukoht. Ümbruse heli",
+      "summary": "Pere jälgija - lapse GPS-kell & telefoni lokaator. Online asukoht. Ümbruse heli",
       "title": "Find my kids: GPS Jälgija",
       "v": 2
     },
     "eu": {
-      "key": "e303b1c6694fe3e2cd4adc66dd82a980",
+      "key": "722e2fa3637c25564aa2a966e02f894f",
       "own_screens": false,
       "summary": "GPS kokapenaren jarraitzailea eta gurasoen kontrolerako aplikazioa. Jarraitu eta aurkitu nire familiaren kokapena",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "fa": {
-      "key": "c027369836f50371c89faaf731106429",
+      "key": "bb6f9952da36f2e5589d87f922fb45ee",
       "own_screens": true,
       "summary": "Family tracker - ساعت مکان یاب کودکان و ردیاب تلفن.",
       "title": "Find my kids: ساعت مکان کودک",
       "v": 2
     },
     "fi": {
-      "key": "6a0591e4a7bc665af1f219985b47be01",
+      "key": "2a18543f22d8682b75ac11628fc97be9",
       "own_screens": true,
-      "summary": "Perheen seuranta・Lapsen GPS-kellon・puhelimen paikannin. Sijainti. Äänitallenteet",
+      "summary": "Perheen seuranta: lapsen GPS-kellon ja puhelimen paikannin. Sijainti",
       "title": "Findmykids: GPS koululaisille",
       "v": 2
     },
@@ -1021,385 +1021,385 @@
       "v": 2
     },
     "fr": {
-      "key": "8e58926d3b276615fff6b34888830776",
+      "key": "a7ec0dcbdb525ea89c26182e90f1e150",
       "own_screens": true,
-      "summary": "Localisez votre enfant par GPS en temps réel et restez connecté, partout, 24/7.",
+      "summary": "Tracker GPS et contrôle parental : localisation de votre enfant en temps réel",
       "title": "Findmykids: Localiser enfant",
       "v": 2
     },
     "fr-CA": {
-      "key": "925f2f61af1c0f708648f2c9f9613148",
+      "key": "73c021fb4501c7a7faaf2200b3e53645",
       "own_screens": true,
-      "summary": "Tracker familial - Localisateur de montres GPS et de téléphones pour enfants.",
+      "summary": "Localisation familiale par GPS : localisateur de téléphone et montre d'enfant",
       "title": "Find my kids: Tracker GPS",
       "v": 2
     },
     "gl": {
-      "key": "20e2a5a19f02743a48a02857928d835b",
+      "key": "11cfb820544df2123c7123e11ea97c20",
       "own_screens": false,
       "summary": "Rastreador de localización GPS e aplicación de control parental. Rastrexa e atopa a localización da miña familia",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "gu": {
-      "key": "bd824d3cdbc9c5509be6fcde5eacc3ed",
+      "key": "3961adb0985bd83c98c3b1b35a106095",
       "own_screens": true,
-      "summary": "બાળકોની માટે GPS-ઘડિયાળ અને ફોન લોકેટર. ઑનલાઇન લોકેશન. ચારે તરફનો અવાજ.",
+      "summary": "બાળકો માટે GPS-ઘડિયાળ અને ફોન લોકેટર. ઑનલાઇન લોકેશન. ચારે તરફનો અવાજ.",
       "title": "Findmykids: ફેમિલી લોકેટર",
       "v": 2
     },
     "hi": {
-      "key": "9319a01e6f76d261646caef4e366d0e0",
+      "key": "4b29956bc42b70c069395ac20319ac26",
       "own_screens": true,
       "summary": "किड्स जीपीएस-वॉच और फोन लोकेटर। ऑनलाइन लोकेशन। साउंड अराउंड",
       "title": "Findmykids: फेमिली लोकेटर",
       "v": 2
     },
     "hr": {
-      "key": "ffad63cec6c33fb5e3970ee205f04ea6",
+      "key": "b62c9081aa3f07e998b525874e9b0c18",
       "own_screens": true,
       "summary": "Obiteljski lokator — Dječji GPS sat & Lokator za Mobitel. Zvuk okolo",
       "title": "Find my kids: Dječji GPS sat",
       "v": 2
     },
     "hu": {
-      "key": "805b8e8de458535ef3351feca0ab0386",
+      "key": "a22fcf6da08bc30095c7257762b38d9b",
       "own_screens": true,
       "summary": "Gyermekfelügyelet: Nyomkövető alkalmazás és lokátor. Követés az egész családnak.",
       "title": "Find my kids: GPS nyomkövető",
       "v": 2
     },
     "hy": {
-      "key": "e269654381b09afedf1f1ad45c81f909",
+      "key": "7d5885f5a17f5577c46279dd8aa82ce4",
       "own_screens": true,
       "summary": "Երեխաների հեռախոսի հետևիչ և ընտանեկան GPS տեղորոշում",
       "title": "Find my kids: GPS հետևիչ",
       "v": 2
     },
     "id": {
-      "key": "485dea467326aefb3f5bd4a8b818cefc",
+      "key": "a5c960155a35203f6c89b68b25c7f7cb",
       "own_screens": true,
       "summary": "Aplikasi lacak nomor HP dan lokasi anak. Cari lokasi no HP anak secara akurat.",
       "title": "Find my kids: Pelacak No HP",
       "v": 2
     },
     "is": {
-      "key": "52ba2a2fcec6807fea8aae277bee3af2",
+      "key": "03c1f0ac1eb5acaab01e9062290dbcea",
       "own_screens": false,
       "summary": "GPS staðsetningarmæling og foreldraeftirlitsforrit. Fylgstu með og finndu staðsetningu fjölskyldu minnar.",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "it": {
-      "key": "68f7e6d8fce8638b05b8a57581c4a340",
+      "key": "923a0863622a68e2630c9a18ad491d6e",
       "own_screens": true,
-      "summary": "Trova il mio telefono e dispositivo, localizzatore famiglia, posizione cellulare",
+      "summary": "Localizzatore GPS per figli e famiglia: posizione cellulare e controllo genitori",
       "title": "Find my kids: gps tracker",
       "v": 2
     },
     "iw": {
-      "key": "6d857464e873a87db4c1e20256f0d01f",
+      "key": "4bbceb6d96f4187283b26c70c4ce9628",
       "own_screens": true,
-      "summary": "Find my kids - בקרת הורים לילדים & מאתר מיקום נייד.מצא מכשיר - איתור טלפון.",
+      "summary": "בקרת הורים לילדים & מאתר מיקום נייד: מעקב אחר מיקום, מצא מכשיר, איתור טלפון",
       "title": "Find my kids: מאתר מיקום נייד",
       "v": 2
     },
     "ja": {
-      "key": "61cd9ab5e99d01d08f2257e09ba9a4d2",
+      "key": "b5fadb7eb1ef0a7a1d4cf4de5ec1d588",
       "own_screens": true,
       "summary": "携帯を探す 位置情報アプリで子供の居場所を見守り 位置ナビと端末を探すアプリ",
       "title": "Find my kids: 居場所と追跡アプリ",
       "v": 2
     },
     "ka": {
-      "key": "ffebfdc570b27c9d8ad837fb2ef79976",
+      "key": "3e42e78b14f332349114f1e3d870e40a",
       "own_screens": true,
-      "summary": "რედაქტორის არჩევანი! ბავშვის GPS ტრეკერი. მოძებნა რუკაზე ონლაინ. ხმა ირგვლივ.",
+      "summary": "ბავშვის GPS ტრეკერი. მოძებნა რუკაზე ონლაინ. ხმა ირგვლივ.",
       "title": "Find my kids: GPS-სთ ტრეკერი",
       "v": 2
     },
     "kk": {
-      "key": "8537f2ba00898fad64c0b0805f36e74a",
+      "key": "4f88d981d6b6dbfa0e90e3d3d355573d",
       "own_screens": true,
-      "summary": "GPS семейный локатор: дети под контролем! Геолокатор и родительский контроль",
-      "title": "Find my kids: Род контроль",
+      "summary": "Отбасылық GPS-локатор және трекер: баланың қазір қайда екенін картадан көріңіз",
+      "title": "Find my kids: ата-ана бақылауы",
       "v": 2
     },
     "km": {
-      "key": "a61a47a8f52bbc2ebb82b864fe80c6a7",
+      "key": "c4b0c6f49fecb34315985f7d3c379e04",
       "own_screens": false,
       "summary": "កម្មវិធីតាមដានទីតាំង GPS និងកម្មវិធីគ្រប់គ្រងដោយឪពុកម្តាយ។ តាមដាន និងស្វែងរកទីតាំងគ្រួសាររបស់ខ្ញុំ",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "kn": {
-      "key": "7392f21ed2e562c9d291a0c84b5d67ff",
+      "key": "50f580d7814e44c4fc6c8799ad4e721e",
       "own_screens": false,
       "summary": "ಮಕ್ಕಳ ಜಿಪಿಎಸ್ ಗಡಿಯಾರ ಮತ್ತು ಫೋನ್ ಲೊಕೇಟರ್. ಆನ್‌ಲೈನ್ ಸ್ಥಳ. ಸುತ್ತಮುತ್ತಲಿನ ಧ್ವನಿ ಕೇಳಿ",
       "title": "Findmykids: ಫ್ಯಾಮಿಲಿ ಲೊಕೇಟರ್",
       "v": 2
     },
     "ko": {
-      "key": "f87045d6b545312571206f2a0607272d",
+      "key": "a1bf7fe2ab8b41102505669783cb0363",
       "own_screens": true,
-      "summary": "자녀 스마트폰 관리와 자녀 보호 기능으로 가족 위치 추적기와 위치공유",
-      "title": "Find my kids: 가족 위치 추적",
+      "summary": "자녀 위치 추적기와 가족 위치공유를 GPS로. 키즈 위치 앱: 도착 알림, 자녀 보호 기능, 주변 소리 듣기",
+      "title": "Find my kids: GPS 가족 위치추적",
       "v": 2
     },
     "ky": {
-      "key": "0036ed8d056ef885c96038801b45207e",
+      "key": "d453762d23e2b924c2ba0d4e557016df",
       "own_screens": false,
       "summary": "GPS жайгашкан жерди көзөмөлдөөчү жана ата-энелик көзөмөл колдонмосу. Үй-бүлөмдүн жайгашкан жерин көзөмөлдөп, табыңыз",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "lo": {
-      "key": "3250a11833a829e2aa18772c0fa20271",
+      "key": "154ea49a06f22f982abdea9c1360b24d",
       "own_screens": false,
       "summary": "ແອັບຕິດຕາມສະຖານທີ່ GPS ແລະ ການຄວບຄຸມຂອງຜູ້ປົກຄອງ. ຕິດຕາມ ແລະ ຊອກຫາສະຖານທີ່ຂອງຄອບຄົວຂອງຂ້ອຍ",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "lt": {
-      "key": "4451b4c084df4e91f3a307e9446774d6",
+      "key": "65397b342b87dbc4f0265ff59a6cb64d",
       "own_screens": true,
       "summary": "Šeimos seklys: vaikų GPS laikrodis ir telefono buvimo vietos nustatymas",
       "title": "Find my kids: telefono seklys",
       "v": 2
     },
     "lv": {
-      "key": "51343680da564287735296115ed0e099",
+      "key": "40e4072a81aa4692432c0c54cfb5d2ed",
       "own_screens": true,
       "summary": "Ģimenes izsekošanas ierīce - Bērna meklēšana. Online lokācija. Apkārtnes skaņa",
       "title": "Find my kids: bērna meklētājs",
       "v": 2
     },
     "mk": {
-      "key": "948409338f37cd4355d75a2dcd229af6",
+      "key": "2459851d77e0c2af3ef0f46343451275",
       "own_screens": false,
       "summary": "GPS апликација за следење на локација и родителска контрола. Следете ја и пронајдете ја локацијата на моето семејство",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "ml": {
-      "key": "89bc4686b77d1b8a9612122e851e2186",
+      "key": "fe077b93a0d9bc6bcbd7d82a046aceb9",
       "own_screens": true,
       "summary": "കുട്ടികൾക്കുള്ള ജിപിഎസ്-വാച്ച് & ഫോൺ ലൊക്കേറ്റർ.",
       "title": "Findmykids: ഫാമിലി ലൊക്കേറ്റർ",
       "v": 2
     },
     "mn": {
-      "key": "876fac90790ff3358dd976d5b644ec52",
+      "key": "2b7ee01ff2498adf3891bb4f6d2609d5",
       "own_screens": false,
       "summary": "GPS байршил хянагч болон эцэг эхийн хяналтын апп. Гэр бүлийнхээ байршлыг хянах, олох",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "mr": {
-      "key": "1beda054174a998711f7fdd9a6c0a21d",
+      "key": "9b45f3cee5793e844675d7ef8d0eb52d",
       "own_screens": true,
       "summary": "मुलांसाठी GPS घड्याळ आणि फोन शोधक. ऑनलाइन स्थान. आजूबाजूचा आवाज.",
       "title": "Findmykids: कुटुंब स्थान शोधक",
       "v": 2
     },
     "ms": {
-      "key": "3b4fe744e5f3015e7682210ec263135c",
+      "key": "95656dc8ebcbc516ec16d6fae84f2c0c",
       "own_screens": true,
-      "summary": "Pilihan editor! Jejak GPS. Lokasi anak di peta online. Dengar persekitarannya",
+      "summary": "Jejak GPS. Lokasi anak di peta online. Dengar persekitarannya",
       "title": "Find my kids: Jejak jam-GPS",
       "v": 2
     },
     "my": {
-      "key": "7cc4da10842c4b5d8a080ff6d957b562",
+      "key": "068334f2124b0ec5dfb37be43c2ac40f",
       "own_screens": false,
       "summary": "GPS တည်နေရာခြေရာခံခြင်းနှင့် မိဘထိန်းချုပ်မှုအက်ပ်။ ကျွန်ုပ်၏မိသားစုတည်နေရာကို ခြေရာခံပြီးရှာဖွေပါ",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "ne": {
-      "key": "a60e4dc5d80757d996125e251f74f95a",
+      "key": "44ee4231fbea1c95fbf0722a6688535e",
       "own_screens": false,
       "summary": "GPS स्थान ट्रयाकर र अभिभावकीय नियन्त्रण एप। मेरो परिवारको स्थान ट्र्याक गर्नुहोस् र फेला पार्नुहोस्",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "nl": {
-      "key": "6854ca8fa10cfab83d543b7943942865",
+      "key": "82675014a934ae17acf1408785738b68",
       "own_screens": true,
       "summary": "Familie tracker met live GPS-locatie. Vind je kind en blijf verbonden",
       "title": "Findmykids: Familie Tracker",
       "v": 2
     },
     "no": {
-      "key": "31fcc04df83fac6b0498e33cb73f6bec",
+      "key": "b64b48cbe08fe69b9f0c567520b4f256",
       "own_screens": true,
       "summary": "Familie-sporing - GPS-klokke og telefonsporing av barn. Lyd rundt",
       "title": "Findmykids: GPS for skolebarn",
       "v": 2
     },
     "pa": {
-      "key": "e493bad37b2097b86c3b885b3e0713a6",
+      "key": "2345b1ece7a2123c64f860c376293d36",
       "own_screens": false,
       "summary": "GPS ਸਥਾਨ ਟਰੈਕਰ ਅਤੇ ਮਾਪਿਆਂ ਦੇ ਨਿਯੰਤਰਣ ਐਪ। ਮੇਰੇ ਪਰਿਵਾਰਕ ਸਥਾਨ ਨੂੰ ਟਰੈਕ ਕਰੋ ਅਤੇ ਲੱਭੋ",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "pl": {
-      "key": "c09c9d96848690004bb3d7ff5a0a7532",
+      "key": "ba61b17d8450c53a231ab3c69c640b63",
       "own_screens": true,
-      "summary": "Geolokalizacja: Lokalizator GPS, śledzenie telefonu, znajdź moje urządzenie",
+      "summary": "Lokalizator GPS, śledzenie i kontrola rodzicielska. Gdzie jest moje dziecko?",
       "title": "Find my kids: Znajdź telefon",
       "v": 2
     },
     "pt-BR": {
-      "key": "877fb7e066a9d3fc0f1e04c0eb92fa04",
+      "key": "d61b2ebb03aa6ba4bb7798edae835a0e",
       "own_screens": true,
-      "summary": "Rastreador de celular para find my kids familia  e controle parental",
+      "summary": "Localização GPS do filho e da família: rastreador de celular e controle parental",
       "title": "Find my kids: GPS tracker",
       "v": 2
     },
     "pt-PT": {
-      "key": "456cc7bdbe8bd8ad5e0ff872d45f5012",
+      "key": "972b8951c0568c998c4860f4edbece43",
       "own_screens": true,
-      "summary": "Localizador de telemoveis para find my kids familia  e controlo parental",
+      "summary": "Localizador de telemóveis para find my kids família e controlo parental",
       "title": "Find my kids: GPS tracker",
       "v": 2
     },
     "ro": {
-      "key": "f8896a845164e7fe06a4a47c91fdd8f6",
+      "key": "faced21cf5ad620283fc4da202f287f1",
       "own_screens": true,
-      "summary": "Localizare telefon, locatia unde se afla o persoana, locatie telefon prin gps",
+      "summary": "Localizator telefon copil prin GPS: locatie in timp real si control parental",
       "title": "Find My Kids: locatie telefon",
       "v": 2
     },
     "ru": {
-      "key": "624b047d9e135e101ab37796c57c1cac",
+      "key": "699d2af69dd7c086d58f649d9ce1bf13",
       "own_screens": true,
-      "summary": "Cемейный локатор, отслеживание местоположения и родительский контроль",
+      "summary": "Семейный локатор: отслеживание местоположения ребенка и родительский контроль",
       "title": "Findmykids: семейный локатор",
       "v": 2
     },
     "si": {
-      "key": "d7fb3645b507889e357f335d0a32dfdc",
+      "key": "ea024b2eb5a4d61e8f720adf24b754b7",
       "own_screens": false,
       "summary": "ජීපීඑස් ස්ථාන ට්රැකර් සහ දෙමාපිය පාලන යෙදුම. මගේ පවුලේ ස්ථානය නිරීක්ෂණය කර සොයා ගන්න.",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "sk": {
-      "key": "b3c224dee34933b0852749b05c1982c6",
+      "key": "654788e9a1adb5f810f757d6e21b0146",
       "own_screens": true,
       "summary": "Rodinný tracker - pre detské GPS hodinky a telefóny. Online poloha. Zvuk okolo",
       "title": "Find my kids: Tracker GPS",
       "v": 2
     },
     "sl": {
-      "key": "82420c02c37e236567fe5824dbf310b4",
+      "key": "db603d5adb153dede4bae166f5625257",
       "own_screens": true,
       "summary": "Družinska sledilna naprava - Otroška GPS-ura in lokator telefona. Okoliški zvok",
       "title": "Find my kids: GPS sledilnik",
       "v": 2
     },
     "sq": {
-      "key": "0d286dd7acfb8630d7f90c4aa33b9d8b",
+      "key": "70631a37ab1d2a6563f8d961eb1ae1be",
       "own_screens": true,
       "summary": "Gjurmues familjar - Ora fëmijës GPS & vendndodhja në telefon dhe zëri përreth",
       "title": "Find my kids: Fëmijë Gjurmues",
       "v": 2
     },
     "sr": {
-      "key": "ffa7eb30113fa041def607db0a36603c",
+      "key": "78ba55e2a1805763d25e49ce72945c48",
       "own_screens": true,
       "summary": "Породични локатор - Дечији GPS сат и телефонски локатор. Звук околине",
       "title": "Find my kids Дечји GPS локатор",
       "v": 2
     },
     "sv": {
-      "key": "0019ec9400f20f6be20596c9c722912a",
+      "key": "80d0e0081c6ae6c6a7983d75c93c6f3f",
       "own_screens": true,
       "summary": "Familjespårare - Barn GPS-klocka & telefonspårare. Online-läge. Ljud runt",
       "title": "Findmykids: GPS för skolbarn",
       "v": 2
     },
     "sw": {
-      "key": "c3c58ef4a89ae4d621f74e2c8a9784f9",
+      "key": "f886bd9d2a81fe0462062f85ccc4ecbb",
       "own_screens": false,
-      "summary": "Chaguo la Mhariri! Fuatilizi ya GPS. Pata wana kwenye ramani. Sauti ya karibu",
+      "summary": "Fuatilizi ya GPS. Pata wana kwenye ramani. Sauti ya karibu",
       "title": "Find my kids: Fuatilizi GPS",
       "v": 2
     },
     "ta": {
-      "key": "61fca1d644bf017b3094fc5ed77ef857",
+      "key": "239c357fc75b5426be7d1fd45ada517b",
       "own_screens": false,
-      "summary": "குழந்தைகளுக்கான GPS வாடச் மற்றும் லொகேடர். லொகேஷன் ஆன்லைனில். சவுண்ட் வசதியுடன்.",
+      "summary": "குழந்தைகளுக்கான GPS வாட்ச் மற்றும் லொகேடர். லொகேஷன் ஆன்லைனில். சவுண்ட் வசதியுடன்",
       "title": "Findmykids: ஃபேமிலி லொகேடர்",
       "v": 2
     },
     "te": {
-      "key": "c035e14299c2091e77faf2c0641187e7",
+      "key": "ea74aaaab6b3bfd5d3d295d4da3def02",
       "own_screens": false,
       "summary": "కిడ్స్ జిపిఎస్-వాచ్ & ఫోన్ లొకేటర్. ఆన్‌లైన్ లొకేషన్. సౌండ్ అరౌండ్",
       "title": "Findmykids: ఫ్యామిలీ లొకేటర్",
       "v": 2
     },
     "th": {
-      "key": "cca04165a9d054daebb1294fb220ac57",
+      "key": "8b8415c0706985154c374f950927028f",
       "own_screens": true,
-      "summary": "แอปติดตามครอบครัว－ระบุตำแหน่งนาฬิกา GPS โทรศัพท์เด็ก ตำแหน่งออนไลน์ เสียงรอบตัว",
+      "summary": "แอปติดตามครอบครัว ระบุตำแหน่งนาฬิกา GPS โทรศัพท์เด็ก ตำแหน่งออนไลน์ เสียงรอบตัว",
       "title": "Find my kids: แอปติดตาม",
       "v": 2
     },
     "tr": {
-      "key": "4fe18aab0c22db4942f9b412200af7c2",
+      "key": "d7e2e7387abef1f94ace2b841cc33072",
       "own_screens": true,
-      "summary": "Aile bulucu telefon takip programı: aile takip gps konum ve izleme programı",
+      "summary": "Çocuk konum takip programı, GPS telefon bulucu: aile konumu ve ebeveyn kontrolü",
       "title": "Find my kids: Çocuk Takibi",
       "v": 2
     },
     "uk": {
-      "key": "f5712723270ad6ec9f9db944105bb088",
+      "key": "434e2d61089e3f03d2b313c2a699ee73",
       "own_screens": true,
-      "summary": "Вибір редакції. Дитячий GPS-локатор. Онлайн локація. Звук навколо.",
+      "summary": "Батьківський контроль. Дитячий GPS-локатор. Онлайн локація. Звук навколо.",
       "title": "Findmykids Дитина під наглядом",
       "v": 2
     },
     "ur": {
-      "key": "6f7c1c243ad12174933da4d671f82775",
+      "key": "6a814c6a5094c6b59b74eab8d1472716",
       "own_screens": false,
       "summary": "GPS لوکیشن ٹریکر اور پیرنٹل کنٹرول ایپ۔ میرے خاندانی مقام کو ٹریک کریں اور تلاش کریں۔",
       "title": "Findmykids: Location tracker",
       "v": 2
     },
     "vi": {
-      "key": "6dc5115549bd15fcf88c0ae17444acf6",
+      "key": "e2bf07e46008f87f39f690a464e9e1be",
       "own_screens": true,
       "summary": "Định vị GPS. Xác định vị trí. Thiết bị định vị điện thoại.",
       "title": "Find my kids: Theo dõi trẻ em",
       "v": 2
     },
     "zh-CN": {
-      "key": "b864d7b64576810cf114bb4cece10c72",
+      "key": "cd7baf13aed5d2475676850e339fc75a",
       "own_screens": true,
       "summary": "儿童 GPS 手表手机跟踪器，用于家庭跟踪，在线查看孩子位置，聆听孩子周围声音",
       "title": "Find my kids: 儿童 GPS 手表手机跟踪器",
       "v": 2
     },
     "zh-HK": {
-      "key": "70d02f97abe9328df7ec2960894f73bf",
+      "key": "17b97a387110a8eaf2bf3ef0b15f827e",
       "own_screens": true,
       "summary": "兒童位置追蹤-定位追蹤兒童的手錶或手機。實時取得孩子的位置並聆聽周圍聲音。",
       "title": "Find my kids：手錶與手機的家庭定位器",
       "v": 2
     },
     "zh-TW": {
-      "key": "70d02f97abe9328df7ec2960894f73bf",
+      "key": "17b97a387110a8eaf2bf3ef0b15f827e",
       "own_screens": true,
       "summary": "兒童位置追蹤-定位追蹤兒童的手錶或手機。實時取得孩子的位置並聆聽周圍聲音。",
       "title": "Find my kids：手錶與手機的家庭定位器",
       "v": 2
     },
     "zu": {
-      "key": "0f272e5de76fe4e35639a5998576bdca",
+      "key": "83ca093d537bd4b27f987db93ebcd341",
       "own_screens": false,
       "summary": "Uhlelo lokusebenza lokulandelela indawo ye-GPS kanye nokulawula kwabazali. Landelela futhi uthole indawo yomndeni wami",
       "title": "Findmykids: Location tracker",
