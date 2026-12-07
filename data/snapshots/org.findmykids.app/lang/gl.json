@@ -1,5 +1,5 @@
 {
-  "_scanned": "2026-11-30",
+  "_scanned": "2026-12-07",
   "containsAds": false,
   "contentRating": "Todos",
   "description": "Findmykids é unha aplicación de rastrexo de localización GPS e control parental para pais de nenos. Consulta a localización do teu fillo no mapa en tempo real, recibe alertas cando chegue á escola ou a casa e establece límites de tempo de pantalla no seu teléfono.\r\n\r\n<b>Como funciona</b>\r\n1. Instala Findmykids no teu teléfono, crea un círculo familiar e obtén un código de invitación.\r\n2. Instala Findmykids no teléfono do teu fillo e introduce o código de invitación. O teu fillo ve a aplicación e acepta compartir a súa localización.\r\n3. O teu fillo aparece no teu mapa. Engade máis nenos e familiares para ver a todos nun só lugar.\r\n\r\n<b>Características</b>\r\n• Rastreador de localización en directo e historial de rutas: consulta onde está o teu fillo agora mesmo, a ruta que tomou e os lugares que visitou hoxe.\r\n• Localizador familiar e uso compartido da localización: mantén a toda a familia nun só mapa e sabe que todos chegaron a casa con seguridade.\r\n• Alertas de lugares: engade a escola, a casa ou o adestramento deportivo e recibe unha notificación cando o teu fillo chegue ou marche.\r\n• Control parental e tempo de pantalla: define un límite diario para o teléfono do teu fillo, bloquea as aplicacións e os xogos que escollas e bloquea o teléfono segundo un horario escolar, os deberes ou a hora de durmir. As chamadas e as mensaxes permanecen dispoñibles para que o teu fillo poida contactar contigo sempre.\r\n• Uso das aplicacións: consulta canto tempo pasa o teu fillo en aplicacións e xogos durante a xornada escolar.\r\n• Botón SOS: en caso de emerxencia, o teu fillo preme SOS e recibirás instantaneamente unha alerta coa súa localización.\r\n• Son ao redor: escoita o que ocorre ao redor do teu fillo cando non responde e queres asegurarte de que todo está ben.\r\n• Sinal forte: envía un sinal que soa mesmo se o teléfono está en silencio ou no fondo dunha mochila. Tamén funciona como rastreador de teléfono cando o teu fillo non atopa o seu teléfono.\r\n• Alertas de batería: recibe unha notificación cando o teléfono do teu fillo estea a esgotarse.\r\n• Chat familiar: mensaxes de voz e adhesivos para manter o contacto durante o día.\r\n• Compatibilidade con reloxos GPS: conecta o reloxo GPS dun neno en lugar dun teléfono.\r\n\r\n<b>Unha aplicación en vez de varias</b>\r\nFindmykids combina un rastreador GPS para nenos, un localizador familiar e controis parentais. Se xa usaches Family Link antes, a configuración resultarache familiar: a mesma aplicación no teu teléfono e no teléfono do teu fillo, e todo se xestiona desde o teu propio teléfono.\r\n\r\n<b>Preguntas que fan os pais</b>\r\nComo conecto o teléfono do meu fillo?\r\nInstala Findmykids tamén no teléfono do teu fillo e introduce o código de invitación da túa aplicación. Tamén podes conectar un reloxo GPS en vez dun teléfono.\r\n\r\nAínda preciso Pingo?\r\nNon. Xa non necesito Pingo: instala Findmykids tanto no teu teléfono como no teléfono do teu fillo.\r\n\r\nFindmykids é gratuíto?\r\nTodas as funcións son gratuítas durante o período de proba despois de conectar o dispositivo do teu fillo. Despois do período de proba, a localización en directo segue sendo gratuíta e as outras funcións requiren unha subscrición.\r\n\r\nO meu fillo coñecerá a aplicación?\r\nSi. Findmykids está feito para pais de nenos. A aplicación no teléfono do neno é visible e só se debe usar co coñecemento e consentimento do teu fillo.\r\n\r\nFunciona con iPhone?\r\nSi. Tanto o pai como o neno poden usar Android ou iPhone en calquera combinación.\r\n\r\nPode un segundo pai ver tamén o meu fillo?\r\nSi. Comparte o acceso cun outro pai ou coidador desde a aplicación.\r\n\r\n<b>Privacidade</b>\r\nOs datos de localización de todos os membros da familia están protexidos. Os datos persoais almacénanse de acordo co RGPD e as leis aplicables.\r\n\r\n<b>Permisos</b>\r\n— localización, incluída a localización en segundo plano, para mostrar a localización do teu fillo e enviar alertas de lugares;\r\n— micrófono, para mensaxes de voz e a función Son ao redor;\r\n— cámara e fotos, para definir un avatar;\r\n— contactos, para configurar a axenda telefónica dun reloxo GPS;\r\n— servizos de accesibilidade, para aplicar límites de tempo de pantalla no teléfono do neno;\r\n— notificacións, para alertas e mensaxes de chat.\r\n\r\nAsistencia: chat na aplicación ou support@findmykids.org\r\nAcordo de usuario: https://findmykids.org/docs/terms-of-use/android/en\r\nPolítica de privacidade: https://findmykids.org/docs/privacy-policy/android/en",
@@ -7,22 +7,22 @@
   "genre": "Crianza dos fillos",
   "headerImage": "https://play-lh.googleusercontent.com/j4ULfbEHZk5u-WHihagFWFyZyIhDC-eGz5qXgOUXZXnOCxgofUZZvhGPsIg2pw2246MQM3FocEQQ0AmfJHdW0Fs",
   "histogram": [
-    80775,
-    31594,
-    82563,
-    183309,
-    1699319
+    80585,
+    31512,
+    82971,
+    180848,
+    1703573
   ],
   "icon": "https://play-lh.googleusercontent.com/1xxhEalJmQZPdCdHbJ2cfABAmZn5vVB5kWPro0JjVmBAUHWLWfE0eKjQH3nO9IkQJCV7q3-Yu5-jWpLt_wdY",
   "inAppProductPrice": "0,39 $ - 999,99 $ por artigo",
   "installs": "50.000.000+",
-  "lastUpdatedOn": "27 de nov. de 2026",
+  "lastUpdatedOn": "4 de dec. de 2026",
   "metrics": {
     "minInstalls": 50000000,
-    "ratings": 2077592,
-    "realInstalls": 83596693,
-    "reviews": 13068,
-    "score": 4.6311336
+    "ratings": 2079582,
+    "realInstalls": 83673255,
+    "reviews": 13074,
+    "score": 4.6326704
   },
   "price": 0,
   "screenshots": [
@@ -53,6 +53,6 @@
   ],
   "summary": "Rastreador de localización GPS e aplicación de control parental. Rastrexa e atopa a localización da miña familia",
   "title": "Findmykids: Location tracker",
-  "version": "2.13.19-google",
+  "version": "2.13.22-google",
   "video": null
 }

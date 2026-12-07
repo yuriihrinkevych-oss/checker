@@ -1,5 +1,5 @@
 {
-  "_scanned": "2026-11-30",
+  "_scanned": "2026-12-07",
   "containsAds": false,
   "contentRating": "Toți",
   "description": "Findmykids este un localizator GPS și o aplicație de control parental pentru părinți. Vezi locația copilului pe hartă în timp real, primești o alertă când ajunge la școală sau acasă și setezi limite de timp pe ecran pentru telefonul lui.\r\n\r\n<b>Cum funcționează</b>\r\n1. Instalează Findmykids pe telefonul tău, creează un cerc familial și primește un cod de invitație.\r\n2. Instalează Findmykids pe telefonul copilului și introdu codul. Copilul vede aplicația și acceptă să își partajeze locația.\r\n3. Copilul apare pe harta ta. Adaugă și alți membri ai familiei ca să vezi toată familia în același loc.\r\n\r\n<b>Funcții</b>\r\n• Localizare în timp real și istoricul traseelor: vezi unde se află copilul acum, traseul parcurs și locurile vizitate azi.\r\n• Localizator de familie și partajarea locației: toată familia pe o singură hartă, ca să știi că fiecare a ajuns acasă cu bine.\r\n• Locuri și alerte: adaugă școala, casa sau antrenamentul și primești o notificare când copilul ajunge sau pleacă.\r\n• Control parental și timp pe ecran: limită zilnică pentru telefonul copilului, blocarea aplicațiilor și jocurilor alese de tine și blocarea telefonului după program, pentru școală, teme sau somn. Apelurile și mesajele rămân disponibile, așa că te poate contacta oricând.\r\n• Utilizarea aplicațiilor: cât timp petrece copilul în aplicații și jocuri în timpul orelor.\r\n• Butonul SOS: în caz de urgență, copilul apasă SOS și primești imediat o alertă cu locația lui.\r\n• Sunetele din jurul copilului: auzi ce se întâmplă în jurul lui când nu răspunde și vrei să fii sigur că totul e în regulă.\r\n• Semnal puternic: sună chiar dacă telefonul e pe silențios sau pe fundul ghiozdanului. Te ajută și ca localizator de telefon când copilul nu își găsește telefonul.\r\n• Alerte de baterie: o notificare când bateria telefonului copilului e pe terminate.\r\n• Chat de familie: mesaje vocale și stickere.\r\n• Ceasuri GPS: conectează un ceas GPS pentru copii în loc de telefon.\r\n\r\n<b>O singură aplicație în loc de mai multe</b>\r\nFindmykids reunește un GPS tracker pentru copii, un localizator de familie și control parental. Dacă ai mai folosit Family Link, configurarea ți se va părea cunoscută: aceeași aplicație pe ambele telefoane, iar totul se gestionează de pe telefonul tău.\r\n\r\n<b>Întrebările părinților</b>\r\nCum conectez telefonul copilului?\r\nInstalează Findmykids și pe telefonul copilului și introdu codul de invitație din aplicația ta. Poți conecta și un ceas GPS în loc de telefon.\r\n\r\nMai am nevoie de Pingo?\r\nNu. Pingo nu mai este necesar: instalează Findmykids pe ambele telefoane.\r\n\r\nFindmykids este gratuit?\r\nToate funcțiile sunt gratuite în perioada de probă, după ce conectezi dispozitivul copilului. La finalul perioadei de probă, locația în timp real rămâne gratuită, iar celelalte funcții necesită abonament.\r\n\r\nCopilul va ști că aplicația este instalată?\r\nDa. Findmykids este creat pentru părinții copiilor. Aplicația de pe telefonul copilului este vizibilă și trebuie folosită doar cu știrea și acordul copilului.\r\n\r\nFuncționează cu iPhone?\r\nDa. Părintele și copilul pot folosi fiecare Android sau iPhone, în orice combinație.\r\n\r\nPoate și al doilea părinte să vadă copilul?\r\nDa. Oferă acces celuilalt părinte sau bonei direct din aplicație.\r\n\r\n<b>Confidențialitate</b>\r\nDatele de localizare ale familiei sunt protejate. Datele personale sunt stocate în conformitate cu GDPR și cu legislația aplicabilă.\r\n\r\n<b>Permisiuni</b>\r\n— locație, inclusiv în fundal: locația copilului și alertele pentru locuri;\r\n— microfon: mesaje vocale și sunetele din jurul copilului;\r\n— cameră și fotografii: avatar;\r\n— contacte: agenda ceasului GPS;\r\n— servicii de accesibilitate: limitele de timp pe ecran pe telefonul copilului;\r\n— notificări: alerte și mesajele din chat.\r\n\r\nAsistență: chat în aplicație sau support@findmykids.org\r\nAcordul de utilizare: https://findmykids.org/docs/terms-of-use/android/en\r\nPolitica de confidențialitate: https://findmykids.org/docs/privacy-policy/android/en",
@@ -7,22 +7,22 @@
   "genre": "Părinți",
   "headerImage": "https://play-lh.googleusercontent.com/j4ULfbEHZk5u-WHihagFWFyZyIhDC-eGz5qXgOUXZXnOCxgofUZZvhGPsIg2pw2246MQM3FocEQQ0AmfJHdW0Fs",
   "histogram": [
-    80774,
-    31594,
-    82563,
-    183307,
-    1699308
+    80585,
+    31512,
+    82971,
+    180848,
+    1703573
   ],
   "icon": "https://play-lh.googleusercontent.com/1xxhEalJmQZPdCdHbJ2cfABAmZn5vVB5kWPro0JjVmBAUHWLWfE0eKjQH3nO9IkQJCV7q3-Yu5-jWpLt_wdY",
   "inAppProductPrice": "0,39 USD – 999,99 USD per articol",
   "installs": "50.000.000+",
-  "lastUpdatedOn": "27 nov. 2026",
+  "lastUpdatedOn": "4 dec. 2026",
   "metrics": {
     "minInstalls": 50000000,
-    "ratings": 2077578,
-    "realInstalls": 83596693,
-    "reviews": 13068,
-    "score": 4.6311336
+    "ratings": 2079582,
+    "realInstalls": 83673255,
+    "reviews": 13074,
+    "score": 4.6326704
   },
   "price": 0,
   "screenshots": [
@@ -53,6 +53,6 @@
   ],
   "summary": "Localizator telefon copil prin GPS: locatie in timp real si control parental",
   "title": "Find My Kids: locatie telefon",
-  "version": "2.13.19-google",
+  "version": "2.13.22-google",
   "video": "https://play.google.com/video/lava/web/player/yt:movie:hchK6pxvNso?autoplay=1&embed=play"
 }

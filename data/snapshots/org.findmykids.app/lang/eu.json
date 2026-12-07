@@ -1,5 +1,5 @@
 {
-  "_scanned": "2026-11-30",
+  "_scanned": "2026-12-07",
   "containsAds": false,
   "contentRating": "Adin guztietarako",
   "description": "Findmykids GPS kokapenaren jarraitzaile eta gurasoen kontrolerako aplikazio bat da, haurren gurasoentzat. Ikusi zure haurraren kokapena mapan denbora errealean, jaso alertak eskolara edo etxera iristen direnean, eta ezarri pantaila-denbora mugak telefonoan.\r\n\r\n<b>Nola funtzionatzen duen</b>\r\n1. Instalatu Findmykids zure telefonoan, sortu familia-zirkulu bat eta lortu gonbidapen-kode bat.\r\n2. Instalatu Findmykids zure haurraren telefonoan eta sartu gonbidapen-kodea. Zure haurrak aplikazioa ikusten du eta bere kokapena partekatzea onartzen du.\r\n3. Zure haurra zure mapan agertzen da. Gehitu haur eta senide gehiago denak leku bakarrean ikusteko.\r\n\r\n<b>Ezaugarriak</b>\r\n• Kokapenaren jarraitzaile zuzena eta ibilbidearen historia: ikusi non dagoen zure haurra orain, hartu duen ibilbidea eta gaur bisitatu dituen lekuak.\r\n• Familia-lokalizatzailea eta kokapena partekatzea: mantendu familia osoa mapa bakarrean eta jakin ezazu denak seguru iritsi direla etxera.\r\n• Kokapen-alertak: gehitu eskola, etxea edo kirol-entrenamendua eta jaso jakinarazpen bat zure haurra iristen edo joaten denean. • Gurasoen kontrola eta pantaila-denbora: ezarri eguneroko muga bat zure haurraren telefonoarentzat, blokeatu aukeratzen dituzun aplikazioak eta jokoak, eta blokeatu telefonoa eskola-ordutegi, etxeko lan edo oheratzeko ordutegi batean. Deiak eta mezuak eskuragarri jarraitzen dute, zure haurrak beti zurekin harremanetan jar dadin.\r\n\r\n• Aplikazioen erabilera: ikusi zenbat denbora ematen duen zure haurrak aplikazioetan eta jokoetan eskola-egunean zehar.\r\n\r\n• SOS botoia: larrialdi batean, zure haurrak SOS botoia sakatu eta berehala jasoko duzu alerta bat bere kokapenarekin.\r\n\r\n• Inguruko soinua: entzun zer gertatzen den zure haurraren inguruan erantzuten ez duenean eta dena ondo dagoela ziurtatu nahi duzunean.\r\n\r\n• Seinale ozena: bidali seinale bat jotzen duena telefonoa isilpean edo motxilaren behealdean egon arren. Telefonoaren jarraitzaile gisa ere balio du zure haurrak telefonoa aurkitzen ez duenean.\r\n\r\n• Bateria-alertak: jaso jakinarazpenak zure haurraren telefonoa agortzen denean.\r\n\r\n• Familia-txata: ahots-mezuak eta eranskailuak egunean zehar harremanetan egoteko.\r\n\r\n• GPS erlojuaren laguntza: konektatu haurraren GPS erlojua telefono baten ordez.\r\n\r\n<b>Aplikazio bat hainbaten ordez</b>\r\nFindmykids-ek haurrentzako GPS jarraitzailea, familiaren lokalizatzailea eta gurasoen kontrolak konbinatzen ditu. Family Link lehenago erabili baduzu, konfigurazioa ezaguna izango zaizu: aplikazio bera zure telefonoan eta zure haurraren telefonoan, eta dena zure telefonotik kudeatzen da.\r\n\r\n<b>Gurasoek egiten dituzten galderak</b>\r\nNola konektatzen dut nire haurraren telefonoa?\r\nInstalatu Findmykids zure haurraren telefonoan ere eta sartu zure aplikazioko gonbidapen kodea. Telefonoaren ordez GPS erloju bat ere konekta dezakezu.\r\n\r\nPingo behar al dut oraindik?\r\nEz. Pingo ez da gehiago behar: instalatu Findmykids zure telefonoan eta zure haurraren telefonoan.\r\n\r\nFindmykids doakoa al da?\r\nEzaugarri guztiak doakoak dira proba-aldian, zure haurraren gailua konektatu ondoren. Probaren ondoren, kokapen zuzena doakoa izaten jarraituko du eta beste funtzioek harpidetza behar dute.\r\n\r\nNire haurrak aplikazioaren berri izango al du?\r\nBai. Findmykids haurren gurasoentzat egina dago. Haurraren telefonoan dagoen aplikazioa ikusgai dago, eta zure haurraren ezagutza eta baimenarekin bakarrik erabili behar da.\r\n\r\niPhonearekin funtzionatzen al du?\r\nBai. Gurasoak eta haurrak Android edo iPhone erabil dezakete edozein konbinaziotan.\r\n\r\nBigarren guraso batek ere ikus al dezake nire haurra?\r\nBai. Partekatu sarbidea gurasokide edo zaintzaile batekin aplikaziotik.\r\n\r\n<b>Pribatutasuna</b>\r\nFamiliako kide guztien kokapen datuak babestuta daude. Datu pertsonalak GDPRren eta aplikagarri diren legeen arabera gordetzen dira.\r\n\r\n<b>Baimenak</b>\r\n— kokapena, atzeko planoaren kokapena barne, zure haurraren kokapena erakusteko eta lekuen alertak bidaltzeko;\r\n— mikrofonoa, ahots-mezuak eta Inguruko soinua funtzioa;\r\n— kamera eta argazkiak, avatar bat ezartzeko;\r\n— kontaktuak, GPS erloju baten telefono-liburua konfiguratzeko;\r\n— irisgarritasun-zerbitzuak, haurraren telefonoan pantaila-denbora mugak aplikatzeko;\r\n— jakinarazpenak, alertek eta txat-mezuek.\r\n\r\nLaguntza: aplikazio barruko txata edo support@findmykids.org\r\nErabiltzaile-hitzarmena: https://findmykids.org/docs/terms-of-use/android/en\r\nPribatutasun-politika: https://findmykids.org/docs/privacy-policy/android/en",
@@ -7,22 +7,22 @@
   "genre": "Gurasotasuna",
   "headerImage": "https://play-lh.googleusercontent.com/j4ULfbEHZk5u-WHihagFWFyZyIhDC-eGz5qXgOUXZXnOCxgofUZZvhGPsIg2pw2246MQM3FocEQQ0AmfJHdW0Fs",
   "histogram": [
-    80774,
-    31594,
-    82563,
-    183307,
-    1699308
+    80585,
+    31512,
+    82971,
+    180848,
+    1703573
   ],
   "icon": "https://play-lh.googleusercontent.com/1xxhEalJmQZPdCdHbJ2cfABAmZn5vVB5kWPro0JjVmBAUHWLWfE0eKjQH3nO9IkQJCV7q3-Yu5-jWpLt_wdY",
   "inAppProductPrice": "0,39 US$ - 999,99 US$ elementuko",
   "installs": "50.000.000+",
-  "lastUpdatedOn": "2026(e)ko aza. 27(a)",
+  "lastUpdatedOn": "2026(e)ko abe. 4(a)",
   "metrics": {
     "minInstalls": 50000000,
-    "ratings": 2077578,
-    "realInstalls": 83596693,
-    "reviews": 13068,
-    "score": 4.6311336
+    "ratings": 2079582,
+    "realInstalls": 83673255,
+    "reviews": 13074,
+    "score": 4.6326704
   },
   "price": 0,
   "screenshots": [
@@ -53,6 +53,6 @@
   ],
   "summary": "GPS kokapenaren jarraitzailea eta gurasoen kontrolerako aplikazioa. Jarraitu eta aurkitu nire familiaren kokapena",
   "title": "Findmykids: Location tracker",
-  "version": "2.13.19-google",
+  "version": "2.13.22-google",
   "video": null
 }

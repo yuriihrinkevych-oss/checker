@@ -56,3 +56,4 @@
 {"date": "2026-11-30", "app_id": "com.life360.android.safetymapd", "type": "listing_edited", "langs": ["pt-PT"], "samples": [["pt-PT", "Life360: Localize Sua Família", "Life360: Localizador Familiar"]]}
 {"date": "2026-11-30", "app_id": "org.findmykids.app", "type": "base_changed", "old": "Findmykids: Location tracker", "new": "Findmykids: Location tracker", "followed": 75}
 {"date": "2026-11-30", "app_id": "find.my.friends.family.phone.gps.location.device.tracker.locator", "type": "lang_added", "langs": ["en-GB"]}
+{"date": "2026-12-07", "app_id": "com.isharing.isharing", "type": "lang_removed", "langs": ["en-IN"]}

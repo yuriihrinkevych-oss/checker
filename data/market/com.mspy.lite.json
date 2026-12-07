@@ -23,9 +23,9 @@
       "currency": "ARS",
       "iap": "ARS 1,375.40 - ARS 159,785.60 per item",
       "max_local": 159785.6,
-      "max_usd": 99.81,
+      "max_usd": 98.69,
       "min_local": 1375.4,
-      "min_usd": 0.86
+      "min_usd": 0.85
     },
     "at": {
       "available": true,
@@ -33,9 +33,9 @@
       "currency": "EUR",
       "iap": "€ 1,09 - € 214,99 if billed through Play",
       "max_local": 214.99,
-      "max_usd": 235.14,
+      "max_usd": 232.63,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "au": {
       "available": true,
@@ -43,9 +43,9 @@
       "currency": "AUD",
       "iap": "$1.29 - $269.99 per item",
       "max_local": 269.99,
-      "max_usd": 179.42,
+      "max_usd": 177.74,
       "min_local": 1.29,
-      "min_usd": 0.86
+      "min_usd": 0.85
     },
     "bd": {
       "available": true,
@@ -53,7 +53,7 @@
       "currency": "BDT",
       "iap": "BDT 80.00 - BDT 17,000.00 per item",
       "max_local": 17000.0,
-      "max_usd": 135.97,
+      "max_usd": 136.05,
       "min_local": 80.0,
       "min_usd": 0.64
     },
@@ -63,9 +63,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €214.99 if billed through Play",
       "max_local": 214.99,
-      "max_usd": 235.14,
+      "max_usd": 232.63,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "bg": {
       "available": true,
@@ -73,9 +73,9 @@
       "currency": "EUR",
       "iap": "€1.07 - €214.74 if billed through Play",
       "max_local": 214.74,
-      "max_usd": 234.86,
+      "max_usd": 232.36,
       "min_local": 1.07,
-      "min_usd": 1.17
+      "min_usd": 1.16
     },
     "br": {
       "available": true,
@@ -83,9 +83,9 @@
       "currency": "BRL",
       "iap": "R$3.19 - R$999.99 per item",
       "max_local": 999.99,
-      "max_usd": 180.41,
+      "max_usd": 175.42,
       "min_local": 3.19,
-      "min_usd": 0.58
+      "min_usd": 0.56
     },
     "ca": {
       "available": true,
@@ -93,7 +93,7 @@
       "currency": "CAD",
       "iap": "$1.29 - $249.99 per item",
       "max_local": 249.99,
-      "max_usd": 175.42,
+      "max_usd": 175.66,
       "min_local": 1.29,
       "min_usd": 0.91
     },
@@ -103,9 +103,9 @@
       "currency": "CHF",
       "iap": "CHF 1.00 - CHF 190.00 per item",
       "max_local": 190.0,
-      "max_usd": 227.13,
+      "max_usd": 222.76,
       "min_local": 1.0,
-      "min_usd": 1.2
+      "min_usd": 1.17
     },
     "cl": {
       "available": true,
@@ -113,7 +113,7 @@
       "currency": "CLP",
       "iap": "CLP 640 - CLP 190,000 per item",
       "max_local": 190000.0,
-      "max_usd": 183.07,
+      "max_usd": 184.31,
       "min_local": 640.0,
       "min_usd": 0.62
     },
@@ -123,7 +123,7 @@
       "currency": "COP",
       "iap": "COP 3,000 - COP 760,000 per item",
       "max_local": 760000.0,
-      "max_usd": 215.88,
+      "max_usd": 215.4,
       "min_local": 3000.0,
       "min_usd": 0.85
     },
@@ -133,9 +133,9 @@
       "currency": "CZK",
       "iap": "28,99 CZK - 5 399,99 CZK if billed through Play",
       "max_local": 5399.99,
-      "max_usd": 241.93,
+      "max_usd": 239.56,
       "min_local": 28.99,
-      "min_usd": 1.3
+      "min_usd": 1.29
     },
     "de": {
       "available": true,
@@ -143,9 +143,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €214.99 if billed through Play",
       "max_local": 214.99,
-      "max_usd": 235.14,
+      "max_usd": 232.63,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "dk": {
       "available": true,
@@ -153,9 +153,9 @@
       "currency": "DKK",
       "iap": "8,00 kr. - 1.649,00 kr. if billed through Play",
       "max_local": 1649.0,
-      "max_usd": 241.69,
+      "max_usd": 238.49,
       "min_local": 8.0,
-      "min_usd": 1.17
+      "min_usd": 1.16
     },
     "ee": {
       "available": true,
@@ -163,9 +163,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €214.99 if billed through Play",
       "max_local": 214.99,
-      "max_usd": 235.14,
+      "max_usd": 232.63,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "eg": {
       "available": true,
@@ -173,7 +173,7 @@
       "currency": "EGP",
       "iap": "EGP 8.79 - EGP 5,399.99 per item",
       "max_local": 5399.99,
-      "max_usd": 98.74,
+      "max_usd": 100.14,
       "min_local": 8.79,
       "min_usd": 0.16
     },
@@ -183,9 +183,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €214.99 if billed through Play",
       "max_local": 214.99,
-      "max_usd": 235.14,
+      "max_usd": 232.63,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "fi": {
       "available": true,
@@ -193,9 +193,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €219.99 if billed through Play",
       "max_local": 219.99,
-      "max_usd": 240.61,
+      "max_usd": 238.04,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "fr": {
       "available": true,
@@ -203,9 +203,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €214.99 if billed through Play",
       "max_local": 214.99,
-      "max_usd": 235.14,
+      "max_usd": 232.63,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "gb": {
       "available": true,
@@ -213,9 +213,9 @@
       "currency": "GBP",
       "iap": "£0.89 - £179.99 if billed through Play",
       "max_local": 179.99,
-      "max_usd": 235.76,
+      "max_usd": 233.66,
       "min_local": 0.89,
-      "min_usd": 1.17
+      "min_usd": 1.16
     },
     "gr": {
       "available": true,
@@ -223,9 +223,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €219.99 if billed through Play",
       "max_local": 219.99,
-      "max_usd": 240.61,
+      "max_usd": 238.04,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "hk": {
       "available": true,
@@ -233,7 +233,7 @@
       "currency": "HKD",
       "iap": "HK$8.00 - HK$1,558.00 per item",
       "max_local": 1558.0,
-      "max_usd": 199.01,
+      "max_usd": 198.89,
       "min_local": 8.0,
       "min_usd": 1.02
     },
@@ -243,9 +243,9 @@
       "currency": "EUR",
       "iap": "€1.19 - €225.50 if billed through Play",
       "max_local": 225.5,
-      "max_usd": 246.63,
+      "max_usd": 244.0,
       "min_local": 1.19,
-      "min_usd": 1.3
+      "min_usd": 1.29
     },
     "hu": {
       "available": true,
@@ -253,9 +253,9 @@
       "currency": "HUF",
       "iap": "359 HUF - 84 499 HUF if billed through Play",
       "max_local": 84499.0,
-      "max_usd": 249.78,
+      "max_usd": 247.43,
       "min_local": 359.0,
-      "min_usd": 1.06
+      "min_usd": 1.05
     },
     "id": {
       "available": true,
@@ -263,7 +263,7 @@
       "currency": "IDR",
       "iap": "Rp 13.000 - Rp 2.848.163 per item",
       "max_local": 2848163.0,
-      "max_usd": 155.28,
+      "max_usd": 154.73,
       "min_local": 13000.0,
       "min_usd": 0.71
     },
@@ -273,9 +273,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €219.99 if billed through Play",
       "max_local": 219.99,
-      "max_usd": 240.61,
+      "max_usd": 238.04,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "il": {
       "available": true,
@@ -283,9 +283,9 @@
       "currency": "ILS",
       "iap": "₪3.80 - ₪649.90 per item",
       "max_local": 649.9,
-      "max_usd": 196.17,
+      "max_usd": 198.3,
       "min_local": 3.8,
-      "min_usd": 1.15
+      "min_usd": 1.16
     },
     "in": {
       "available": true,
@@ -303,9 +303,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €219.99 if billed through Play",
       "max_local": 219.99,
-      "max_usd": 240.61,
+      "max_usd": 238.04,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "jp": {
       "available": true,
@@ -313,9 +313,9 @@
       "currency": "JPY",
       "iap": "¥110 - ¥23,600 per item",
       "max_local": 23600.0,
-      "max_usd": 147.92,
+      "max_usd": 146.84,
       "min_local": 110.0,
-      "min_usd": 0.69
+      "min_usd": 0.68
     },
     "ke": {
       "available": true,
@@ -323,7 +323,7 @@
       "currency": "KES",
       "iap": "Ksh 200.00 - Ksh 26,000.00 per item",
       "max_local": 26000.0,
-      "max_usd": 199.65,
+      "max_usd": 199.69,
       "min_local": 200.0,
       "min_usd": 1.54
     },
@@ -333,9 +333,9 @@
       "currency": "KRW",
       "iap": "₩1,100 - ₩270,000 per item",
       "max_local": 270000.0,
-      "max_usd": 202.36,
+      "max_usd": 204.91,
       "min_local": 1100.0,
-      "min_usd": 0.82
+      "min_usd": 0.83
     },
     "kz": {
       "available": true,
@@ -343,7 +343,7 @@
       "currency": "KZT",
       "iap": "KZT 340.00 - KZT 100,990.00 per item",
       "max_local": 100990.0,
-      "max_usd": 220.43,
+      "max_usd": 220.54,
       "min_local": 340.0,
       "min_usd": 0.74
     },
@@ -353,9 +353,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €214.99 if billed through Play",
       "max_local": 214.99,
-      "max_usd": 235.14,
+      "max_usd": 232.63,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "lv": {
       "available": true,
@@ -363,9 +363,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €214.99 if billed through Play",
       "max_local": 214.99,
-      "max_usd": 235.14,
+      "max_usd": 232.63,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "ma": {
       "available": true,
@@ -373,9 +373,9 @@
       "currency": "MAD",
       "iap": "MAD 9.69 - MAD 1,949.99 per item",
       "max_local": 1949.99,
-      "max_usd": 194.2,
+      "max_usd": 191.56,
       "min_local": 9.69,
-      "min_usd": 0.97
+      "min_usd": 0.95
     },
     "mx": {
       "available": true,
@@ -383,9 +383,9 @@
       "currency": "MXN",
       "iap": "MX$18.00 - MX$4,749.00 per item",
       "max_local": 4749.0,
-      "max_usd": 241.87,
+      "max_usd": 240.26,
       "min_local": 18.0,
-      "min_usd": 0.92
+      "min_usd": 0.91
     },
     "my": {
       "available": true,
@@ -393,9 +393,9 @@
       "currency": "MYR",
       "iap": "RM 3.99 - RM 889.99 per item",
       "max_local": 889.99,
-      "max_usd": 215.9,
+      "max_usd": 212.52,
       "min_local": 3.99,
-      "min_usd": 0.97
+      "min_usd": 0.95
     },
     "ng": {
       "available": true,
@@ -403,7 +403,7 @@
       "currency": "NGN",
       "iap": "₦290.00 - ₦156,000.00 per item",
       "max_local": 156000.0,
-      "max_usd": 114.71,
+      "max_usd": 114.4,
       "min_local": 290.0,
       "min_usd": 0.21
     },
@@ -413,9 +413,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €214.99 if billed through Play",
       "max_local": 214.99,
-      "max_usd": 235.14,
+      "max_usd": 232.63,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "no": {
       "available": true,
@@ -423,9 +423,9 @@
       "currency": "NOK",
       "iap": "10,00 kr - 2 199,00 kr if billed through Play",
       "max_local": 2199.0,
-      "max_usd": 224.37,
+      "max_usd": 221.6,
       "min_local": 10.0,
-      "min_usd": 1.02
+      "min_usd": 1.01
     },
     "nz": {
       "available": true,
@@ -433,9 +433,9 @@
       "currency": "NZD",
       "iap": "$1.39 - $334.99 per item",
       "max_local": 334.99,
-      "max_usd": 183.05,
+      "max_usd": 180.18,
       "min_local": 1.39,
-      "min_usd": 0.76
+      "min_usd": 0.75
     },
     "pe": {
       "available": true,
@@ -443,9 +443,9 @@
       "currency": "PEN",
       "iap": "PEN 3.29 - PEN 749.99 per item",
       "max_local": 749.99,
-      "max_usd": 216.13,
+      "max_usd": 215.27,
       "min_local": 3.29,
-      "min_usd": 0.95
+      "min_usd": 0.94
     },
     "ph": {
       "available": true,
@@ -453,9 +453,9 @@
       "currency": "PHP",
       "iap": "₱47.00 - ₱10,400.00 per item",
       "max_local": 10400.0,
-      "max_usd": 163.01,
+      "max_usd": 162.27,
       "min_local": 47.0,
-      "min_usd": 0.74
+      "min_usd": 0.73
     },
     "pk": {
       "available": true,
@@ -463,7 +463,7 @@
       "currency": "PKR",
       "iap": "Rs 110.00 - Rs 35,800.00 per item",
       "max_local": 35800.0,
-      "max_usd": 129.48,
+      "max_usd": 129.52,
       "min_local": 110.0,
       "min_usd": 0.4
     },
@@ -473,9 +473,9 @@
       "currency": "PLN",
       "iap": "4,79 PLN - 1.029,99 PLN if billed through Play",
       "max_local": 1029.99,
-      "max_usd": 252.16,
+      "max_usd": 250.37,
       "min_local": 4.79,
-      "min_usd": 1.17
+      "min_usd": 1.16
     },
     "pt": {
       "available": true,
@@ -483,9 +483,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €219.99 if billed through Play",
       "max_local": 219.99,
-      "max_usd": 240.61,
+      "max_usd": 238.04,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "qa": {
       "available": true,
@@ -503,9 +503,9 @@
       "currency": "RON",
       "iap": "4,79 RON - 1.049,99 RON if billed through Play",
       "max_local": 1049.99,
-      "max_usd": 215.34,
+      "max_usd": 212.24,
       "min_local": 4.79,
-      "min_usd": 0.98
+      "min_usd": 0.97
     },
     "rs": {
       "available": true,
@@ -513,9 +513,9 @@
       "currency": "RSD",
       "iap": "RSD 99.00 - RSD 24,999.00 per item",
       "max_local": 24999.0,
-      "max_usd": 232.89,
+      "max_usd": 229.77,
       "min_local": 99.0,
-      "min_usd": 0.92
+      "min_usd": 0.91
     },
     "sa": {
       "available": true,
@@ -533,9 +533,9 @@
       "currency": "SEK",
       "iap": "11,00 kr - 2 349,00 kr if billed through Play",
       "max_local": 2349.0,
-      "max_usd": 228.91,
+      "max_usd": 226.34,
       "min_local": 11.0,
-      "min_usd": 1.07
+      "min_usd": 1.06
     },
     "sg": {
       "available": true,
@@ -543,9 +543,9 @@
       "currency": "SGD",
       "iap": "$1.48 - $289.98 per item",
       "max_local": 289.98,
-      "max_usd": 224.68,
+      "max_usd": 223.81,
       "min_local": 1.48,
-      "min_usd": 1.15
+      "min_usd": 1.14
     },
     "si": {
       "available": true,
@@ -553,9 +553,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €219.99 if billed through Play",
       "max_local": 219.99,
-      "max_usd": 240.61,
+      "max_usd": 238.04,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "sk": {
       "available": true,
@@ -563,9 +563,9 @@
       "currency": "EUR",
       "iap": "€1.09 - €214.99 if billed through Play",
       "max_local": 214.99,
-      "max_usd": 235.14,
+      "max_usd": 232.63,
       "min_local": 1.09,
-      "min_usd": 1.19
+      "min_usd": 1.18
     },
     "th": {
       "available": true,
@@ -573,7 +573,7 @@
       "currency": "THB",
       "iap": "THB 35.00 - THB 7,075.00 per item",
       "max_local": 7075.0,
-      "max_usd": 208.57,
+      "max_usd": 208.12,
       "min_local": 35.0,
       "min_usd": 1.03
     },
@@ -583,7 +583,7 @@
       "currency": "TRY",
       "iap": "TRY 3.09 - TRY 5,119.99 per item",
       "max_local": 5119.99,
-      "max_usd": 100.8,
+      "max_usd": 100.41,
       "min_local": 3.09,
       "min_usd": 0.06
     },
@@ -593,7 +593,7 @@
       "currency": "TWD",
       "iap": "NT$32.00 - NT$5,930.00 per item",
       "max_local": 5930.0,
-      "max_usd": 179.89,
+      "max_usd": 179.56,
       "min_local": 32.0,
       "min_usd": 0.97
     },
@@ -603,7 +603,7 @@
       "currency": "UAH",
       "iap": "2,00 UAH - 7 199,99 UAH per item",
       "max_local": 7199.99,
-      "max_usd": 159.88,
+      "max_usd": 159.45,
       "min_local": 2.0,
       "min_usd": 0.04
     },
@@ -623,9 +623,9 @@
       "currency": "VND",
       "iap": "₫22,000 - ₫4,550,000 per item",
       "max_local": 4550000.0,
-      "max_usd": 176.16,
+      "max_usd": 174.58,
       "min_local": 22000.0,
-      "min_usd": 0.85
+      "min_usd": 0.84
     },
     "za": {
       "available": true,
@@ -633,12 +633,12 @@
       "currency": "ZAR",
       "iap": "R 13,99 - R 3 399,99 per item",
       "max_local": 3399.99,
-      "max_usd": 195.77,
+      "max_usd": 195.1,
       "min_local": 13.99,
-      "min_usd": 0.81
+      "min_usd": 0.8
     }
   },
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "errors": [],
   "first_seen": {
     "countries": {

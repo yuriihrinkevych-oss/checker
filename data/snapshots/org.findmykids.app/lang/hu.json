@@ -1,5 +1,5 @@
 {
-  "_scanned": "2026-11-30",
+  "_scanned": "2026-12-07",
   "containsAds": false,
   "contentRating": "Korhatár nélküli",
   "description": "A Findmykids GPS nyomkövető, lokátor és szülői felügyelet egy alkalmazásban, gyerekes szülőknek. Lásd a gyereked helyzetét a térképen valós időben, kapj értesítést, amikor beér az iskolába vagy hazaér, és állíts be képernyőidő-korlátot.\r\n\r\n<b>Hogyan működik</b>\r\n1. Telepítsd a Findmykids alkalmazást a telefonodra, hozz létre egy családi kört, és kapsz egy meghívókódot.\r\n2. Telepítsd a Findmykids alkalmazást a gyereked telefonjára, és add meg a meghívókódot. A gyereked látja az alkalmazást, és beleegyezik, hogy megossza a helyzetét.\r\n3. A gyereked megjelenik a térképeden. Adj hozzá további gyerekeket és családtagokat, és lásd őket egy helyen.\r\n\r\n<b>Funkciók</b>\r\n• Élő helymeghatározás és útvonaltörténet: hol van most a gyereked, merre ment, és hol járt ma.\r\n• Családi lokátor és helymegosztás: az egész család egy térképen, így tudod, hogy mindenki épségben hazaért.\r\n• Értesítések helyekről: add hozzá az iskolát, az otthont vagy az edzést, és szólunk, amikor a gyereked megérkezik vagy elindul.\r\n• Szülői felügyelet és képernyőidő: állíts be napi korlátot, tiltsd le a kiválasztott alkalmazásokat és játékokat, és zárold a telefont ütemezés szerint – tanórák, házi feladat vagy alvás idejére. A hívások és üzenetek elérhetők maradnak, így a gyereked mindig elér téged.\r\n• Alkalmazáshasználat: mennyi időt tölt a gyereked alkalmazásokkal és játékokkal a tanítási napon.\r\n• SOS gomb: vészhelyzetben a gyereked megnyomja az SOS gombot, te pedig azonnal riasztást kapsz a helyzetével.\r\n• Környezeti hangok: halld, mi történik a gyereked körül, ha nem veszi fel a telefont, és tudni szeretnéd, hogy minden rendben van.\r\n• Hangos jelzés: akkor is megszólal, ha a telefon néma módban van vagy a hátizsák alján lapul. Akkor is segít, ha a gyereked nem találja a telefonját.\r\n• Akkumulátor-értesítés: szólunk, ha a gyereked telefonja lemerülőben van.\r\n• Családi chat: hangüzenetek és matricák, hogy kapcsolatban maradjatok.\r\n• GPS-óra támogatása: telefon helyett gyerek GPS-órát is csatlakoztathatsz.\r\n\r\n<b>Egy alkalmazás több helyett</b>\r\nA Findmykids egyben gyerek GPS nyomkövető, családi lokátor és szülői felügyelet. Ha ismered a Family Linket, a beállítás ismerős lesz: ugyanaz az alkalmazás mindkét telefonon, és mindent a saját telefonodról kezelsz.\r\n\r\n<b>Gyakori kérdések</b>\r\nHogyan csatlakoztatom a gyerekem telefonját?\r\nTelepítsd a Findmykids nyomkövető alkalmazást a gyereked telefonjára is, és add meg a meghívókódot az alkalmazásodból. Telefon helyett GPS-órát is csatlakoztathatsz.\r\n\r\nKell még a Pingo?\r\nNem. A Pingo már nem szükséges: telepítsd a Findmykids alkalmazást mindkét telefonra.\r\n\r\nIngyenes a Findmykids?\r\nMiután csatlakoztattad a gyereked eszközét, a próbaidőszak alatt minden funkció ingyenes. A próbaidő után az élő helymeghatározás ingyenes marad, a többi funkcióhoz előfizetés kell.\r\n\r\nTudni fog a gyerekem az alkalmazásról?\r\nIgen. A Findmykids gyerekes szülőknek készült. Az alkalmazás a gyerek telefonján látható, és csak a gyerek tudtával és beleegyezésével szabad használni.\r\n\r\nMűködik iPhone-nal?\r\nIgen. A szülő és a gyerek bármilyen kombinációban használhat Androidot vagy iPhone-t.\r\n\r\nLáthatja a gyerekemet a másik szülő is?\r\nIgen. Az alkalmazásban megoszthatod a hozzáférést a másik szülővel vagy a bébiszitterrel.\r\n\r\n<b>Adatvédelem</b>\r\nMinden családtag helyadatai védettek. A személyes adatokat a GDPR és a vonatkozó jogszabályok szerint tároljuk.\r\n\r\n<b>Engedélyek</b>\r\n— helymeghatározás, a háttérben is: a gyereked helyzetének megjelenítéséhez és a helyekről szóló értesítésekhez;\r\n— mikrofon: a hangüzenetekhez és a Környezeti hangok funkcióhoz;\r\n— kamera és fotók: a profilkép beállításához;\r\n— névjegyek: a GPS-óra telefonkönyvének beállításához;\r\n— kisegítő lehetőségek: a képernyőidő-korlát alkalmazásához a gyerek telefonján;\r\n— értesítések: a riasztásokhoz és a chatüzenetekhez.\r\n\r\nTámogatás: chat az alkalmazásban vagy support@findmykids.org\r\nFelhasználási feltételek: https://findmykids.org/docs/terms-of-use/android/en\r\nAdatvédelmi szabályzat: https://findmykids.org/docs/privacy-policy/android/en",
@@ -7,22 +7,22 @@
   "genre": "Gyereknevelés",
   "headerImage": "https://play-lh.googleusercontent.com/j4ULfbEHZk5u-WHihagFWFyZyIhDC-eGz5qXgOUXZXnOCxgofUZZvhGPsIg2pw2246MQM3FocEQQ0AmfJHdW0Fs",
   "histogram": [
-    80774,
-    31594,
-    82563,
-    183307,
-    1699308
+    80586,
+    31513,
+    82971,
+    180850,
+    1703587
   ],
   "icon": "https://play-lh.googleusercontent.com/1xxhEalJmQZPdCdHbJ2cfABAmZn5vVB5kWPro0JjVmBAUHWLWfE0eKjQH3nO9IkQJCV7q3-Yu5-jWpLt_wdY",
   "inAppProductPrice": "0,39 USD–999,99 USD elemenként",
   "installs": "50 000 000+",
-  "lastUpdatedOn": "2026. nov. 27.",
+  "lastUpdatedOn": "2026. dec. 4.",
   "metrics": {
     "minInstalls": 50000000,
-    "ratings": 2077578,
-    "realInstalls": 83596693,
-    "reviews": 13068,
-    "score": 4.6311336
+    "ratings": 2079599,
+    "realInstalls": 83673255,
+    "reviews": 13074,
+    "score": 4.6326704
   },
   "price": 0,
   "screenshots": [
@@ -53,6 +53,6 @@
   ],
   "summary": "Gyermekfelügyelet: Nyomkövető alkalmazás és lokátor. Követés az egész családnak.",
   "title": "Find my kids: GPS nyomkövető",
-  "version": "2.13.19-google",
+  "version": "2.13.22-google",
   "video": null
 }

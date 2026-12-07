@@ -1,5 +1,5 @@
 {
-  "_scanned": "2026-11-30",
+  "_scanned": "2026-12-07",
   "containsAds": false,
   "contentRating": "Per tutti",
   "description": "Findmykids è un localizzatore GPS e un’app di controllo genitori per i genitori. Con l’app vedi la posizione di tuo figlio sulla mappa in tempo reale, ricevi un avviso quando arriva a scuola o torna a casa e imposti limiti al tempo di utilizzo del suo cellulare.\r\n\r\n<b>Come funziona</b>\r\n1. Installa Findmykids sul tuo telefono, crea una cerchia familiare e ricevi un codice di invito.\r\n2. Installa Findmykids sul cellulare di tuo figlio e inserisci il codice. Tuo figlio vede l’app e accetta di condividere la sua posizione.\r\n3. Tuo figlio compare sulla tua mappa. Aggiungi altri familiari per vedere tutta la famiglia in un unico posto.\r\n\r\n<b>Funzioni</b>\r\n• Geolocalizzazione in tempo reale e percorsi: il localizzatore GPS mostra dove si trova tuo figlio adesso, il percorso fatto e i luoghi visitati oggi.\r\n• Localizzatore per la famiglia e condivisione della posizione: tutta la famiglia su un’unica mappa, per sapere che ognuno è arrivato a casa.\r\n• Luoghi e avvisi: aggiungi la scuola, la casa o la palestra e ricevi una notifica quando tuo figlio arriva o va via.\r\n• Controllo genitori e tempo di utilizzo: limite giornaliero per il cellulare, blocco delle app e dei giochi che scegli e blocco del telefono a orari stabiliti per la scuola, i compiti o la notte. Chiamate e messaggi restano disponibili, così tuo figlio può sempre contattarti.\r\n• Statistiche delle app: quanto tempo tuo figlio passa su app e giochi durante l’orario scolastico.\r\n• Pulsante SOS: in caso di emergenza tuo figlio preme SOS e ricevi subito un avviso con la sua posizione.\r\n• Audio circostante: senti cosa succede intorno a tuo figlio quando non risponde, per essere sicuro che vada tutto bene.\r\n• Segnale forte: suona anche in modalità silenziosa o in fondo allo zaino. Funziona anche come localizzatore del cellulare quando tuo figlio non lo trova.\r\n• Avvisi sulla batteria: una notifica quando il suo cellulare si sta scaricando.\r\n• Chat di famiglia: messaggi vocali e sticker.\r\n• Orologi GPS: collega uno smartwatch GPS per bambini al posto del telefono.\r\n\r\n<b>Un’unica app al posto di tante</b>\r\nFindmykids riunisce un GPS tracker per bambini, un localizzatore per tutta la famiglia e il controllo genitori. Se hai già usato Family Link, la configurazione ti sembrerà familiare: la stessa app su entrambi i telefoni, e gestisci tutto dal tuo.\r\n\r\n<b>Domande dei genitori</b>\r\nCome collego il cellulare di mio figlio?\r\nInstalla Findmykids anche sul suo cellulare e inserisci il tuo codice di invito, oppure collega un orologio GPS.\r\n\r\nServe ancora Pingo?\r\nNo. Pingo non è più necessario: installa Findmykids su entrambi i telefoni.\r\n\r\nFindmykids è gratis?\r\nTutte le funzioni sono gratuite durante il periodo di prova, che inizia quando colleghi il dispositivo di tuo figlio. Finita la prova, la posizione in tempo reale resta gratuita e le altre funzioni richiedono un abbonamento.\r\n\r\nMio figlio saprà che l’app è installata?\r\nSì. Findmykids è pensata per i genitori. L’app sul telefono del figlio è visibile e va usata solo se tuo figlio ne è al corrente e dà il suo consenso.\r\n\r\nFunziona con iPhone?\r\nSì. Genitore e figlio possono usare Android o iPhone in qualsiasi combinazione.\r\n\r\nAnche un secondo genitore può vedere la posizione di mio figlio?\r\nSì. Condividi l’accesso con l’altro genitore o con la babysitter dall’app.\r\n\r\n<b>Privacy</b>\r\nI dati di localizzazione di tutta la famiglia sono protetti. I dati personali sono conservati nel rispetto del GDPR e delle leggi applicabili.\r\n\r\n<b>Autorizzazioni</b>\r\n— posizione, anche in background: posizione di tuo figlio e avvisi sui luoghi;\r\n— microfono: messaggi vocali e Audio circostante;\r\n— fotocamera e foto: avatar;\r\n— contatti: rubrica dell’orologio GPS;\r\n— servizi di accessibilità: limiti di tempo di utilizzo sul telefono del figlio;\r\n— notifiche: avvisi e messaggi in chat.\r\n\r\nAssistenza: chat nell’app o support@findmykids.org\r\nContratto d’uso: https://findmykids.org/docs/terms-of-use/android/en\r\nInformativa sulla privacy: https://findmykids.org/docs/privacy-policy/android/en",
@@ -7,22 +7,22 @@
   "genre": "Genitori",
   "headerImage": "https://play-lh.googleusercontent.com/j4ULfbEHZk5u-WHihagFWFyZyIhDC-eGz5qXgOUXZXnOCxgofUZZvhGPsIg2pw2246MQM3FocEQQ0AmfJHdW0Fs",
   "histogram": [
-    80775,
-    31594,
-    82563,
-    183309,
-    1699319
+    80585,
+    31512,
+    82971,
+    180848,
+    1703573
   ],
   "icon": "https://play-lh.googleusercontent.com/1xxhEalJmQZPdCdHbJ2cfABAmZn5vVB5kWPro0JjVmBAUHWLWfE0eKjQH3nO9IkQJCV7q3-Yu5-jWpLt_wdY",
   "inAppProductPrice": "0,39 USD - 999,99 USD per articolo",
   "installs": "50.000.000+",
-  "lastUpdatedOn": "27 nov 2026",
+  "lastUpdatedOn": "4 dic 2026",
   "metrics": {
     "minInstalls": 50000000,
-    "ratings": 2077592,
-    "realInstalls": 83596693,
-    "reviews": 13068,
-    "score": 4.6311336
+    "ratings": 2079582,
+    "realInstalls": 83673255,
+    "reviews": 13074,
+    "score": 4.6326704
   },
   "price": 0,
   "screenshots": [
@@ -53,6 +53,6 @@
   ],
   "summary": "Localizzatore GPS per figli e famiglia: posizione cellulare e controllo genitori",
   "title": "Find my kids: gps tracker",
-  "version": "2.13.19-google",
+  "version": "2.13.22-google",
   "video": null
 }
