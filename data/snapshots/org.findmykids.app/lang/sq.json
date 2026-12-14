@@ -1,5 +1,5 @@
 {
-  "_scanned": "2026-12-07",
+  "_scanned": "2026-12-14",
   "containsAds": false,
   "contentRating": "Të gjithë",
   "description": "<b>Find my kids është një aplikacion gjurmues i orës GPS & telefonit të fëmijës</b>\r\n\r\nFind my kids është një aplikacion gjurmues GPS për prindërit që shqetësohen kur fëmija mungon dhe nuk dëgjojnë thirrjet e tyre:\r\n\r\n<b>Lokatori GPS</b> - shikoni vendndodhjen e fëmijës në hartë dhe historikun e lëvizjeve gjatë ditës, sigurohuni që fëmija të mos vizitojë vendet e rrezikshme;\r\n<b>Zëri përreth</b> - dëgjoni se çfarë po ndodh rreth fëmijës tuaj, për të kuptuar që ata janë të sigurt dhe në shoqëri të mirë;\r\n<b>Sinjal me zë të lartë</b> - dërgoni sinjal me zë të lartë në telefonin e fëmijës nëse e ka lënë në çantë ose në modalitetin e heshtur.\r\n<b>Kontrolli i aplikacioneve</b> - zbuloni se cilat aplikacione fëmija ka përdorur në shkollë, nëse ata luajnë në klasë në vend që të mësojnë;\r\n<b>Kontroll sigurie</b> - merrni njoftime kur fëmija arrin në shkollë, kthehet në shtëpi ose arrin në një destinacion alternativ (këtë funksion mund ta aktivizoni manualisht).\r\n<b>Kontrolli i baterisë</b> - kujtojani fëmijës të ngarkojë telefonin në kohë e duhur. Aplikacioni do të dërgojë një njoftim nëse bateria është në nivel të ulët.\r\n<b>Biseda familjare</b> - komunikoni me fëmijën në një bisedë me ilustrime humoristike.\r\n\r\n<b>Aplikimi për kontroll prindëror</b>\r\n\r\nAplikacioni Find my kids është i destinuar vetëm për sigurinë e familjes dhe kontrollin prindëror. Aplikacioni nuk duhet të instalohet në një telefon në mënyrë të fshehtë; ju duhet të merrni lejen se fëmija e aprovon. Të dhënat personale ruhen në përputhje të rreptë me legjislacionin dhe politikat e GDPR.\r\n\r\n<b>Si funksionon aplikacioni Find my kids:</b>\r\n\r\n1) Instaloni aplikacionin Find my kids në telefonin tuaj;\r\n2) Zgjidhni cilën pajisje doni të lidheni: telefonin e fëmijës ose orën GPS;\r\n3) Instaloni Find my kids edhe në telefonin e fëmijës dhe futni kodin e ftesës, ose shkruani numrin e kartës SIM të orës GPS.\r\n\r\n<b>Nëse fëmija ka telefon të zgjuar:</b>\r\n\r\nInstaloni Find my kids edhe në telefonin e fëmijës tuaj dhe futni kodin e ftesës. Pingo nuk nevojitet më: instaloni Find my kids në të dy telefonat. Në aplikacion fëmija juaj do të jetë në gjendje të komunikojë me ju, dhe në rast rreziku, mund të shtypë butonin e urgjencës. Kur fëmija shtyp butonin SOS, menjëherë do të merrni sinjal alarmi në telefonin tuaj.\r\n\r\nJu mund të përdorni të gjitha funksionet falas, gjatë periudhës së provës pas lidhjes së pajisjes së fëmijës. Në fund të kësaj periudhe në versionin falas do të keni mundësi të shihni vendndodhjen e fëmijës në internet. Për të përdorur të gjitha funksionet, duhet të bëni abonim.\r\n\r\n<b>Aplikacioni Find my kids kërkon lejet e mëposhtme:</b>\r\n\r\n- Të drejt përdorimi të kamerës dhe fotografive – për të instaluar avatarin e fëmijës\r\n- Të drejt përdorimi të kontakteve – për të plotësuar numëratorin telefonik për orën GPS\r\n- Të drejt përdorimi të mikrofonit – për të dërguar mesazhe me zë në bisedë\r\n- shërbimet e aksesueshmërisë - për të kufizuar kohën në ekranin e smartphone\r\n\r\n<b>Nëse fëmija ka orë GPS:</b>\r\n\r\nLidheni atë me aplikacionin e besueshëm Find My Kids me një ndërfaqe të lokalizuar dhe mbështetje teknike. Aplikacioni është i përshtatshëm për çdo pajisje të Smart Baby Watch, Smart Age Watch, Smart Pet Tracker, Smart Tracker dhe të ngjashme.\r\n\r\nNëse jeni duke kërkuar për të blerë një orë smart me GPS të re, për fëmijë, do ju rekomandonim të provonit modelet Smart Baby Watch si Q8, W10, Q360, DS18, G10, dhe I8. Zgjedhje të tjera të mira do të ishin W8, Q50, dhe Q80. Nëse jeni të interesuar për diçka më të ndërlikuar, mund të shikoni Tiroki Q8, OJOY A1 ose ndonjë orë nga Amoto.\r\n\r\nNë rast problemeve teknike, gjithmonë mund të kontaktoni mbështetjen tonë 24/7 përmes bisedës në aplikacion ose të dërgoni e-mail në support@findmykids.org.",
@@ -7,33 +7,33 @@
   "genre": "Prindërimi",
   "headerImage": "https://play-lh.googleusercontent.com/j4ULfbEHZk5u-WHihagFWFyZyIhDC-eGz5qXgOUXZXnOCxgofUZZvhGPsIg2pw2246MQM3FocEQQ0AmfJHdW0Fs",
   "histogram": [
-    80585,
-    31512,
-    82971,
-    180848,
-    1703573
+    81318,
+    31549,
+    82809,
+    178740,
+    1707041
   ],
   "icon": "https://play-lh.googleusercontent.com/1xxhEalJmQZPdCdHbJ2cfABAmZn5vVB5kWPro0JjVmBAUHWLWfE0eKjQH3nO9IkQJCV7q3-Yu5-jWpLt_wdY",
   "inAppProductPrice": "0,39 US$ - 999,99 US$ për artikull",
   "installs": "50 000 000+",
-  "lastUpdatedOn": "4 dhj 2026",
+  "lastUpdatedOn": "10 dhj 2026",
   "metrics": {
     "minInstalls": 50000000,
-    "ratings": 2079582,
-    "realInstalls": 83673255,
-    "reviews": 13074,
-    "score": 4.6326704
+    "ratings": 2081550,
+    "realInstalls": 83763615,
+    "reviews": 13082,
+    "score": 4.6327467
   },
   "price": 0,
   "screenshots": [
-    "https://play-lh.googleusercontent.com/k7ArhzlCp6-lvxaU8zcJqy5IoP7b-5EIkFkhKodssMAXZEPfOxijMwd1Aw_8ML21Ge2IttcT0VijJkJ8kRZy0g",
-    "https://play-lh.googleusercontent.com/zpiiZaqZ5Y_OwzxoA4PrCWue_bQKc5ZqCwRiKB1EbSUJ2PVrfENL3mRhXT2gjdr95tZI2ymSKSjmdIaIK5Xa",
-    "https://play-lh.googleusercontent.com/3i6X78FGwJEplz7Q-TSQKbcU32ynyDGDHEbCVvclzf2btAXcX-aXUcM-IFcePEnseG9Z_5NhKASKdp8tAydYMw",
-    "https://play-lh.googleusercontent.com/_g6TepSUuYxNBiWTLOsjhiC60Qo0ENEwy9QgSo9GFVr5RDYd5TgG4uFBmPUgFM9vv1ZPm9Q5NK9EyV5ClWlKow",
-    "https://play-lh.googleusercontent.com/rg5LucSXR5n9Am4LMrpLQWls69dAtwcvIr81c6PD2kqSN2ELgbo1HMKN36Vz-JUKaQUgqzioz8-ozywrF47LSw",
-    "https://play-lh.googleusercontent.com/zEFM4ZJDyK0YaQoEcu9Yei3ClrM_lSKyutu638AQSW6mj47KBh4h5S09y8TOvrdgYs4wHG8dQ0sMfJCveOJ4YsU",
-    "https://play-lh.googleusercontent.com/ckWRr3F-Z8ZJd3u6dHbIQ_YCtr9iw2ksP4ckxIEFRMAUGejuUDTYF33_piX0Pto4c1XFSuo2Hhxzvp_i-VnG8g",
-    "https://play-lh.googleusercontent.com/VHDrm0DgB0ff06cBhhPsh1dv6wh9SynzXqd0G2K1aFT5TVCL0JAmzJsj_5bUQz1VAbwbh4nQrbe4n0FOoCYH",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaokyCxOVpgAp683CMwp5otpbPJCRAXzrNyqMwUsM3frx1hBUg8RjJt1-hFCQKIXlPfZF1FKnN1Hfy33n1lTa-3x3ulZmY",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbPxHFfy0PVMK-VHkssX8ApBCrN_qe8nyclR_5_TjO4W0iFeaYwTJLXUtmf9GZD_EpgjHi4malWDgWisGhD2T7vpd2mve8",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphacKAeeKzOjbNWSm8CZumRt86yqYzVLn0DH5dze4dbdxAmHEOK6_divCu1daclAglOd2CwzlzFp1iVxW2w6rg9ZgF-5APo",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYrVrywwXgHDDBO4CpH6P0JocoSTF42BuR10OLYAWMQNUQ_FedMR394YpxqclW7offZ5UX8_XD7rO7j9erWYhw_IR6GuMw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbwUp5-o-2Gq0ujXmRxDoiozkNtI46PRJFW0eo7LJx4SE_LFLYYplNqUbkx3Mn0eQEsGQttVhLUuTtoV_zZWPWyheOzyGP9",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZk--2EgsEMLRnfA4MRjWX4sytwY4sxmwtvhatVE2EB1b4dN3m0geRtT19ZIPnQEo2MOxN5fpt9luXqylTB7b-7M20YMA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbHGDhRBUmpyCocrBF9lszxEHaT_7TwbPkoIELtrTvvsqoq83VA4m--hPHVRlZnDsEMdmU1O8QpumKDzITMSzWi1erPKIk",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaGlCbIM45Se98C6zA-XaG8Wxh1n6dXK5aG8Ydph6Z4XhKRNKc0O3_anks8LXkcTDTyFogx4F6dUj0ARJqG2TFHSkJOwOKw",
     "https://play-lh.googleusercontent.com/ik97HWe1CDDh9UiN2YInDf0fYvjbVZL8Q1RopwE4gDZNPrk4DNQ2tI6cGbX-mLLnFDb1jFotoh7Ld1Pi8mSK",
     "https://play-lh.googleusercontent.com/DQ3nE2vQPkVkbIdxkFbRLSphS7JasZBObf01tl48MKiPGTIVf5Qoj2zcmR40nO8p2XZFtAjext0WPw3ZnCAL9w",
     "https://play-lh.googleusercontent.com/XIcqxwWWbA-XRZQ-v4ot7IkDQxGO6HJpGpFJ7vT90HlB_wOVWmHmPhDdy9co34PROfWIo4G-xiuc7ON6bT4ovg",
@@ -53,6 +53,6 @@
   ],
   "summary": "Gjurmues familjar - Ora fëmijës GPS & vendndodhja në telefon dhe zëri përreth",
   "title": "Find my kids: Fëmijë Gjurmues",
-  "version": "2.13.22-google",
+  "version": "2.13.28-google",
   "video": null
 }

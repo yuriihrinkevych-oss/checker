@@ -1,6 +1,6 @@
 {
   "_lang": "et",
-  "_scanned": "2026-12-07",
+  "_scanned": "2026-12-14",
   "containsAds": false,
   "contentRating": "PEGI 3",
   "description": "Find my kids on pere GPS jälgija lapse turvalisuse ja vanemliku kontrolli jaoks.\r\nPaigalda rakendus Find my kids oma telefoni ja ka lapse telefoni või ühenda GPS-kell.\r\n\r\nFind my kids on vanematele mõeldud rakendus, mis aitab teil vähem muretseda, kui lapsed ei ole teiega ega kuule teie kõnesid:\r\nGPS lokaator - vaadake lapse asukohta kaardil ja liikumise ajalugu päeval, veenduge, et laps ei külasta ohtlikke kohti;\r\nÜmbruse heli - kuulete, mis toimub lapse ümber, ja saate olla kindel, et kõik on korras;\r\nVali signaal - saatke lapse telefoni vali signaal, kui ta on jätnud telefoni seljakotti või vaiksele režiimile ega kuule helinat;\r\nRakenduste kontroll - saage teada, mis rakendusi ta koolis olles kasutab ja kas ta tunnis õppimise asemel hoopis mängis;\r\nTurvalisuse kontroll - kontrollige, kas laps on õigel ajal kooli jõudnud - saage teateid tema kooli jõudmise, tegevuste ja koju jõudmise kohta;\r\nAku kontroll - tuletage lapsele meelde aku laadimist õigel ajal, rakendus saadab teate kui aku on varsti tühi;\r\nPere vestlus – kasutage lapsega suhtlemisel lõbusaid kleepekaid;\r\nKiitus - kiitke last heade hinnete eest, saates talle südameid!\r\n\r\nRakendus vanemlikuks kontrolliks\r\n\r\nFind my kids rakendus on mõeldud ainult pere turvalisuseks ja vanemlikuks kontrolliks.\r\nRakendust ei saa paigaldada telefoni salaja, kasutamine on võimalik ainult lapse nõusolekul.\r\nIsikuandmeid talletatakse vastavalt seadusele ja GDPR reeglitele.\r\n\r\n\r\nKui lapsel on nutitelefon:\r\nPaigaldage Find my kids ka lapse telefoni ja sisestage kutsekood. Pingot pole enam vaja: paigaldage Find my kids mõlemasse telefoni. Rakendus töötab lapse telefonis GPS lokaator režiimis. Rakenduses saab laps teiega suhelda ja ohu korral vajutada häire nuppu. Kui laps vajutab SOS nuppu, saate kohe häiresignaali oma telefoni.\r\n\r\nKui lapsel on GPS-kell:\r\nÜhendage usaldusväärne Find my kids rakendus lokaliseeritud liidese ja tehnilise toega.\r\nRakendus sobib seadmetele Smart Baby Watch, Smart Age Watch, Smart Pet Tracker, Smart Tracker jms.\r\n\r\nKuidas Find my kids rakendus töötab:\r\n1) paigaldage Find my kids rakendus oma telefoni ja saage kutsekood;\r\n2) valige ühendatav seade: lapse telefon või GPS-kell;\r\n3) paigaldage Find my kids ka lapse telefoni ja sisestage kutsekood või sisestage GPS-kella SIM-kaardi number.\r\n\r\nPärast lapse seadme ühendamist käivitub testperiood, mille vältel saate kasutada kõiki teenuse funktsioone tasuta. Tasuta versiooni puhul säilib testperioodi lõppedes võimalus näha lapse asukohta onlainis. Kõigi funktsioonide kasutamiseks peab teil olema tellimus.\r\n\r\nFind my kids rakendus küsib järgmisi lube:\r\n- ligipääs asukohale, sh taustal – lapse asukoha näitamine ja kohateavitused\r\n- ligipääs kaamerale ja fotodele – lapse pildi lisamine\r\n- ligipääs kontaktidele – GPS-kellas telefoniraamatu täitmine\r\n- ligipääs mikrofonile – vestlusaknas helisõnumite saatmine\r\n- teenustele ligipääsemine - et piirata nutitelefoni kasutamise aega\r\n\r\nNimekiri toetatud GPS-kelladest:\r\nKui olete mõelnud osta uue lastele mõeldud GPS-kella, soovitame teil proovida Smart Baby Watch-i mudeleid, nagu Q8, W10, Q360, DS18, G10 ja I8. Teised head valikud on ka W8, Q50 ja Q80. Kui olete huvitatud aga millestki keerulisemast, pakume teile mudeleid Tiroki Q8 või OJOY A1 või mõnda Amoto kella.\r\n\r\nTehniliste probleemide korral võite alati rakenduses oleva vestluse kaudu meie 24/7 klienditoega ühendust võtta või saata e-kirja aadressile support@findmykids.org.",
@@ -8,33 +8,33 @@
   "genre": "Lapsevanematele",
   "headerImage": "https://play-lh.googleusercontent.com/j4ULfbEHZk5u-WHihagFWFyZyIhDC-eGz5qXgOUXZXnOCxgofUZZvhGPsIg2pw2246MQM3FocEQQ0AmfJHdW0Fs",
   "histogram": [
-    65000,
-    22350,
-    59126,
-    156810,
-    1776295
+    65454,
+    22403,
+    59013,
+    156422,
+    1778256
   ],
   "icon": "https://play-lh.googleusercontent.com/1xxhEalJmQZPdCdHbJ2cfABAmZn5vVB5kWPro0JjVmBAUHWLWfE0eKjQH3nO9IkQJCV7q3-Yu5-jWpLt_wdY",
   "inAppProductPrice": "0,29 € – 719,99 €, kui arveldatakse Play kaudu",
   "installs": "50 000 000+",
-  "lastUpdatedOn": "4. dets 2026",
+  "lastUpdatedOn": "10. dets 2026",
   "metrics": {
     "minInstalls": 50000000,
-    "ratings": 2079582,
-    "realInstalls": 83673255,
-    "reviews": 371698,
-    "score": 4.710464
+    "ratings": 2081550,
+    "realInstalls": 83763615,
+    "reviews": 371989,
+    "score": 4.710083
   },
   "price": 0,
   "screenshots": [
-    "https://play-lh.googleusercontent.com/1ZtTKVQTcg_1ZW85h4zz1ooad0jD2EiEgMnIXkjHzcY7WqgeoA7gRAOZ9b0o17S5WhGuwKvnec8jexLcUf3npA",
-    "https://play-lh.googleusercontent.com/McQ9d7yUONNkGigPJBeQQZTNyHQWCz6cGI-WDTzEmZwVxL_4TnsBCJfRaWqX01xEBYzw4FFx3M4PYm2J0EEKYQ",
-    "https://play-lh.googleusercontent.com/_xocu_fcxLhT9ym-f9uN5gUpbRY8UKLKauLyXIyJGPp_aVgeT0BU-PTm9pIVm386yGfXGcA9FirkdYlQuUsMqF8",
-    "https://play-lh.googleusercontent.com/U-FseHipSrMxpijiDRXfj85R7d4tnF5gQQk8V0lbtnyRwmXJ3Y5H_I3e3gnjWeqrPIlTxkZbrfMnXic67eYC",
-    "https://play-lh.googleusercontent.com/IYYWIlaLvT4-nd9CI_bio-Zu41hkXitlCVpG1w3x4pjQDqzeBjhJ2XUi8PG3Sa7B74WH97FX3YPtO6ee-f99",
-    "https://play-lh.googleusercontent.com/k-kkwiRMdbPeDvsgWGzOGZYJNcCRrrLa0lwIIR7xpS080PuyP3GmlaMMu7LbE2YkpCO9w6VO3HfBy8Hzwtu78A",
-    "https://play-lh.googleusercontent.com/Y-LPUcZOBHS05XTeckzHY11TfooVL7GJ6YTkbGQcr_YH70jFs056w_Gsnw6Y0ERKrFhAXumi-QttIJwXtWinM70",
-    "https://play-lh.googleusercontent.com/YIFkXUU9xgEHFFe0FA9YJNxR1ZBJKOiKRikekrOsdJJL8s67f_0DZHhxqvMu2EYU0L_7krDGB5Xo2gxasovxWw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbGjulchMcfHEHDNtVVJ3vA2tKxL-71VMkq4v3xVp1lC_r60DOnQD22aw-EX2LRbxtEQbtdUsqQ1VrIRuH65w1H1MnliKk",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphamyAcuB-0udOh1VKTLU03zljGrKg3WkrIkZW230nshW-eNCJFJIWHB5au6eawqlF2IQdhbEz93xoqIExRLN1UJzKMwlA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphar6MstzcpPK3FwmdFLcAMiJvj0I0ZUxpXK5WPvTsCUwxzR6Z_u8j8soVnvO8GJZIQt6pBcMXo6qVAYwpS7DaTryMbyAqE",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZd3Fn_xIskhb3yPhv_VF2OdRn-98qjCJtSifoycmhaxXM1KOF3qFxWifNNwwQANJbNUmoanLuGgQRH9Q-H0rACX1Ylww",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphahWw52aYPkwFGZzUqOPowFXy2DouwpM8pG5_FtZ6vj9XXC2B4zxAfgKy7dOmA_RB5dcrV_-cyrPWgQu0WmuQEdrKmoEb3n",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZaFd1hDVUNrUyglK5aJRNF1z1SKibvt2BSojm2GhK77BdGdJAhDonsNWAh2-HgX_8B7TillbcmhR35cWTgSVuZi2VpJzA",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYxnijxKZRkZ7EiwvKquy-J41Kw70rkaYXGG3vcBwd9Suhy_-j5pX4qZlFzo4VdShy_Hn3JgPY_XCZc_pfAtD368_3s378",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYE7CO18rjD8MKYK_xKMVzMBSPX69wVfXhM6BA-Puzcwtn8acdL_VydrcSHL0bxOZOhecxgRvlBHygZWjlw_ZotZGFHug",
     "https://play-lh.googleusercontent.com/XklUC2s4Np7dPDcZTQrn4xM41XhoZoqo_loxNCQ9bWVIi9RBZznU2pjVcbX1q14f8ah9jxXVNoXVrKR6vHVKSGc",
     "https://play-lh.googleusercontent.com/z8dq5f1qZyjHwRp8ihz2I735NMgjYjKC-IAJ94AXwl-7hyJU_9Fqw2ueuz_1KXW2sLwTL0Wdp0j4ITeYqaqZ",
     "https://play-lh.googleusercontent.com/Oz5jm_j8nFAmMWw3TgxQxOBSulBpQ3F8K61aIX-EXYsbwBqCeL6K9Puq-Ls27rOgiT4WGE6LT50RMWWu3gr1Ag",
@@ -54,6 +54,6 @@
   ],
   "summary": "Pere jälgija - lapse GPS-kell & telefoni lokaator. Online asukoht. Ümbruse heli",
   "title": "Find my kids: GPS Jälgija",
-  "version": "2.13.22-google",
+  "version": "2.13.28-google",
   "video": null
 }

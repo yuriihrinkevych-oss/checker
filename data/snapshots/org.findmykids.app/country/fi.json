@@ -1,6 +1,6 @@
 {
   "_lang": "fi",
-  "_scanned": "2026-12-07",
+  "_scanned": "2026-12-14",
   "containsAds": false,
   "contentRating": "PEGI 3",
   "description": "Find my kids on koko perheen GPS-seurantaan tarkoitettu sovellus lapsen turvallisuuden parantamiseksi. Asenna Find my kids -sovellus omaan puhelimeesi ja myös lapsesi puhelimeen tai yhdistä sovellus GPS-kelloon.\r\n\r\nFind my kids on sovellus vanhemmille, jotka haluavat varmistaa lapsen olevan turvassa, jos lapsesi ei kuule puheluitasi:\r\n\r\nGPS-paikannin - tarkista lapsen sijainti kartalta ja katso, missä lapsesi on liikkunut päivän aikana varmistaaksesi, ettei lapsesi liiku vaarallisilla alueilla\r\nYmpäristön äänet - voit kuulla, mitä lapsesi ympärillä tapahtuu, ja varmistaa, että kaikki on hyvin\r\nÄänisignaali - lähetä äänimerkki lapsesi puhelimeen, jos lapsi ei kuule saapuvaa puhelua puhelimen jäätyä repun pohjalle tai sen ollessa äänettömällä\r\nSovellusten hallinta - katso mitä sovelluksia lapsesi käyttää koulussa ja pelaako lapsesi oppituntien aikana\r\nTurvallisuusominaisuudet - tarkista onko lapsesi saapunut kouluun ajoissa, ja vastaanota ilmoituksia lapsen saapuessa kouluun tai harrastuksiin\r\nAkun valvonta - muistuta lastasi lataamaan puhelimensa ajoissa; sovellus lähettää ilmoituksen, kun akku on loppumassa\r\nPerhechat - viestittele lapsesi kanssa chatissa ja lähetä hauskoja tarroja\r\nKehut - kehu lastasi hyvistä arvosanoista lähettämällä hänelle sydämiä!\r\n\r\nSovellus lapsen seuraamiseen\r\n\r\nFind my kids on vanhemmille tarkoitettu sovellus lasten turvallisuuden tueksi. Henkilökohtaisten tietojen säilyttämisessä noudatetaan lainsäädäntöä sekä tietosuojakäytäntöjen mukaisia ehtoja.\r\n\r\nJos lapsellasi on älypuhelin:\r\n\r\nAsenna Find my kids myös lapsesi puhelimeen ja syötä kutsukoodi. Pingoa ei enää tarvita: asenna Find my kids molempiin puhelimiin. Sovellus toimii lapsen puhelimessa GPS-paikantimena. Sovelluksessa lapsi voi kommunikoida kanssasi sekä painaa hätäpainiketta ollessaan vaarassa. Jos lapsi painaa SOS-painiketta, puhelimeesi lähetetään välittömästi hälytyssignaali.\r\n\r\nJos lapsellasi on GPS-kello:\r\n\r\nYhdistä kello luotettavaan Find my kids -sovellukseen lokalisoidulla käyttöliittymällä, joka tarjoaa myös teknistä tukea. Sovellusta voi käyttää monilla eri laitteilla, kuten Smart Baby Watch, Smart Age Watch, Smart Pet Tracker, Smart Tracker.\r\n\r\nMiten Find my kids -sovellus toimii:\r\n\r\n1) Asenna Find my kids -sovellus puhelimeesi ja saat kutsukoodin\r\n2) Valitse haluatko yhdistää lapsen puhelimen vai GPS-kellon\r\n3) Asenna Find my kids myös lapsen puhelimeen ja syötä kutsukoodi tai syötä GPS-kellon SIM-kortin numero.\r\n\r\nVoit käyttää kaikkia palvelun ominaisuuksia ilmaiseksi kokeilujakson aikana yhdistettyäsi lapsesi laitteen. Ilmaisen kokeilujakson päätyttyä voit ainoastaan nähdä lapsesi sijainnin. Sinun tulee tilata maksullinen versio käyttääksesi kaikkia ominaisuuksia.\r\n\r\nSovellusta ei voi asentaa lapsen puhelimeen salaa: se näkyy lapsen puhelimessa, ja sitä saa käyttää vain lapsen tietäen ja hänen suostumuksellaan. Henkilötietoja käsitellään GDPR:n mukaisesti.\r\n\r\nFind my kids -sovellus pyytää lupaa käyttää seuraavia ominaisuuksia:\r\n\r\n- sijainnin käyttöoikeus, myös taustalla - näyttääksesi lapsen sijainnin ja lähettääksesi paikkailmoituksia\r\n- kameran ja valokuvien käyttöoikeus - ladataksesi lapselle kuvakkeen\r\n- Erikoisominaisuudet - rajoittaa aikaa älypuhelimen näytöllä\r\n- yhteystietojen käyttöoikeus - tallentaaksesi yhteystietoja GPS-kellon osoitekirjaan\r\n- mikrofonin käyttöoikeus - lähettääksesi ääniviestejä chatissa\r\n\r\nLuettelo tuetuista GPS-kelloista:\r\n\r\nJos etsit uutta GPS kelloa lapsellesi, suosittelemme koettamaan yhtä Smart Baby Watch malleista, kuten esimerkiksi Q8, W10, Q360, DS18, G10 ja I8. Jos haluat jotakin monimutkaisempaa, voit miettiä esimerkiksi Tiroki Q8 tai OJOY A1, tai jotakin kelloa Amotolta.\r\n\r\nJos kohtaat teknisiä ongelmia sovelluksen käytössä, voit aina ottaa yhteyttä 24/7 palvelevaan asiakastukeemme sovelluksen chatin kautta tai lähettämällä sähköpostia osoitteeseen support@findmykids.org.",
@@ -8,33 +8,33 @@
   "genre": "Vanhemmuus",
   "headerImage": "https://play-lh.googleusercontent.com/j4ULfbEHZk5u-WHihagFWFyZyIhDC-eGz5qXgOUXZXnOCxgofUZZvhGPsIg2pw2246MQM3FocEQQ0AmfJHdW0Fs",
   "histogram": [
-    65000,
-    22350,
-    59126,
-    156810,
-    1776295
+    65454,
+    22403,
+    59013,
+    156422,
+    1778256
   ],
   "icon": "https://play-lh.googleusercontent.com/1xxhEalJmQZPdCdHbJ2cfABAmZn5vVB5kWPro0JjVmBAUHWLWfE0eKjQH3nO9IkQJCV7q3-Yu5-jWpLt_wdY",
   "inAppProductPrice": "0,29 €–719,99 €, jos laskutetaan Playn kautta",
   "installs": "50 000 000+",
-  "lastUpdatedOn": "4.12.2026",
+  "lastUpdatedOn": "10.12.2026",
   "metrics": {
     "minInstalls": 50000000,
-    "ratings": 2079582,
-    "realInstalls": 83673255,
-    "reviews": 371698,
-    "score": 4.710464
+    "ratings": 2081550,
+    "realInstalls": 83763615,
+    "reviews": 371989,
+    "score": 4.710083
   },
   "price": 0,
   "screenshots": [
-    "https://play-lh.googleusercontent.com/b0DxGojXqRGMweMVnjTmsFx1ISm9llBp5p0UIfh6Yk2ixVAy2LKg33UYuUxRl_xTBbnRxYUbN1KixrQ1Qf5DR9g",
-    "https://play-lh.googleusercontent.com/FKVCPtV6Z70yYuZS4tltTD9OVBvaxekHPsvBL0-y9eOaSJHiP1pQoWdOTFaKMTpDTuSbkCxwTvdabZTTqWyB",
-    "https://play-lh.googleusercontent.com/sRov-n5xNoEz_6AfS2YZZB9-JbnGntg2sRZtGQZffC8RbbMkgOkWe4tlukObuOMFLZy425vgQpm-4AtFmi3ETg",
-    "https://play-lh.googleusercontent.com/2djN_gNhW_pAUf_0X_im3LIbCsHZVdQ3M_C6Orc-dDmThR_PNSVHkR4Kjx_GKPQla-5bX1JzdY6SCGUefL5ovw",
-    "https://play-lh.googleusercontent.com/gJsQbNJnH6rojtqx-mMAvP1Zyo6MprvegYY_PlUNNeG8O4ILEV96kNzbxxcPHjKQ_qFFlVCoPcxtlbhbgHepYA",
-    "https://play-lh.googleusercontent.com/o7hEauyfQZqUxMTr6iOjWORLyMI_HhMuEBtIgo0xt81FDi1nXAUPdbfQdYTFkdy1k3vajQ2vLZ2flZ345EauvQ",
-    "https://play-lh.googleusercontent.com/HNQAVKFnpN_Vv3XOjdEp-q27rH9o81QN8Jcqu0dQlF-ZdMgSDdkj5T1ucBXD5S9oH0zrzTsDU7kBc_sLw6I",
-    "https://play-lh.googleusercontent.com/Qs0OoRAzks0mc2rYzAtsbMiLVX0iN8YFzRmfDsJTV0oKQ-um3wYkWu6SBpXajEJEypvsW1g5rFRXlnxrVZ7Qudc",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYpb-hdHHnTJWP4DqAZkCCjNSe9XA48h6qajdHEc5L3N5OH8xYIuR-qBjfVV0r54MZw25W_dDHAqV7Hi6aZR1tFVnh0Hfg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaT5KCNDcOgyfUWN9GR7fEwABbIfdkSPLjKZYg44WtJJ0bna8w2nlYlz8QlaHogzHcNdsRiK_i8yaB2KKb4VxoLfixH-jc",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZyUHqYgmGLNoi19EoYSy5zVF9SJE4yKvATLXv9J3g_mF_sc6gvs3ih7C7xWRUycZyLm3b45u5mVF3D9ih_E-xKSS4jdg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaxcX9tvOGWzq6tycXqBReXdUcGSB-aMrM6bs67-bL9NzwXrrvif6vBZU5NByX1Fh4Kac40WSHpJaVNXCaIh6_TVgli6O8",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZNVmtgUXr2RoUoKeoBZzKvcZoxhJ6T1e7iwwHLZWD8rwJ924CWuI2gJF2r7Bj0Gm0CEPI802otoPeVAbMCLmwDQ-F7-Q",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ3YAXK3VSxWrBYm5NdvcBT7rcQuqzkkjw1Ct4efLer8mT_5SZSme-5btIXhN_wOVUmTR1CU-nlHSfc4_mf5clQRpzc4A",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYdQYwTXwzsvPAzg8q8qWUvcCLjAAM_X7iRwPq4Qbp3oJjb25eUuqXI_MBZb-GrVnLRuCS-gxHbTUbSfDkvGSxchaHS4SCb",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZAizWzy_dccGOIwKrzTAZN9wGDnFR4M7hLQcISgjRtr05mADvRAZq_cgXsuPUYqe3XG-8AycHhri5VOr5_oZxSqBN0gg",
     "https://play-lh.googleusercontent.com/nWI3yyIBGBBtzKTjUD82GUxy3I7mpJBejDzR9o2bptvR31lOx3VuY8YJOm4Sj9mOI2et6-wbIgZMGNiChnWG",
     "https://play-lh.googleusercontent.com/gj3CKDwY_B3iXpCJ2vEy7TZT5WaZ5q7CwISo2HdpJv3LPzWdJxI-E264KQEm04vD6Rt6erQF3y93vthDpD_Xd7M",
     "https://play-lh.googleusercontent.com/4lywdqSyN0kIuAOvA0j_I5NiCNIBEp0NRtI8jKQ0LRInKW8ux1-BUb0O6mBuFYkYBjp5HOLXOhyqKWw2PBupdA",
@@ -54,6 +54,6 @@
   ],
   "summary": "Perheen seuranta: lapsen GPS-kellon ja puhelimen paikannin. Sijainti",
   "title": "Findmykids: GPS koululaisille",
-  "version": "2.13.22-google",
+  "version": "2.13.28-google",
   "video": null
 }

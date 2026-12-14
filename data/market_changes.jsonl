@@ -57,3 +57,8 @@
 {"date": "2026-11-30", "app_id": "org.findmykids.app", "type": "base_changed", "old": "Findmykids: Location tracker", "new": "Findmykids: Location tracker", "followed": 75}
 {"date": "2026-11-30", "app_id": "find.my.friends.family.phone.gps.location.device.tracker.locator", "type": "lang_added", "langs": ["en-GB"]}
 {"date": "2026-12-07", "app_id": "com.isharing.isharing", "type": "lang_removed", "langs": ["en-IN"]}
+{"date": "2026-12-14", "app_id": "net.familo.android", "type": "own_screens_added", "langs": ["ar", "en-AU", "en-GB", "en-IN", "id", "ms", "pl", "ru", "sv", "vi"]}
+{"date": "2026-12-14", "app_id": "net.zenrindatacom.itsmodelivery", "type": "lang_removed", "langs": ["en-AU"]}
+{"date": "2026-12-14", "app_id": "com.life360.android.safetymapd", "type": "lang_added", "langs": ["en-AU"]}
+{"date": "2026-12-14", "app_id": "org.findmykids.app", "type": "own_screens_added", "langs": ["bn", "kn", "sw", "ta", "te"]}
+{"date": "2026-12-14", "app_id": "com.isharing.isharing", "type": "lang_added", "langs": ["en-IN"]}
