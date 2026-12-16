@@ -7,11 +7,11 @@
   "genre": "Communication",
   "headerImage": "https://play-lh.googleusercontent.com/aOyJlomq1KevZyaeufRspaJ5QT6KB8uDejAZMtcAZV5tAhNWqxS5bqAZL7mH7PhY35MxaPkXyIiiGvagoUoR9g",
   "histogram": [
-    22230,
-    14759,
-    14759,
-    16581,
-    185499
+    22235,
+    14763,
+    14763,
+    16585,
+    185539
   ],
   "icon": "https://play-lh.googleusercontent.com/g_FlgIrM9oMubvKbMvgcFubkkLKBXA6kw6-x3pH-rTXzivtFjdy7Y4bTxDxVp32hXsGXGgE_kJUXJql2VJfG",
   "inAppProductPrice": "£2.26 - £124.99 if billed through Play",
@@ -19,7 +19,7 @@
   "lastUpdatedOn": "Dec 12, 2026",
   "metrics": {
     "minInstalls": 10000000,
-    "ratings": 254378,
+    "ratings": 254434,
     "realInstalls": 33660077,
     "reviews": 311,
     "score": 4.2919707

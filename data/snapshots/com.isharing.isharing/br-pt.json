@@ -7,11 +7,11 @@
   "genre": "Comunicação",
   "headerImage": "https://play-lh.googleusercontent.com/aOyJlomq1KevZyaeufRspaJ5QT6KB8uDejAZMtcAZV5tAhNWqxS5bqAZL7mH7PhY35MxaPkXyIiiGvagoUoR9g",
   "histogram": [
-    8451,
-    2229,
-    5340,
-    19338,
-    218966
+    8468,
+    2246,
+    5357,
+    19200,
+    219108
   ],
   "icon": "https://play-lh.googleusercontent.com/g_FlgIrM9oMubvKbMvgcFubkkLKBXA6kw6-x3pH-rTXzivtFjdy7Y4bTxDxVp32hXsGXGgE_kJUXJql2VJfG",
   "inAppProductPrice": "R$ 2,99 – R$ 669,99 por item",
@@ -19,10 +19,10 @@
   "lastUpdatedOn": "12 de dez. de 2026",
   "metrics": {
     "minInstalls": 10000000,
-    "ratings": 254378,
+    "ratings": 254434,
     "realInstalls": 33660077,
     "reviews": 3250,
-    "score": 4.7223353
+    "score": 4.722449
   },
   "price": 0,
   "screenshots": [

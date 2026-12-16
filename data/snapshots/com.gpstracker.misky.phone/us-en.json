@@ -7,11 +7,11 @@
   "genre": "Maps & Navigation",
   "headerImage": "https://play-lh.googleusercontent.com/jpbbDdNudcHrMsxHuJqmFPX9w-Q9m2fcsHM2wENaVFkOxOSlRNdnBvf8wgXWZkZQRYGssYb5_CKMi4MFE9dS",
   "histogram": [
-    7132,
-    996,
-    1533,
-    2760,
-    13497
+    7133,
+    997,
+    1534,
+    2761,
+    13500
   ],
   "icon": "https://play-lh.googleusercontent.com/_YyxPfCCAbB-K2DRvnN4A3MFuJh-bT1BJJT8UQOmEeENV3GGVNaMGzvc4YgN606NBMKe4OUwP3MW4mnTM1Lr",
   "inAppProductPrice": null,
@@ -19,8 +19,8 @@
   "lastUpdatedOn": "Aug 14, 2026",
   "metrics": {
     "minInstalls": 5000000,
-    "ratings": 26074,
-    "realInstalls": 7775187,
+    "ratings": 26080,
+    "realInstalls": 7784035,
     "reviews": 84,
     "score": 3.5588236
   },

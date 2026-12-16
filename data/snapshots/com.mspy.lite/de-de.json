@@ -7,11 +7,11 @@
   "genre": "Lifestyle",
   "headerImage": "https://play-lh.googleusercontent.com/MuDbXL4RsPm2U4xhd3cxY8EjkAzfJedV8PwVI8G4uqcwAycqACqQUyXtBEW3xtjcDXfH-UxCw2KmUD_lFF1r",
   "histogram": [
-    1216,
+    1222,
     0,
     128,
-    384,
-    12038
+    386,
+    12032
   ],
   "icon": "https://play-lh.googleusercontent.com/dML3kCnGKSd4_dSIS2syxIOWf0McQJ5dGtsNWYPlIGwLA8myHJUQ2xmI8LB_iJl1H-r2S3X1eV38uze6asPQ",
   "inAppProductPrice": "1,09 €–214,99 € bei Abrechnung über Google Play",
@@ -19,8 +19,8 @@
   "lastUpdatedOn": "02.12.2026",
   "metrics": {
     "minInstalls": 10000000,
-    "ratings": 13896,
-    "realInstalls": 12136959,
+    "ratings": 13899,
+    "realInstalls": 12138107,
     "reviews": 115,
     "score": 4.59
   },

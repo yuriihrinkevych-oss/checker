@@ -7,11 +7,11 @@
   "genre": "Style de vie",
   "headerImage": "https://play-lh.googleusercontent.com/OF1OzbrUVPNUTYoqCJySWiD7znvdGXaQR7Zy02E68V6Porwfkpsv3JEnWaeP3p9VIU3mwhdQ3ghIQB-h-Hf03Fg",
   "histogram": [
-    271,
+    381,
     0,
-    271,
-    271,
-    13027
+    272,
+    272,
+    12917
   ],
   "icon": "https://play-lh.googleusercontent.com/dML3kCnGKSd4_dSIS2syxIOWf0McQJ5dGtsNWYPlIGwLA8myHJUQ2xmI8LB_iJl1H-r2S3X1eV38uze6asPQ",
   "inAppProductPrice": "1,09 € - 214,99 € si facturé via Play",
@@ -19,10 +19,10 @@
   "lastUpdatedOn": "2 déc. 2026",
   "metrics": {
     "minInstalls": 10000000,
-    "ratings": 13896,
-    "realInstalls": 12136959,
+    "ratings": 13899,
+    "realInstalls": 12138107,
     "reviews": 129,
-    "score": 4.86
+    "score": 4.82
   },
   "price": 0,
   "screenshots": [

@@ -7,11 +7,11 @@
   "genre": "Lifestyle",
   "headerImage": "https://play-lh.googleusercontent.com/L7jnwXpKWmdmAUeU-wkOjRzhXHk9XXGnexTG25Wpsjw-WKNjT8q3FkV1wDbpAbbpKRxidzKdgXIkVCbE5Tk1Wg",
   "histogram": [
-    49578,
-    17067,
-    40670,
-    98148,
-    514311
+    49549,
+    17524,
+    40250,
+    98415,
+    514152
   ],
   "icon": "https://play-lh.googleusercontent.com/k65pzF3iC2vrf7LV96MkzDYjuyTu10Xa1m1jYEDzzpy9Z3le-IPpyXDbU2enm7ZHFPcBJSLiYdTIqEDGugf2TQ",
   "inAppProductPrice": "$2.99 - $89.99 per item",
@@ -19,10 +19,10 @@
   "lastUpdatedOn": "Nov 25, 2026",
   "metrics": {
     "minInstalls": 10000000,
-    "ratings": 719873,
-    "realInstalls": 25229707,
+    "ratings": 719989,
+    "realInstalls": 25241618,
     "reviews": 1777,
-    "score": 4.4038005
+    "score": 4.4029636
   },
   "price": 0,
   "screenshots": [

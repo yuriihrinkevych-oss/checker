@@ -7,11 +7,11 @@
   "genre": "Kommunikation",
   "headerImage": "https://play-lh.googleusercontent.com/aOyJlomq1KevZyaeufRspaJ5QT6KB8uDejAZMtcAZV5tAhNWqxS5bqAZL7mH7PhY35MxaPkXyIiiGvagoUoR9g",
   "histogram": [
-    23017,
-    4131,
-    15935,
-    29569,
-    181605
+    23023,
+    4132,
+    15939,
+    29575,
+    181645
   ],
   "icon": "https://play-lh.googleusercontent.com/g_FlgIrM9oMubvKbMvgcFubkkLKBXA6kw6-x3pH-rTXzivtFjdy7Y4bTxDxVp32hXsGXGgE_kJUXJql2VJfG",
   "inAppProductPrice": "2,76 €–139,99 € bei Abrechnung über Google Play",
@@ -19,7 +19,7 @@
   "lastUpdatedOn": "12.12.2026",
   "metrics": {
     "minInstalls": 10000000,
-    "ratings": 254378,
+    "ratings": 254434,
     "realInstalls": 33660077,
     "reviews": 652,
     "score": 4.346512

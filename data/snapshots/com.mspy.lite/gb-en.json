@@ -7,11 +7,11 @@
   "genre": "Lifestyle",
   "headerImage": "https://play-lh.googleusercontent.com/5TFrLvJYGwR_Nh-5G0Y0rbxCW9GIQax9o7a_Z_Xf17hLg4k4mSMA8fpMUOK8Iuss8WjCZwUPn4obqMvco_mdjA",
   "histogram": [
-    3723,
-    272,
-    272,
-    90,
-    9445
+    3296,
+    267,
+    267,
+    89,
+    9800
   ],
   "icon": "https://play-lh.googleusercontent.com/dML3kCnGKSd4_dSIS2syxIOWf0McQJ5dGtsNWYPlIGwLA8myHJUQ2xmI8LB_iJl1H-r2S3X1eV38uze6asPQ",
   "inAppProductPrice": "£0.89 - £179.99 if billed through Play",
@@ -19,10 +19,10 @@
   "lastUpdatedOn": "Dec 2, 2026",
   "metrics": {
     "minInstalls": 10000000,
-    "ratings": 13896,
-    "realInstalls": 12136959,
+    "ratings": 13899,
+    "realInstalls": 12138107,
     "reviews": 90,
-    "score": 3.81
+    "score": 3.93
   },
   "price": 0,
   "screenshots": [
