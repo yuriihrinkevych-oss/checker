@@ -1,5 +1,5 @@
 {
-  "_scanned": "2026-12-18",
+  "_scanned": "2026-12-19",
   "containsAds": false,
   "contentRating": "PEGI 3",
   "description": "Findmykids is a GPS location tracker and parental control app for parents of children. See your child’s location on the map in real time, get alerts when they arrive at school or get home, and set screen time limits on their phone.\r\n\r\n<b>How it works</b>\r\n1. Install Findmykids on your phone, create a family circle and get an invitation code.\r\n2. Install Findmykids on your child’s phone and enter the invitation code. Your child sees the app and agrees to share their location.\r\n3. Your child appears on your map. Add more children and family members to see everyone in one place.\r\n\r\n<b>Features</b>\r\n• Live location tracker and route history: see where your child is right now, the route they took and the places they visited today.\r\n• Family locator and location sharing: keep the whole family on one map and know everyone got home safely.\r\n• Place alerts: add school, home or sports practice and get a notification when your child arrives or leaves.\r\n• Parental control and screen time: set a daily limit for your child’s phone, block the apps and games you choose, and lock the phone on a schedule for school hours, homework or bedtime. Calls and messages stay available, so your child can always reach you.\r\n• App usage: see how much time your child spends in apps and games during the school day.\r\n• SOS button: in an emergency your child presses SOS and you instantly get an alert with their location.\r\n• Sound around: hear what’s happening around your child when they don’t answer and you want to be sure everything is okay.\r\n• Loud signal: send a signal that rings even if the phone is on silent or at the bottom of a backpack. It also works as a phone tracker when your child can’t find their phone.\r\n• Battery alerts: get notified when your child’s phone is running low.\r\n• Family chat: voice messages and stickers to stay in touch during the day.\r\n• GPS watch support: connect a kid’s GPS watch instead of a phone.\r\n\r\n<b>One app instead of several</b>\r\nFindmykids combines a kids GPS tracker, a family locator and parental controls. If you have used Family Link before, the setup will feel familiar: the same app on your phone and your child’s phone, and everything is managed from your own phone.\r\n\r\n<b>Questions parents ask</b>\r\nHow do I connect my child’s phone?\r\nInstall Findmykids on your child’s phone too and enter the invitation code from your app. You can also connect a GPS watch instead of a phone.\r\n\r\nDo I still need Pingo?\r\nNo. Pingo is no longer needed: install Findmykids on both your phone and your child’s phone.\r\n\r\nIs Findmykids free?\r\nAll features are free during the trial period after you connect your child’s device. After the trial, live location stays free and the other features need a subscription.\r\n\r\nWill my child know about the app?\r\nYes. Findmykids is made for parents of children. The app on the child’s phone is visible, and it should only be used with your child’s knowledge and consent.\r\n\r\nDoes it work with iPhone?\r\nYes. The parent and the child can each use Android or iPhone in any combination.\r\n\r\nCan a second parent see my child too?\r\nYes. Share access with a co-parent or caregiver from the app.\r\n\r\n<b>Privacy</b>\r\nLocation data of all family members is protected. Personal data is stored in accordance with GDPR and applicable laws.\r\n\r\n<b>Permissions</b>\r\n— location, including background location, to show your child’s location and send place alerts;\r\n— microphone, for voice messages and the Sound around feature;\r\n— camera and photos, to set an avatar;\r\n— contacts, to set up the phone book of a GPS watch;\r\n— accessibility services, to apply screen time limits on the child’s phone;\r\n— notifications, for alerts and chat messages.\r\n\r\nSupport: in-app chat or support@findmykids.org\r\nUser Agreement: https://findmykids.org/docs/terms-of-use/android/en\r\nPrivacy Policy: https://findmykids.org/docs/privacy-policy/android/en",
@@ -7,22 +7,22 @@
   "genre": "Parenting",
   "headerImage": "https://play-lh.googleusercontent.com/j4ULfbEHZk5u-WHihagFWFyZyIhDC-eGz5qXgOUXZXnOCxgofUZZvhGPsIg2pw2246MQM3FocEQQ0AmfJHdW0Fs",
   "histogram": [
-    78389,
-    27734,
-    79870,
-    229316,
-    1667204
+    78318,
+    27698,
+    79799,
+    229104,
+    1667868
   ],
-  "icon": "https://play-lh.googleusercontent.com/1xxhEalJmQZPdCdHbJ2cfABAmZn5vVB5kWPro0JjVmBAUHWLWfE0eKjQH3nO9IkQJCV7q3-Yu5-jWpLt_wdY",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYQXHmUHUYFFIyvmpLUnC4uCGb1ZTgW_zFGOYHOXSjFkqcqVxO3mrwrIuxSPfp7QJV9G2dDkG3GlEr3rdr0OgRxWeOVjJI",
   "inAppProductPrice": "£0.19 - £649.99 if billed through Play",
   "installs": "50,000,000+",
-  "lastUpdatedOn": "Dec 10, 2026",
+  "lastUpdatedOn": "Dec 18, 2026",
   "metrics": {
     "minInstalls": 50000000,
-    "ratings": 2082626,
-    "realInstalls": 83812905,
+    "ratings": 2082938,
+    "realInstalls": 83825662,
     "reviews": 10587,
-    "score": 4.6225576
+    "score": 4.6229596
   },
   "price": 0,
   "screenshots": [
@@ -34,14 +34,14 @@
     "https://play-lh.googleusercontent.com/pcsb/AEecphakr2qukpAVEp4awlIxaIQ_gPBuU8Z2g_Y8HqPkYGvDBNNbcAJxWfKOX7MXoTzqmJAMGx61nNBrJLvxwX_BSstFgn2OZk4k",
     "https://play-lh.googleusercontent.com/pcsb/AEecphYD-wf5IyykfklrHGRdIQDYNutVocUeBLuWBgt0HwRF-9mcsfsZfcYK5R68ILHzHig9dCsRUxPMsgfhGU8pSbMR1ju44xnr",
     "https://play-lh.googleusercontent.com/pcsb/AEecphaLSlJ7sCf5kapTC7PsW4r6LS-pvXMngaUwCQcpBFXyLtxjVZ5WN2Pi22IIlrD4lPCV15q9VSPqzf-iM_2NRcSku-6ldfWh",
-    "https://play-lh.googleusercontent.com/usooMdfAw_n3N_DQrncx7ZQxe4KGgaT7jsFtxlzWJIf9mEh6fqvZ8OEb5X16FM-fcEhaLsQxwEKSNVkQ3RbUYg",
-    "https://play-lh.googleusercontent.com/vJ5usMaXkWB80hc5Pw-g9ZsbQASw1Y-Ybj4qJOLVDtyI9eOUXQr0AMOcEDg5pB47HuoKjHAUJ68IB5_fsqwE",
-    "https://play-lh.googleusercontent.com/22Nd5NI4VdRwnT5FtUxD-IQCvX2ZpWFqHdhQZnfPVDpuQdlVAO6cqv8-ENIkAot_pNB1JV7M_gQLwkdb9y-0",
-    "https://play-lh.googleusercontent.com/3AUjwuEGYhf8NvS36ynoqSO0Va1UOIJ79MN9SzJ6rHY_w2eOxSAPbcGNSRQ6X2J-IOCqQGsxOA1n5NCrJZax6A",
-    "https://play-lh.googleusercontent.com/Dbn-yX1XPCpvvUV77GGgB-Kq2cVKrnr6Ba-aqNJ1zzFlDVXkFUFGxZ4aN2SSp8U1PYmxx_-jAG7IUp2unaHMmgk",
-    "https://play-lh.googleusercontent.com/WQ2FBlZXKi4CqVHChW2veQlq6qUH-q0wY7KFXquDCm7IavQLR6oGTBExqid4GMpzuyDkvvJMUlhOL_RvvAX72Ec",
-    "https://play-lh.googleusercontent.com/g5x4Gul5SbBtmvlx4FR8ZOjKlUYRR3RJPTcsScim9IxoAvAtl5AC6Qwvn7Tn8eQmgNj1M-hkmJDCpwhdaeGX2w",
-    "https://play-lh.googleusercontent.com/QII1lr8YH3YNuLn1ALCP4evasV95cfgvwjkwC8eitrqm3-uzGDoEFpugTaw9MM2JH4qv8_Ad89_29EQcnrXwrg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaPYKMfonzFJngAb3yKDWlyiLgbmb7uSnHqmZNqtfniMu7xJ7m8LrNe_hQngheuTk6X_erBjhWx7xKNV6PKKoInE9TXiAoa",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbdXWB1UawY81zwKTNN43k9v9JHHccifghmfEa1CwcS1NGPoOcJa93iFgrnQDqep4fB_4mMaLfmlH-XEvRc7J81lhxbsg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbXk12ZH7NuCL0unGzOyuQAdORm6TTuR_VgZ1NTmI23m3lXlkeZUaVrbPw2AY_27sGfnbLM7Kg1_VY7lQx4fhoNsN3kjyot",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ5yX39fRLwrX2kfpoO1FgUFgQl9Bkijq1jGl6UbnnLjltJLCdRoMXz9Nyp6RDuEEr8PydGe9-8hKwm95CVIQpjeDW_xn-M",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbFcn6Runc9TFtageWzSC4Bp2IPKsklR9-ngiL30BOt56Y8DYiMkD-1hYfqoL2swFViPqukIMOgs5DUOuwhGkhVj9GffqI",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZy-ddZS4csbRkQdhBa0trvCx_noLvtXmY5Oad4_-eNSY8nvI94_oya7o263LTPOe-UYVjWh_EoS64NbKz54UBX-7KXd3M",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbHMofi0GEXlxdy6wjvqNC4yyks6zK87H3m1ks35An2UKYblB4V9u-YqnVxfGaxvOcrmCDxCPaWPUNwWZHDKQ0CnQY7cYY",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbsLwAuvxbemdEEK4dJD5rj-Ggxi5IECOTKRId6eEMRxiBEQOvtoeZ0FlE8o3eXUsyi8gEfPGy_10xeQletB2IfxMRmxpoW",
     "https://play-lh.googleusercontent.com/1PcEILs1UPmLkaCeqTEsWl6-VLCpTx3aS73PyNt20SGasC-PN74S1JhG2n3lAOiXnlLsjsDJkZ1Kd8fxWuTu",
     "https://play-lh.googleusercontent.com/Sa1pfobzkuiVVAVbNFXBChkr3SNkvxc4W7tkWCib1elpbBbAGJFV3SUZ7FN6BeCIoUXfvnnDG49baP2Yjd9k3w",
     "https://play-lh.googleusercontent.com/18UApcokATaQDQKAyUCS4gFY5mQ407xtsz7-_7nQPGVjG-8Vi6ujw05H_uDeq3ZwEe8xZogrjYLws49msgzebg",
@@ -53,6 +53,6 @@
   ],
   "summary": "GPS location tracker & parental control app. Track & find my family location",
   "title": "Findmykids: Location tracker",
-  "version": "2.13.28-google",
+  "version": "2.13.33-google",
   "video": null
 }
