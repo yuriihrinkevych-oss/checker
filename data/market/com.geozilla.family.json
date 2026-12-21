@@ -23,9 +23,9 @@
       "currency": "ARS",
       "iap": "ARS 4,470.05 - ARS 134,535.05 per item",
       "max_local": 134535.05,
-      "max_usd": 82.58,
+      "max_usd": 82.9,
       "min_local": 4470.05,
-      "min_usd": 2.74
+      "min_usd": 2.75
     },
     "at": {
       "available": true,
@@ -33,9 +33,9 @@
       "currency": "EUR",
       "iap": "€ 2,99 - € 74,99 if billed through Play",
       "max_local": 74.99,
-      "max_usd": 80.9,
+      "max_usd": 80.11,
       "min_local": 2.99,
-      "min_usd": 3.23
+      "min_usd": 3.19
     },
     "au": {
       "available": true,
@@ -43,9 +43,9 @@
       "currency": "AUD",
       "iap": "$4.99 - $109.99 per item",
       "max_local": 109.99,
-      "max_usd": 71.76,
+      "max_usd": 71.1,
       "min_local": 4.99,
-      "min_usd": 3.26
+      "min_usd": 3.23
     },
     "bd": {
       "available": true,
@@ -53,7 +53,7 @@
       "currency": "BDT",
       "iap": "BDT 289.00 - BDT 10,000.00 per item",
       "max_local": 10000.0,
-      "max_usd": 80.08,
+      "max_usd": 79.99,
       "min_local": 289.0,
       "min_usd": 2.31
     },
@@ -63,9 +63,9 @@
       "currency": "EUR",
       "iap": "€3.39 - €74.99 if billed through Play",
       "max_local": 74.99,
-      "max_usd": 80.9,
+      "max_usd": 80.11,
       "min_local": 3.39,
-      "min_usd": 3.66
+      "min_usd": 3.62
     },
     "bg": {
       "available": true,
@@ -73,9 +73,9 @@
       "currency": "EUR",
       "iap": "€3.32 - €74.99 if billed through Play",
       "max_local": 74.99,
-      "max_usd": 80.9,
+      "max_usd": 80.11,
       "min_local": 3.32,
-      "min_usd": 3.58
+      "min_usd": 3.55
     },
     "br": {
       "available": true,
@@ -83,9 +83,9 @@
       "currency": "BRL",
       "iap": "R$14.99 - R$449.99 per item",
       "max_local": 449.99,
-      "max_usd": 78.34,
+      "max_usd": 79.27,
       "min_local": 14.99,
-      "min_usd": 2.61
+      "min_usd": 2.64
     },
     "ca": {
       "available": true,
@@ -93,9 +93,9 @@
       "currency": "CAD",
       "iap": "$3.99 - $119.00 per item",
       "max_local": 119.0,
-      "max_usd": 82.78,
+      "max_usd": 82.55,
       "min_local": 3.99,
-      "min_usd": 2.78
+      "min_usd": 2.77
     },
     "ch": {
       "available": true,
@@ -103,9 +103,9 @@
       "currency": "CHF",
       "iap": "CHF 2.70 - CHF 85.99 per item",
       "max_local": 85.99,
-      "max_usd": 99.71,
+      "max_usd": 99.02,
       "min_local": 2.7,
-      "min_usd": 3.13
+      "min_usd": 3.11
     },
     "cl": {
       "available": true,
@@ -113,9 +113,9 @@
       "currency": "CLP",
       "iap": "CLP 2,900 - CLP 79,000 per item",
       "max_local": 79000.0,
-      "max_usd": 76.33,
+      "max_usd": 77.84,
       "min_local": 2900.0,
-      "min_usd": 2.8
+      "min_usd": 2.86
     },
     "co": {
       "available": true,
@@ -123,9 +123,9 @@
       "currency": "COP",
       "iap": "COP 11,500 - COP 309,000 per item",
       "max_local": 309000.0,
-      "max_usd": 87.77,
+      "max_usd": 89.33,
       "min_local": 11500.0,
-      "min_usd": 3.27
+      "min_usd": 3.32
     },
     "cz": {
       "available": true,
@@ -133,9 +133,9 @@
       "currency": "CZK",
       "iap": "79,99 CZK - 2 299,99 CZK if billed through Play",
       "max_local": 2299.99,
-      "max_usd": 101.35,
+      "max_usd": 100.28,
       "min_local": 79.99,
-      "min_usd": 3.52
+      "min_usd": 3.49
     },
     "de": {
       "available": true,
@@ -143,9 +143,9 @@
       "currency": "EUR",
       "iap": "€3.29 - €74.99 if billed through Play",
       "max_local": 74.99,
-      "max_usd": 80.9,
+      "max_usd": 80.11,
       "min_local": 3.29,
-      "min_usd": 3.55
+      "min_usd": 3.51
     },
     "dk": {
       "available": true,
@@ -153,9 +153,9 @@
       "currency": "DKK",
       "iap": "26,00 kr. - 579,00 kr. if billed through Play",
       "max_local": 579.0,
-      "max_usd": 83.65,
+      "max_usd": 82.83,
       "min_local": 26.0,
-      "min_usd": 3.76
+      "min_usd": 3.72
     },
     "ee": {
       "available": true,
@@ -163,9 +163,9 @@
       "currency": "EUR",
       "iap": "€2.99 - €74.99 if billed through Play",
       "max_local": 74.99,
-      "max_usd": 80.9,
+      "max_usd": 80.11,
       "min_local": 2.99,
-      "min_usd": 3.23
+      "min_usd": 3.19
     },
     "eg": {
       "available": true,
@@ -183,9 +183,9 @@
       "currency": "EUR",
       "iap": "€3.39 - €94.99 if billed through Play",
       "max_local": 94.99,
-      "max_usd": 102.48,
+      "max_usd": 101.48,
       "min_local": 3.39,
-      "min_usd": 3.66
+      "min_usd": 3.62
     },
     "fi": {
       "available": true,
@@ -193,9 +193,9 @@
       "currency": "EUR",
       "iap": "€3.49 - €75.99 if billed through Play",
       "max_local": 75.99,
-      "max_usd": 81.98,
+      "max_usd": 81.18,
       "min_local": 3.49,
-      "min_usd": 3.77
+      "min_usd": 3.73
     },
     "fr": {
       "available": true,
@@ -203,9 +203,9 @@
       "currency": "EUR",
       "iap": "€3.29 - €74.99 if billed through Play",
       "max_local": 74.99,
-      "max_usd": 80.9,
+      "max_usd": 80.11,
       "min_local": 3.29,
-      "min_usd": 3.55
+      "min_usd": 3.51
     },
     "gb": {
       "available": true,
@@ -213,9 +213,9 @@
       "currency": "GBP",
       "iap": "£2.89 - £82.99 if billed through Play",
       "max_local": 82.99,
-      "max_usd": 107.23,
+      "max_usd": 106.08,
       "min_local": 2.89,
-      "min_usd": 3.73
+      "min_usd": 3.69
     },
     "gr": {
       "available": true,
@@ -223,9 +223,9 @@
       "currency": "EUR",
       "iap": "€2.99 - €74.99 if billed through Play",
       "max_local": 74.99,
-      "max_usd": 80.9,
+      "max_usd": 80.11,
       "min_local": 2.99,
-      "min_usd": 3.23
+      "min_usd": 3.19
     },
     "hk": {
       "available": true,
@@ -233,9 +233,9 @@
       "currency": "HKD",
       "iap": "HK$18.99 - HK$549.00 per item",
       "max_local": 549.0,
-      "max_usd": 70.11,
+      "max_usd": 70.07,
       "min_local": 18.99,
-      "min_usd": 2.43
+      "min_usd": 2.42
     },
     "hr": {
       "available": true,
@@ -243,9 +243,9 @@
       "currency": "EUR",
       "iap": "€2.99 - €75.99 if billed through Play",
       "max_local": 75.99,
-      "max_usd": 81.98,
+      "max_usd": 81.18,
       "min_local": 2.99,
-      "min_usd": 3.23
+      "min_usd": 3.19
     },
     "hu": {
       "available": true,
@@ -253,9 +253,9 @@
       "currency": "HUF",
       "iap": "959 HUF - 31 500 HUF if billed through Play",
       "max_local": 31500.0,
-      "max_usd": 92.41,
+      "max_usd": 91.99,
       "min_local": 959.0,
-      "min_usd": 2.81
+      "min_usd": 2.8
     },
     "id": {
       "available": true,
@@ -263,7 +263,7 @@
       "currency": "IDR",
       "iap": "Rp 32.000 - Rp 1.490.000 per item",
       "max_local": 1490000.0,
-      "max_usd": 80.92,
+      "max_usd": 80.87,
       "min_local": 32000.0,
       "min_usd": 1.74
     },
@@ -273,9 +273,9 @@
       "currency": "EUR",
       "iap": "€3.39 - €94.99 if billed through Play",
       "max_local": 94.99,
-      "max_usd": 102.48,
+      "max_usd": 101.48,
       "min_local": 3.39,
-      "min_usd": 3.66
+      "min_usd": 3.62
     },
     "il": {
       "available": true,
@@ -283,7 +283,7 @@
       "currency": "ILS",
       "iap": "₪11.00 - ₪299.90 per item",
       "max_local": 299.9,
-      "max_usd": 90.19,
+      "max_usd": 90.37,
       "min_local": 11.0,
       "min_usd": 3.31
     },
@@ -293,7 +293,7 @@
       "currency": "INR",
       "iap": "₹179.00 - ₹9,400.00 per item",
       "max_local": 9400.0,
-      "max_usd": 101.56,
+      "max_usd": 101.53,
       "min_local": 179.0,
       "min_usd": 1.93
     },
@@ -303,9 +303,9 @@
       "currency": "EUR",
       "iap": "€3.39 - €74.99 if billed through Play",
       "max_local": 74.99,
-      "max_usd": 80.9,
+      "max_usd": 80.11,
       "min_local": 3.39,
-      "min_usd": 3.66
+      "min_usd": 3.62
     },
     "jp": {
       "available": true,
@@ -313,7 +313,7 @@
       "currency": "JPY",
       "iap": "¥410 - ¥12,100 per item",
       "max_local": 12100.0,
-      "max_usd": 74.97,
+      "max_usd": 74.85,
       "min_local": 410.0,
       "min_usd": 2.54
     },
@@ -323,7 +323,7 @@
       "currency": "KES",
       "iap": "Ksh 15.99 - Ksh 13,000.00 per item",
       "max_local": 13000.0,
-      "max_usd": 99.81,
+      "max_usd": 99.71,
       "min_local": 15.99,
       "min_usd": 0.12
     },
@@ -333,9 +333,9 @@
       "currency": "KRW",
       "iap": "₩4,300 - ₩116,000 per item",
       "max_local": 116000.0,
-      "max_usd": 87.53,
+      "max_usd": 86.42,
       "min_local": 4300.0,
-      "min_usd": 3.24
+      "min_usd": 3.2
     },
     "kz": {
       "available": true,
@@ -343,9 +343,9 @@
       "currency": "KZT",
       "iap": "KZT 1,199.00 - KZT 52,990.00 per item",
       "max_local": 52990.0,
-      "max_usd": 112.53,
+      "max_usd": 114.13,
       "min_local": 1199.0,
-      "min_usd": 2.55
+      "min_usd": 2.58
     },
     "lt": {
       "available": true,
@@ -353,9 +353,9 @@
       "currency": "EUR",
       "iap": "€2.99 - €94.99 if billed through Play",
       "max_local": 94.99,
-      "max_usd": 102.48,
+      "max_usd": 101.48,
       "min_local": 2.99,
-      "min_usd": 3.23
+      "min_usd": 3.19
     },
     "lv": {
       "available": true,
@@ -363,9 +363,9 @@
       "currency": "EUR",
       "iap": "€2.99 - €74.99 if billed through Play",
       "max_local": 74.99,
-      "max_usd": 80.9,
+      "max_usd": 80.11,
       "min_local": 2.99,
-      "min_usd": 3.23
+      "min_usd": 3.19
     },
     "ma": {
       "available": true,
@@ -373,9 +373,9 @@
       "currency": "MAD",
       "iap": "MAD 24.99 - MAD 1,009.99 per item",
       "max_local": 1009.99,
-      "max_usd": 99.09,
+      "max_usd": 97.57,
       "min_local": 24.99,
-      "min_usd": 2.45
+      "min_usd": 2.41
     },
     "mx": {
       "available": true,
@@ -383,9 +383,9 @@
       "currency": "MXN",
       "iap": "MX$53.99 - MX$1,949.00 per item",
       "max_local": 1949.0,
-      "max_usd": 98.2,
+      "max_usd": 96.98,
       "min_local": 53.99,
-      "min_usd": 2.72
+      "min_usd": 2.69
     },
     "my": {
       "available": true,
@@ -393,7 +393,7 @@
       "currency": "MYR",
       "iap": "RM 8.99 - RM 409.99 per item",
       "max_local": 409.99,
-      "max_usd": 98.25,
+      "max_usd": 97.94,
       "min_local": 8.99,
       "min_usd": 2.15
     },
@@ -403,9 +403,9 @@
       "currency": "NGN",
       "iap": "₦1,500.00 - ₦139,000.00 per item",
       "max_local": 139000.0,
-      "max_usd": 100.91,
+      "max_usd": 100.41,
       "min_local": 1500.0,
-      "min_usd": 1.09
+      "min_usd": 1.08
     },
     "nl": {
       "available": true,
@@ -413,9 +413,9 @@
       "currency": "EUR",
       "iap": "€3.39 - €74.99 if billed through Play",
       "max_local": 74.99,
-      "max_usd": 80.9,
+      "max_usd": 80.11,
       "min_local": 3.39,
-      "min_usd": 3.66
+      "min_usd": 3.62
     },
     "no": {
       "available": true,
@@ -423,9 +423,9 @@
       "currency": "NOK",
       "iap": "41,00 kr - 999,00 kr if billed through Play",
       "max_local": 999.0,
-      "max_usd": 100.27,
+      "max_usd": 100.05,
       "min_local": 41.0,
-      "min_usd": 4.12
+      "min_usd": 4.11
     },
     "nz": {
       "available": true,
@@ -433,9 +433,9 @@
       "currency": "NZD",
       "iap": "$5.49 - $139.99 per item",
       "max_local": 139.99,
-      "max_usd": 75.4,
+      "max_usd": 74.98,
       "min_local": 5.49,
-      "min_usd": 2.96
+      "min_usd": 2.94
     },
     "pe": {
       "available": true,
@@ -443,7 +443,7 @@
       "currency": "PEN",
       "iap": "PEN 10.99 - PEN 304.99 per item",
       "max_local": 304.99,
-      "max_usd": 87.74,
+      "max_usd": 87.7,
       "min_local": 10.99,
       "min_usd": 3.16
     },
@@ -453,7 +453,7 @@
       "currency": "PHP",
       "iap": "₱139.00 - ₱5,900.00 per item",
       "max_local": 5900.0,
-      "max_usd": 92.08,
+      "max_usd": 91.97,
       "min_local": 139.0,
       "min_usd": 2.17
     },
@@ -463,9 +463,9 @@
       "currency": "PKR",
       "iap": "Rs 799.00 - Rs 25,300.00 per item",
       "max_local": 25300.0,
-      "max_usd": 91.33,
+      "max_usd": 91.43,
       "min_local": 799.0,
-      "min_usd": 2.88
+      "min_usd": 2.89
     },
     "pl": {
       "available": true,
@@ -473,9 +473,9 @@
       "currency": "PLN",
       "iap": "11,99 PLN - 354,99 PLN if billed through Play",
       "max_local": 354.99,
-      "max_usd": 85.72,
+      "max_usd": 85.52,
       "min_local": 11.99,
-      "min_usd": 2.9
+      "min_usd": 2.89
     },
     "pt": {
       "available": true,
@@ -483,9 +483,9 @@
       "currency": "EUR",
       "iap": "€2.99 - €74.99 if billed through Play",
       "max_local": 74.99,
-      "max_usd": 80.9,
+      "max_usd": 80.11,
       "min_local": 2.99,
-      "min_usd": 3.23
+      "min_usd": 3.19
     },
     "qa": {
       "available": true,
@@ -503,9 +503,9 @@
       "currency": "RON",
       "iap": "8,99 RON - 479,99 RON if billed through Play",
       "max_local": 479.99,
-      "max_usd": 97.1,
+      "max_usd": 96.05,
       "min_local": 8.99,
-      "min_usd": 1.82
+      "min_usd": 1.8
     },
     "rs": {
       "available": true,
@@ -513,9 +513,9 @@
       "currency": "RSD",
       "iap": "RSD 269.00 - RSD 10,999.00 per item",
       "max_local": 10999.0,
-      "max_usd": 100.95,
+      "max_usd": 99.94,
       "min_local": 269.0,
-      "min_usd": 2.47
+      "min_usd": 2.44
     },
     "sa": {
       "available": true,
@@ -533,9 +533,9 @@
       "currency": "SEK",
       "iap": "39,99 kr - 869,00 kr if billed through Play",
       "max_local": 869.0,
-      "max_usd": 83.2,
+      "max_usd": 82.49,
       "min_local": 39.99,
-      "min_usd": 3.83
+      "min_usd": 3.8
     },
     "sg": {
       "available": true,
@@ -543,9 +543,9 @@
       "currency": "SGD",
       "iap": "$4.48 - $129.98 per item",
       "max_local": 129.98,
-      "max_usd": 100.25,
+      "max_usd": 99.82,
       "min_local": 4.48,
-      "min_usd": 3.46
+      "min_usd": 3.44
     },
     "si": {
       "available": true,
@@ -553,9 +553,9 @@
       "currency": "EUR",
       "iap": "€1.99 - €94.99 if billed through Play",
       "max_local": 94.99,
-      "max_usd": 102.48,
+      "max_usd": 101.48,
       "min_local": 1.99,
-      "min_usd": 2.15
+      "min_usd": 2.13
     },
     "sk": {
       "available": true,
@@ -563,9 +563,9 @@
       "currency": "EUR",
       "iap": "€2.99 - €94.99 if billed through Play",
       "max_local": 94.99,
-      "max_usd": 102.48,
+      "max_usd": 101.48,
       "min_local": 2.99,
-      "min_usd": 3.23
+      "min_usd": 3.19
     },
     "th": {
       "available": true,
@@ -573,9 +573,9 @@
       "currency": "THB",
       "iap": "THB 110.00 - THB 2,525.00 per item",
       "max_local": 2525.0,
-      "max_usd": 74.36,
+      "max_usd": 73.75,
       "min_local": 110.0,
-      "min_usd": 3.24
+      "min_usd": 3.21
     },
     "tr": {
       "available": true,
@@ -583,7 +583,7 @@
       "currency": "TRY",
       "iap": "TRY 53.99 - TRY 4,539.99 per item",
       "max_local": 4539.99,
-      "max_usd": 88.61,
+      "max_usd": 88.35,
       "min_local": 53.99,
       "min_usd": 1.05
     },
@@ -593,9 +593,9 @@
       "currency": "TWD",
       "iap": "NT$74.99 - NT$2,920.00 per item",
       "max_local": 2920.0,
-      "max_usd": 88.32,
+      "max_usd": 88.18,
       "min_local": 74.99,
-      "min_usd": 2.27
+      "min_usd": 2.26
     },
     "ua": {
       "available": true,
@@ -603,9 +603,9 @@
       "currency": "UAH",
       "iap": "85,99 UAH - 3 749,99 UAH per item",
       "max_local": 3749.99,
-      "max_usd": 82.63,
+      "max_usd": 82.77,
       "min_local": 85.99,
-      "min_usd": 1.89
+      "min_usd": 1.9
     },
     "us": {
       "available": true,
@@ -623,7 +623,7 @@
       "currency": "VND",
       "iap": "₫66,000 - ₫2,350,000 per item",
       "max_local": 2350000.0,
-      "max_usd": 90.12,
+      "max_usd": 90.19,
       "min_local": 66000.0,
       "min_usd": 2.53
     },
@@ -633,12 +633,12 @@
       "currency": "ZAR",
       "iap": "R 17,99 - R 1 799,99 per item",
       "max_local": 1799.99,
-      "max_usd": 103.09,
+      "max_usd": 101.43,
       "min_local": 17.99,
-      "min_usd": 1.03
+      "min_usd": 1.01
     }
   },
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "errors": [],
   "first_seen": {
     "countries": {
@@ -707,173 +707,55 @@
       "za": "baseline"
     },
     "languages": {
-      "af": "baseline",
-      "am": "baseline",
       "ar": "baseline",
-      "az": "baseline",
-      "be": "baseline",
-      "bg": "baseline",
-      "bn": "baseline",
-      "ca": "baseline",
-      "cs": "baseline",
-      "da": "baseline",
       "de": "baseline",
-      "el": "baseline",
       "es": "baseline",
       "es-419": "baseline",
-      "et": "baseline",
-      "eu": "baseline",
-      "fa": "baseline",
-      "fi": "baseline",
-      "fil": "baseline",
       "fr": "baseline",
       "fr-CA": "baseline",
-      "gl": "baseline",
-      "gu": "baseline",
       "hi": "baseline",
-      "hr": "baseline",
-      "hu": "baseline",
-      "hy": "baseline",
       "id": "baseline",
-      "is": "baseline",
       "it": "baseline",
-      "iw": "baseline",
       "ja": "baseline",
-      "ka": "baseline",
-      "kk": "baseline",
-      "km": "baseline",
-      "kn": "baseline",
       "ko": "baseline",
-      "ky": "baseline",
-      "lo": "baseline",
-      "lt": "baseline",
-      "lv": "baseline",
-      "mk": "baseline",
-      "ml": "baseline",
-      "mn": "baseline",
-      "mr": "baseline",
       "ms": "baseline",
-      "my": "baseline",
-      "ne": "baseline",
-      "nl": "baseline",
-      "no": "baseline",
-      "pa": "baseline",
-      "pl": "baseline",
       "pt-BR": "baseline",
       "pt-PT": "baseline",
-      "ro": "baseline",
       "ru": "baseline",
-      "si": "baseline",
-      "sk": "baseline",
-      "sl": "baseline",
-      "sq": "baseline",
-      "sr": "baseline",
-      "sv": "baseline",
-      "sw": "baseline",
-      "ta": "baseline",
-      "te": "baseline",
       "th": "baseline",
       "tr": "baseline",
       "uk": "baseline",
-      "ur": "baseline",
       "vi": "baseline",
       "zh-CN": "baseline",
       "zh-HK": "baseline",
-      "zh-TW": "baseline",
-      "zu": "baseline"
+      "zh-TW": "baseline"
     }
   },
   "languages": [
-    "af",
-    "am",
     "ar",
-    "az",
-    "be",
-    "bg",
-    "bn",
-    "ca",
-    "cs",
-    "da",
     "de",
-    "el",
     "es",
     "es-419",
-    "et",
-    "eu",
-    "fa",
-    "fi",
-    "fil",
     "fr",
     "fr-CA",
-    "gl",
-    "gu",
     "hi",
-    "hr",
-    "hu",
-    "hy",
     "id",
-    "is",
     "it",
-    "iw",
     "ja",
-    "ka",
-    "kk",
-    "km",
-    "kn",
     "ko",
-    "ky",
-    "lo",
-    "lt",
-    "lv",
-    "mk",
-    "ml",
-    "mn",
-    "mr",
     "ms",
-    "my",
-    "ne",
-    "nl",
-    "no",
-    "pa",
-    "pl",
     "pt-BR",
     "pt-PT",
-    "ro",
     "ru",
-    "si",
-    "sk",
-    "sl",
-    "sq",
-    "sr",
-    "sv",
-    "sw",
-    "ta",
-    "te",
     "th",
     "tr",
     "uk",
-    "ur",
     "vi",
     "zh-CN",
     "zh-TW",
-    "zh-HK",
-    "zu"
+    "zh-HK"
   ],
   "listings": {
-    "af": {
-      "key": "101ba2626ed420de161a5c97a14b6662",
-      "own_screens": false,
-      "summary": "Vind jou gesinslede oral en enige tyd met GPS-foonliggingspoorder",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "am": {
-      "key": "2985724fcc1c35dbe180960cfe25b6de",
-      "own_screens": false,
-      "summary": "የቤተሰብ አባላትዎን በየቦታው እና በማንኛውም ጊዜ በጂፒኤስ የስልክ መገኛ መከታተያ ያግኙ",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
     "ar": {
       "key": "1192affe96550064c2ff2e45005f9caa",
       "own_screens": true,
@@ -881,67 +763,11 @@
       "title": "Geozilla - محدد مكان الأسرة",
       "v": 2
     },
-    "az": {
-      "key": "c4478f73de20025ebb71fa15b32e9b5d",
-      "own_screens": false,
-      "summary": "Hər yerdə və istənilən vaxt GPS telefon yeri izləyicisi ilə ailə üzvlərinizi tapın",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "be": {
-      "key": "1c8a3d1840cda7c877ca2d665eb59ee7",
-      "own_screens": false,
-      "summary": "Знаходзьце членаў вашай сям'і з дапамогай GPS-трэкера месцазнаходжання тэлефона ўсюды і ў любы час",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "bg": {
-      "key": "2152a64ff4a32f2112a418d547c591a5",
-      "own_screens": false,
-      "summary": "Намерете членовете на вашето семейство чрез GPS проследяване на местоположението на телефона навсякъде и по всяко време",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "bn": {
-      "key": "b50018da83fbdf6eb8b19225b3dd33e9",
-      "own_screens": false,
-      "summary": "GPS ফোন অবস্থান ট্র্যাকার দ্বারা আপনার পরিবারের সদস্যদের সর্বত্র এবং যে কোনো সময় সনাক্ত করুন",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "ca": {
-      "key": "572aed6c4c9007ad0c1f1154c6912820",
-      "own_screens": false,
-      "summary": "Localitzeu els membres de la vostra família mitjançant el rastrejador d'ubicació del telèfon GPS a tot arreu i en qualsevol moment",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "cs": {
-      "key": "bec8c08e156ad1eafe879f144281035b",
-      "own_screens": false,
-      "summary": "Najděte své rodinné příslušníky pomocí GPS telefonu, kdekoli a kdykoli",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "da": {
-      "key": "65a799160e5a070d52657f796e36993e",
-      "own_screens": false,
-      "summary": "Find dine familiemedlemmer ved hjælp af GPS-telefonens placeringsporing overalt og når som helst",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
     "de": {
       "key": "893920d91aa294020df5c7686b92d5ef",
       "own_screens": true,
       "summary": "GPS-Tracker zeigt die Standorte Ihrer Familie in Echtzeit auf einer Karte",
       "title": "Handy GPS Ortung Geozilla",
-      "v": 2
-    },
-    "el": {
-      "key": "2d10feacc183f6b3a8d5d93433ef13b2",
-      "own_screens": false,
-      "summary": "Εντοπίστε τα μέλη της οικογένειάς σας με τον εντοπισμό τοποθεσίας του τηλεφώνου GPS παντού και οποτεδήποτε",
-      "title": "Geozilla - Family GPS Locator",
       "v": 2
     },
     "es": {
@@ -958,41 +784,6 @@
       "title": "Geozilla GPS Localizador",
       "v": 2
     },
-    "et": {
-      "key": "60beacdb1f9fdb65bc05b98abbc4e9d2",
-      "own_screens": false,
-      "summary": "Leidke oma pereliikmed GPS-telefoni asukohajälgija abil kõikjal ja igal ajal",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "eu": {
-      "key": "3a795516af42f59e05a643422785611d",
-      "own_screens": false,
-      "summary": "Aurkitu zure familiako kideak nonahi eta edonoiz GPS telefonoaren kokapen-abiarazlearen bidez",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "fa": {
-      "key": "0e6a52d7fffb14752c318cc28be71179",
-      "own_screens": false,
-      "summary": "اعضای خانواده خود را با ردیاب موقعیت مکانی تلفن GPS در همه جا و هر زمان تعیین کنید",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "fi": {
-      "key": "359afdb8ad1c99e53a6b908e14dad349",
-      "own_screens": false,
-      "summary": "Paikanna perheesi GPS-puhelimen sijainninseurantalaitteen avulla kaikkialla ja milloin tahansa",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "fil": {
-      "key": "0559bbb5edb2ff67ad167e60631655ef",
-      "own_screens": false,
-      "summary": "Hanapin ang iyong mga miyembro ng pamilya sa pamamagitan ng GPS phone location tracker kahit saan at anumang oras",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
     "fr": {
       "key": "6c64b0a8da91c0704aa74a45bf7f680e",
       "own_screens": true,
@@ -1007,46 +798,11 @@
       "title": "Geozilla - Localiser Famille",
       "v": 2
     },
-    "gl": {
-      "key": "891d4fefdf6b7bdbe1259bdc9971395f",
-      "own_screens": false,
-      "summary": "Localiza os membros da túa familia mediante o rastreador de localización do teléfono GPS en todas partes e en calquera momento",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "gu": {
-      "key": "8dc9d8cd035fbccd3cdf88a58624319f",
-      "own_screens": false,
-      "summary": "જીપીએસ ફોન લોકેશન ટ્રેકર દ્વારા દરેક જગ્યાએ અને ગમે ત્યારે તમારા પરિવારના સભ્યોને શોધો",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
     "hi": {
       "key": "7c9c2d7bfa6c9fe7b1f78db7f44b5cdc",
       "own_screens": true,
       "summary": "रियल-टाइम GPS लोकेशन शेयरिंग के ज़रिए अपने प्रियजनों से जुड़े रहें",
       "title": "Geozilla – फैमिली GPS लोकेटर",
-      "v": 2
-    },
-    "hr": {
-      "key": "890fcc7dd717fbc6452684d61b16e7a3",
-      "own_screens": false,
-      "summary": "Pronađite članove svoje obitelji pomoću GPS uređaja za praćenje lokacije telefona svugdje i bilo kada",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "hu": {
-      "key": "40e93666571e5240a1621667b7bdf9c3",
-      "own_screens": false,
-      "summary": "Keresse meg családtagjait a GPS-telefon helymeghatározójával bárhol és bármikor",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "hy": {
-      "key": "2ede7c95a0392338e4131e6670094595",
-      "own_screens": false,
-      "summary": "Գտեք ձեր ընտանիքի անդամներին GPS հեռախոսի տեղորոշման որսի միջոցով ամենուր և ցանկացած ժամանակ",
-      "title": "Geozilla - Family GPS Locator",
       "v": 2
     },
     "id": {
@@ -1056,25 +812,11 @@
       "title": "Geozilla - Pelacak Lokasi GPS",
       "v": 2
     },
-    "is": {
-      "key": "f9b4e52760bee5af049243ec2496b4f1",
-      "own_screens": false,
-      "summary": "Finndu fjölskyldumeðlimi þína með GPS símanúmeri hvar sem er og hvenær sem er",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
     "it": {
       "key": "e663d1efe07da130f029da598ff311c3",
       "own_screens": true,
       "summary": "Localizzatore GPS Per La Famiglia con Gestione Ottimizzata della Batteria",
       "title": "Geozilla: Trova la famiglia",
-      "v": 2
-    },
-    "iw": {
-      "key": "bedb9f465a2187e367390bbc1289f276",
-      "own_screens": false,
-      "summary": "אתר את בני המשפחה שלך על ידי מעקב אחר מיקום טלפון GPS בכל מקום ובכל זמן",
-      "title": "Geozilla - Family GPS Locator",
       "v": 2
     },
     "ja": {
@@ -1084,34 +826,6 @@
       "title": "Geozilla －家族と位置情報を共有する安心アプリ",
       "v": 2
     },
-    "ka": {
-      "key": "9b05360163f850180d85cea7fc1225bb",
-      "own_screens": false,
-      "summary": "იპოვნეთ თქვენი ოჯახის წევრები GPS ტელეფონის მდებარეობის ტრეკერით ყველგან და ნებისმიერ დროს",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "kk": {
-      "key": "aada400134e679183fbcd482b1de803d",
-      "own_screens": false,
-      "summary": "Барлық жерде және кез келген уақытта GPS телефонының орналасқан жерін бақылау құралы арқылы отбасы мүшелеріңізді табыңыз",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "km": {
-      "key": "12564f7c994097b41ed957d814250535",
-      "own_screens": false,
-      "summary": "កំណត់ទីតាំងសមាជិកគ្រួសាររបស់អ្នកដោយកម្មវិធីតាមដានទីតាំងទូរស័ព្ទ GPS គ្រប់ទីកន្លែង និងគ្រប់ពេលវេលា",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "kn": {
-      "key": "104ee09240a35c46b5723e86fc85d910",
-      "own_screens": false,
-      "summary": "GPS ಫೋನ್ ಸ್ಥಳ ಟ್ರ್ಯಾಕರ್ ಮೂಲಕ ನಿಮ್ಮ ಕುಟುಂಬದ ಸದಸ್ಯರನ್ನು ಎಲ್ಲೆಡೆ ಮತ್ತು ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ಪತ್ತೆ ಮಾಡಿ",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
     "ko": {
       "key": "14563a1fda53eae67a91db15322a00bd",
       "own_screens": true,
@@ -1119,109 +833,11 @@
       "title": "Geozilla가족 위치 추적기. Find Family",
       "v": 2
     },
-    "ky": {
-      "key": "2cdd0a9586502920918f983460c4a95c",
-      "own_screens": false,
-      "summary": "Бардык жерде жана каалаган убакта GPS телефонунун жайгашкан жерине көз салгыч аркылуу үй-бүлө мүчөлөрүңүздүн жайгашкан жерин табыңыз",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "lo": {
-      "key": "d5ad932a0ec179f52d6bfc973d1254ac",
-      "own_screens": false,
-      "summary": "ຊອກ​ຫາ​ສະ​ມາ​ຊິກ​ໃນ​ຄອບ​ຄົວ​ຂອງ​ທ່ານ​ໂດຍ GPS ຕິດ​ຕາມ​ສະ​ຖານ​ທີ່​ໂທລະ​ສັບ​ທຸກ​ບ່ອນ​ແລະ​ທຸກ​ເວ​ລາ​",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "lt": {
-      "key": "34a70e761c95ffcd5e9be11391655dfd",
-      "own_screens": false,
-      "summary": "Raskite savo šeimos narius naudodami GPS telefono vietos stebėjimo priemonę visur ir bet kada",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "lv": {
-      "key": "e665fd835f864a31a4d8b46d56bf3cfd",
-      "own_screens": false,
-      "summary": "Atrodiet savus ģimenes locekļus, izmantojot GPS tālruņa atrašanās vietas izsekotāju visur un jebkurā laikā",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "mk": {
-      "key": "ba70ad4b7753ca5a8be915c52fb8be67",
-      "own_screens": false,
-      "summary": "Лоцирајте ги членовите на вашето семејство со помош на GPS-следач за локација на телефонот насекаде и во секое време",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "ml": {
-      "key": "47330c2f70890ea9b6d9235210a7d0ff",
-      "own_screens": false,
-      "summary": "എല്ലായിടത്തും എപ്പോൾ വേണമെങ്കിലും GPS ഫോൺ ലൊക്കേഷൻ ട്രാക്കർ ഉപയോഗിച്ച് നിങ്ങളുടെ കുടുംബാംഗങ്ങളെ കണ്ടെത്തുക",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "mn": {
-      "key": "4df5cf9c24d171235ce9f67a9c70f8dd",
-      "own_screens": false,
-      "summary": "Гэр бүлийн гишүүдийнхээ байршлыг хаана ч, хэзээ ч GPS утасны байршлыг тогтоогчоор олоорой",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "mr": {
-      "key": "e79fa32ec73747000d20f096e95ac21c",
-      "own_screens": false,
-      "summary": "जीपीएस फोन लोकेशन ट्रॅकरद्वारे आपल्या कुटुंबातील सदस्यांना कुठेही आणि कधीही शोधा",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
     "ms": {
       "key": "75d8eab1ea551655090bd3fe5e72d3c3",
       "own_screens": true,
       "summary": "Jejaki lokasi ahli keluarga anda menggunakan penjejak lokasi telefon GPS",
       "title": "Geozilla - Pengesan Lokasi GPS",
-      "v": 2
-    },
-    "my": {
-      "key": "43b971bd31e3c199e4574629460553e0",
-      "own_screens": false,
-      "summary": "နေရာတိုင်းနှင့် အချိန်မရွေး GPS ဖုန်းတည်နေရာ ခြေရာခံကိရိယာဖြင့် သင့်မိသားစုဝင်များကို ရှာဖွေပါ။",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "ne": {
-      "key": "5d90c0ec1d5666d8205b1fe105da9724",
-      "own_screens": false,
-      "summary": "जहाँसुकै र कुनै पनि समय जीपीएस फोन स्थान ट्रयाकर द्वारा आफ्नो परिवारका सदस्यहरू पत्ता लगाउनुहोस्",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "nl": {
-      "key": "3b0dbddf544191d772ee5360115bceb6",
-      "own_screens": false,
-      "summary": "Lokaliseer uw gezinsleden overal en altijd via de GPS-telefoonlocatietracker",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "no": {
-      "key": "dbc13235e484cdca1f7468a3ae4d0d5c",
-      "own_screens": false,
-      "summary": "Finn familiemedlemmene dine med GPS-telefonposisjonssporing overalt og når som helst",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "pa": {
-      "key": "183a8dee2b785a5f22e0b9b21f7f3df0",
-      "own_screens": false,
-      "summary": "ਆਪਣੇ ਪਰਿਵਾਰ ਦੇ ਮੈਂਬਰਾਂ ਨੂੰ GPS ਫ਼ੋਨ ਟਿਕਾਣਾ ਟਰੈਕਰ ਦੁਆਰਾ ਕਿਤੇ ਵੀ ਅਤੇ ਕਿਸੇ ਵੀ ਸਮੇਂ ਲੱਭੋ",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "pl": {
-      "key": "a2f3bcbe9c2d9e11d333ed943a629bd2",
-      "own_screens": false,
-      "summary": "Zlokalizuj członków rodziny za pomocą urządzenia do śledzenia lokalizacji telefonu GPS w dowolnym miejscu i czasie",
-      "title": "Geozilla - Family GPS Locator",
       "v": 2
     },
     "pt-BR": {
@@ -1238,81 +854,11 @@
       "title": "Geozilla: Rastreador GPS",
       "v": 2
     },
-    "ro": {
-      "key": "096985ad4b293ce9706725527299b02d",
-      "own_screens": false,
-      "summary": "Localizați membrii familiei dvs. cu ajutorul dispozitivului de urmărire a locației telefonului GPS oriunde și oricând",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
     "ru": {
       "key": "5a9f34626aa681f17bf5f64d32e765bb",
       "own_screens": true,
       "summary": "Семейный GPS трекер поможет найти близких с помощью телефона!",
       "title": "Geozilla - найти мой телефон",
-      "v": 2
-    },
-    "si": {
-      "key": "846951c3e9efc9415ae7577aab7bd1f8",
-      "own_screens": false,
-      "summary": "සෑම තැනකම සහ ඕනෑම වේලාවක GPS දුරකථන ස්ථාන ට්රැකර් මගින් ඔබේ පවුලේ සාමාජිකයන් සොයා ගන්න",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "sk": {
-      "key": "084cc12a3b9288108cae3f3ca182c210",
-      "own_screens": false,
-      "summary": "Nájdite svojich rodinných príslušníkov pomocou nástroja na sledovanie polohy telefónu GPS kdekoľvek a kedykoľvek",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "sl": {
-      "key": "0c89d747968aeb2eb16a996294890dc7",
-      "own_screens": false,
-      "summary": "Poiščite svoje družinske člane s pomočjo GPS sledilnika lokacije telefona povsod in kadarkoli",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "sq": {
-      "key": "4ff13aaafa4cb95c6b711253c64a5fc9",
-      "own_screens": false,
-      "summary": "Gjeni anëtarët e familjes tuaj me anë të gjurmuesit të vendndodhjes së telefonit GPS kudo dhe në çdo kohë",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "sr": {
-      "key": "4a1967cd99e945db14b0dbff6f214c76",
-      "own_screens": false,
-      "summary": "Пронађите чланове своје породице помоћу ГПС уређаја за праћење локације телефона свуда и било када",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "sv": {
-      "key": "af1ed98d6d98b6950f18ef53025dc722",
-      "own_screens": false,
-      "summary": "Hitta dina familjemedlemmar med GPS-telefonens platsspårare överallt och när som helst",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "sw": {
-      "key": "f03490d000a551ee011857587fa7c122",
-      "own_screens": false,
-      "summary": "Tafuta wanafamilia yako kwa kifuatiliaji cha eneo la simu ya GPS kila mahali na wakati wowote",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "ta": {
-      "key": "810e1552a96a43f1a3a1c472f6034951",
-      "own_screens": false,
-      "summary": "எல்லா இடங்களிலும் எந்த நேரத்திலும் ஜிபிஎஸ் ஃபோன் இருப்பிட கண்காணிப்பு மூலம் உங்கள் குடும்ப உறுப்பினர்களைக் கண்டறியவும்",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
-    "te": {
-      "key": "985a96137e52b23e0dfe96371359b06a",
-      "own_screens": false,
-      "summary": "ప్రతిచోటా మరియు ఎప్పుడైనా GPS ఫోన్ లొకేషన్ ట్రాకర్ ద్వారా మీ కుటుంబ సభ్యులను గుర్తించండి",
-      "title": "Geozilla - Family GPS Locator",
       "v": 2
     },
     "th": {
@@ -1336,13 +882,6 @@
       "title": "Geozilla – сімейний локатор",
       "v": 2
     },
-    "ur": {
-      "key": "8ff8668f0dd338b8e8dca6d10d64e02d",
-      "own_screens": false,
-      "summary": "ہر جگہ اور کسی بھی وقت GPS فون لوکیشن ٹریکر کے ذریعے اپنے خاندان کے افراد کو تلاش کریں۔",
-      "title": "Geozilla - Family GPS Locator",
-      "v": 2
-    },
     "vi": {
       "key": "bb1b7865fbf222911ad4f779726c2fbc",
       "own_screens": true,
@@ -1359,7 +898,7 @@
     },
     "zh-HK": {
       "key": "db437167c5f9d5e4506ad64247db75ab",
-      "own_screens": false,
+      "own_screens": true,
       "summary": "透過 GPS 手機定位，隨時隨地掌握家人位置",
       "title": "Geozilla – 家庭 GPS 定位 App",
       "v": 2
@@ -1369,13 +908,6 @@
       "own_screens": true,
       "summary": "透過 GPS 手機定位，隨時隨地掌握家人位置",
       "title": "Geozilla – 家庭 GPS 定位 App",
-      "v": 2
-    },
-    "zu": {
-      "key": "91b45f5b827481e70423be8add7f5b17",
-      "own_screens": false,
-      "summary": "Thola amalungu omndeni wakho nge-tracker yendawo yefoni ye-GPS yonke indawo nanoma nini",
-      "title": "Geozilla - Family GPS Locator",
       "v": 2
     }
   }
