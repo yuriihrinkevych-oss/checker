@@ -71,3 +71,7 @@
 {"date": "2026-12-21", "app_id": "com.life360.android.safetymapd", "type": "listing_edited", "langs": ["hi"], "samples": [["hi", "Life360: Family Safety & GPS", "Life360: फैमिली सुरक्षा & GPS"]]}
 {"date": "2026-12-21", "app_id": "com.isharing.isharing", "type": "lang_removed", "langs": ["en-GB"]}
 {"date": "2026-12-21", "app_id": "find.my.friends.family.phone.gps.location.device.tracker.locator", "type": "lang_removed", "langs": ["en-AU"]}
+{"date": "2026-12-28", "app_id": "com.life360.android.safetymapd", "type": "lang_added", "langs": ["en-GB", "en-IN"]}
+{"date": "2026-12-28", "app_id": "org.findmykids.app", "type": "own_screens_added", "langs": ["en-AU", "en-IN"]}
+{"date": "2026-12-28", "app_id": "com.isharing.isharing", "type": "lang_added", "langs": ["en-GB"]}
+{"date": "2026-12-28", "app_id": "find.my.friends.family.phone.gps.location.device.tracker.locator", "type": "lang_added", "langs": ["en-AU"]}
