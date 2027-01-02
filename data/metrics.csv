@@ -70,6 +70,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.find.connect.family,br,pt,13507964,10000000,4.2505264,118502,932
 2026-12-31,com.find.connect.family,br,pt,13515806,10000000,4.245763,118556,931
 2027-01-01,com.find.connect.family,br,pt,13519677,10000000,4.2473793,118571,931
+2027-01-02,com.find.connect.family,br,pt,13519677,10000000,4.2589474,118590,931
 2026-10-21,com.find.connect.family,de,de,13256470,10000000,3.19,116410,61
 2026-10-22,com.find.connect.family,de,de,13259054,10000000,3.19,116423,61
 2026-10-23,com.find.connect.family,de,de,13259073,10000000,3.19,116451,61
@@ -141,6 +142,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.find.connect.family,de,de,13507964,10000000,3.24,118502,62
 2026-12-31,com.find.connect.family,de,de,13515806,10000000,3.24,118556,63
 2027-01-01,com.find.connect.family,de,de,13519677,10000000,3.2,118571,63
+2027-01-02,com.find.connect.family,de,de,13519677,10000000,3.2,118590,63
 2026-10-21,com.find.connect.family,fr,fr,13256470,10000000,3.68,116410,125
 2026-10-22,com.find.connect.family,fr,fr,13259054,10000000,3.68,116423,125
 2026-10-23,com.find.connect.family,fr,fr,13259073,10000000,3.68,116451,125
@@ -212,6 +214,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.find.connect.family,fr,fr,13507964,10000000,3.54,118502,128
 2026-12-31,com.find.connect.family,fr,fr,13515806,10000000,3.56,118556,128
 2027-01-01,com.find.connect.family,fr,fr,13519677,10000000,3.56,118571,128
+2027-01-02,com.find.connect.family,fr,fr,13519677,10000000,3.56,118590,128
 2026-10-21,com.find.connect.family,gb,en,13256470,10000000,3.4950495,116410,128
 2026-10-22,com.find.connect.family,gb,en,13259054,10000000,3.53,116423,128
 2026-10-23,com.find.connect.family,gb,en,13259073,10000000,3.5049505,116451,128
@@ -283,6 +286,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.find.connect.family,gb,en,13507964,10000000,3.48,118502,130
 2026-12-31,com.find.connect.family,gb,en,13515806,10000000,3.47,118556,130
 2027-01-01,com.find.connect.family,gb,en,13519677,10000000,3.47,118571,130
+2027-01-02,com.find.connect.family,gb,en,13519677,10000000,3.47,118590,130
 2026-10-21,com.find.connect.family,pl,pl,13256470,10000000,4.13,116410,17
 2026-10-22,com.find.connect.family,pl,pl,13259054,10000000,4.13,116423,17
 2026-10-23,com.find.connect.family,pl,pl,13259073,10000000,4.13,116451,17
@@ -354,6 +358,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.find.connect.family,pl,pl,13507964,10000000,4.17,118502,17
 2026-12-31,com.find.connect.family,pl,pl,13515806,10000000,4.17,118556,17
 2027-01-01,com.find.connect.family,pl,pl,13519677,10000000,4.17,118571,17
+2027-01-02,com.find.connect.family,pl,pl,13519677,10000000,4.17,118590,17
 2026-10-21,com.find.connect.family,us,en,13256470,10000000,3.597861,116410,1404
 2026-10-22,com.find.connect.family,us,en,13259054,10000000,3.597861,116423,1404
 2026-10-23,com.find.connect.family,us,en,13259073,10000000,3.597861,116451,1404
@@ -425,6 +430,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.find.connect.family,us,en,13507964,10000000,3.6033933,118502,1414
 2026-12-31,com.find.connect.family,us,en,13515806,10000000,3.6063492,118556,1414
 2027-01-01,com.find.connect.family,us,en,13519677,10000000,3.603594,118571,1414
+2027-01-02,com.find.connect.family,us,en,13519677,10000000,3.6155484,118590,1414
 2026-10-06,com.geozilla.family,br,pt,29664756,10000000,4.594989,760600,3900
 2026-10-07,com.geozilla.family,br,pt,29716930,10000000,4.591697,761023,3897
 2026-10-08,com.geozilla.family,br,pt,29727083,10000000,4.592016,761848,3899
@@ -511,6 +517,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.geozilla.family,br,pt,30329334,10000000,4.5339437,789391,4200
 2026-12-31,com.geozilla.family,br,pt,30335616,10000000,4.538432,789745,4204
 2027-01-01,com.geozilla.family,br,pt,30343066,10000000,4.5377073,790106,4207
+2027-01-02,com.geozilla.family,br,pt,30348924,10000000,4.5353365,790313,4210
 2026-10-06,com.geozilla.family,de,de,29664756,10000000,4.2096477,760600,684
 2026-10-07,com.geozilla.family,de,de,29716930,10000000,4.202226,761023,684
 2026-10-08,com.geozilla.family,de,de,29727083,10000000,4.2077923,761824,684
@@ -597,6 +604,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.geozilla.family,de,de,30329334,10000000,4.187614,789391,696
 2026-12-31,com.geozilla.family,de,de,30335616,10000000,4.1854544,789745,697
 2027-01-01,com.geozilla.family,de,de,30343066,10000000,4.176685,790106,697
+2027-01-02,com.geozilla.family,de,de,30348924,10000000,4.1760435,790313,698
 2026-10-06,com.geozilla.family,fr,fr,29664756,10000000,3.7609427,760600,361
 2026-10-07,com.geozilla.family,fr,fr,29716930,10000000,3.7567568,761023,361
 2026-10-08,com.geozilla.family,fr,fr,29727083,10000000,3.7542088,761848,361
@@ -683,6 +691,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.geozilla.family,fr,fr,30329334,10000000,3.7532468,789391,373
 2026-12-31,com.geozilla.family,fr,fr,30335616,10000000,3.748366,789745,373
 2027-01-01,com.geozilla.family,fr,fr,30343066,10000000,3.748366,790110,373
+2027-01-02,com.geozilla.family,fr,fr,30348924,10000000,3.748366,790313,373
 2026-10-06,com.geozilla.family,gb,en,29664756,10000000,4.1268115,760600,305
 2026-10-07,com.geozilla.family,gb,en,29716930,10000000,4.120438,761023,306
 2026-10-08,com.geozilla.family,gb,en,29727083,10000000,4.120438,761824,306
@@ -769,6 +778,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.geozilla.family,gb,en,30329334,10000000,4.0569396,789391,313
 2026-12-31,com.geozilla.family,gb,en,30335616,10000000,4.0537634,789745,313
 2027-01-01,com.geozilla.family,gb,en,30343066,10000000,4.0571427,790106,313
+2027-01-02,com.geozilla.family,gb,en,30348924,10000000,4.0571427,790313,313
 2026-10-06,com.geozilla.family,pl,pl,29664756,10000000,3.3564355,760600,96
 2026-10-07,com.geozilla.family,pl,pl,29716930,10000000,3.3564355,761023,96
 2026-10-08,com.geozilla.family,pl,pl,29727083,10000000,3.372549,761848,96
@@ -855,6 +865,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.geozilla.family,pl,pl,30329334,10000000,3.68,789391,112
 2026-12-31,com.geozilla.family,pl,pl,30335616,10000000,3.68,789745,112
 2027-01-01,com.geozilla.family,pl,pl,30343066,10000000,3.68,790106,112
+2027-01-02,com.geozilla.family,pl,pl,30348924,10000000,3.68,790313,112
 2026-10-06,com.geozilla.family,us,en,29664756,10000000,4.2016373,760600,3207
 2026-10-07,com.geozilla.family,us,en,29716930,10000000,4.199638,761023,3208
 2026-10-08,com.geozilla.family,us,en,29727083,10000000,4.201932,761848,3208
@@ -941,6 +952,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.geozilla.family,us,en,30329334,10000000,4.239549,789391,3248
 2026-12-31,com.geozilla.family,us,en,30335616,10000000,4.24045,789745,3248
 2027-01-01,com.geozilla.family,us,en,30343066,10000000,4.2408996,790106,3248
+2027-01-02,com.geozilla.family,us,en,30348924,10000000,4.2408395,790313,3248
 2026-10-09,com.gpstracker.misky.phone,br,pt,5522308,5000000,3.8773584,19634,138
 2026-10-10,com.gpstracker.misky.phone,br,pt,5522308,5000000,3.775701,19668,139
 2026-10-11,com.gpstracker.misky.phone,br,pt,5523296,5000000,3.7264152,19795,139
@@ -1024,6 +1036,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.gpstracker.misky.phone,br,pt,7831151,5000000,3.754902,26121,173
 2026-12-31,com.gpstracker.misky.phone,br,pt,7835870,5000000,3.7669902,26122,173
 2027-01-01,com.gpstracker.misky.phone,br,pt,7848480,5000000,3.7669902,26137,173
+2027-01-02,com.gpstracker.misky.phone,br,pt,7856893,5000000,3.7669902,26144,173
 2026-10-09,com.gpstracker.misky.phone,de,de,5522308,5000000,3.8148148,19652,1
 2026-10-10,com.gpstracker.misky.phone,de,de,5522308,5000000,3.8148148,19668,1
 2026-10-11,com.gpstracker.misky.phone,de,de,5523296,5000000,3.8148148,19795,1
@@ -1107,6 +1120,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.gpstracker.misky.phone,de,de,7831151,5000000,3.7142856,26121,2
 2026-12-31,com.gpstracker.misky.phone,de,de,7835870,5000000,3.7142856,26122,2
 2027-01-01,com.gpstracker.misky.phone,de,de,7848480,5000000,3.7142856,26137,2
+2027-01-02,com.gpstracker.misky.phone,de,de,7856893,5000000,3.7142856,26146,2
 2026-10-09,com.gpstracker.misky.phone,fr,fr,5522308,5000000,3.4565217,19634,8
 2026-10-10,com.gpstracker.misky.phone,fr,fr,5522308,5000000,3.4565217,19668,8
 2026-10-11,com.gpstracker.misky.phone,fr,fr,5523296,5000000,3.4468086,19813,8
@@ -1190,6 +1204,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.gpstracker.misky.phone,fr,fr,7831151,5000000,3.559322,26121,10
 2026-12-31,com.gpstracker.misky.phone,fr,fr,7835870,5000000,3.559322,26122,10
 2027-01-01,com.gpstracker.misky.phone,fr,fr,7848480,5000000,3.559322,26137,10
+2027-01-02,com.gpstracker.misky.phone,fr,fr,7856893,5000000,3.559322,26144,10
 2026-10-09,com.gpstracker.misky.phone,gb,en,5522308,5000000,3.5,19652,6
 2026-10-10,com.gpstracker.misky.phone,gb,en,5522308,5000000,3.5,19697,6
 2026-10-11,com.gpstracker.misky.phone,gb,en,5523296,5000000,3.5,19812,6
@@ -1273,6 +1288,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.gpstracker.misky.phone,gb,en,7831151,5000000,3.487805,26121,8
 2026-12-31,com.gpstracker.misky.phone,gb,en,7835870,5000000,3.487805,26122,8
 2027-01-01,com.gpstracker.misky.phone,gb,en,7848480,5000000,3.487805,26137,8
+2027-01-02,com.gpstracker.misky.phone,gb,en,7856893,5000000,3.487805,26144,8
 2026-10-09,com.gpstracker.misky.phone,pl,pl,5522308,5000000,4.076923,19652,4
 2026-10-10,com.gpstracker.misky.phone,pl,pl,5522308,5000000,4.076923,19697,4
 2026-10-11,com.gpstracker.misky.phone,pl,pl,5523296,5000000,4.142857,19813,4
@@ -1356,6 +1372,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.gpstracker.misky.phone,pl,pl,7831151,5000000,3.5714285,26121,3
 2026-12-31,com.gpstracker.misky.phone,pl,pl,7835870,5000000,3.5714285,26122,3
 2027-01-01,com.gpstracker.misky.phone,pl,pl,7848480,5000000,3.5714285,26137,3
+2027-01-02,com.gpstracker.misky.phone,pl,pl,7856893,5000000,3.5714285,26144,4
 2026-10-09,com.gpstracker.misky.phone,us,en,5522308,5000000,3.7058823,19634,54
 2026-10-10,com.gpstracker.misky.phone,us,en,5522308,5000000,3.6761904,19697,55
 2026-10-11,com.gpstracker.misky.phone,us,en,5523296,5000000,3.647619,19795,57
@@ -1439,6 +1456,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.gpstracker.misky.phone,us,en,7831151,5000000,3.5533981,26121,85
 2026-12-31,com.gpstracker.misky.phone,us,en,7835870,5000000,3.5533981,26122,87
 2027-01-01,com.gpstracker.misky.phone,us,en,7848480,5000000,3.5428572,26137,87
+2027-01-02,com.gpstracker.misky.phone,us,en,7856893,5000000,3.5428572,26146,87
 2026-10-06,com.isharing.isharing,br,pt,32880091,10000000,4.72836,248113,3213
 2026-10-07,com.isharing.isharing,br,pt,32880091,10000000,4.7288017,248186,3214
 2026-10-08,com.isharing.isharing,br,pt,32942824,10000000,4.7295775,248273,3214
@@ -1525,6 +1543,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.isharing.isharing,br,pt,33798818,10000000,4.7221847,255548,3254
 2026-12-31,com.isharing.isharing,br,pt,33808056,10000000,4.7221847,255621,3254
 2027-01-01,com.isharing.isharing,br,pt,33817150,10000000,4.7195945,255700,3253
+2027-01-02,com.isharing.isharing,br,pt,33826679,10000000,4.7190027,255761,3253
 2026-10-06,com.isharing.isharing,de,de,32880091,10000000,4.2626505,248113,642
 2026-10-07,com.isharing.isharing,de,de,32880091,10000000,4.2696896,248186,642
 2026-10-08,com.isharing.isharing,de,de,32942824,10000000,4.266187,248273,642
@@ -1611,6 +1630,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.isharing.isharing,de,de,33798818,10000000,4.375286,255548,657
 2026-12-31,com.isharing.isharing,de,de,33808056,10000000,4.3926096,255621,657
 2027-01-01,com.isharing.isharing,de,de,33817150,10000000,4.3926096,255700,657
+2027-01-02,com.isharing.isharing,de,de,33826679,10000000,4.394009,255761,657
 2026-10-06,com.isharing.isharing,fr,fr,32880091,10000000,4.4369974,248113,473
 2026-10-07,com.isharing.isharing,fr,fr,32880091,10000000,4.438503,248186,473
 2026-10-08,com.isharing.isharing,fr,fr,32942824,10000000,4.438503,248270,473
@@ -1697,6 +1717,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.isharing.isharing,fr,fr,33798818,10000000,4.5153847,255548,485
 2026-12-31,com.isharing.isharing,fr,fr,33808056,10000000,4.5076923,255621,485
 2027-01-01,com.isharing.isharing,fr,fr,33817150,10000000,4.5076923,255700,485
+2027-01-02,com.isharing.isharing,fr,fr,33826679,10000000,4.5076923,255756,485
 2026-10-06,com.isharing.isharing,gb,en,32880091,10000000,4.2686567,248113,309
 2026-10-07,com.isharing.isharing,gb,en,32880091,10000000,4.288889,248186,309
 2026-10-08,com.isharing.isharing,gb,en,32942824,10000000,4.288889,248270,309
@@ -1783,6 +1804,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.isharing.isharing,gb,en,33798818,10000000,4.2941175,255548,311
 2026-12-31,com.isharing.isharing,gb,en,33808056,10000000,4.2941175,255621,311
 2027-01-01,com.isharing.isharing,gb,en,33817150,10000000,4.2941175,255700,311
+2027-01-02,com.isharing.isharing,gb,en,33826679,10000000,4.2941175,255761,311
 2026-10-06,com.isharing.isharing,pl,pl,32880091,10000000,4.5643563,248113,106
 2026-10-07,com.isharing.isharing,pl,pl,32880091,10000000,4.56,248186,106
 2026-10-08,com.isharing.isharing,pl,pl,32942824,10000000,4.56,248270,107
@@ -1869,6 +1891,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.isharing.isharing,pl,pl,33798818,10000000,4.32,255548,116
 2026-12-31,com.isharing.isharing,pl,pl,33808056,10000000,4.31,255621,116
 2027-01-01,com.isharing.isharing,pl,pl,33817150,10000000,4.34,255700,117
+2027-01-02,com.isharing.isharing,pl,pl,33826679,10000000,4.34,255761,117
 2026-10-06,com.isharing.isharing,us,en,32880091,10000000,4.5358047,248113,2232
 2026-10-07,com.isharing.isharing,us,en,32880091,10000000,4.5354133,248186,2231
 2026-10-08,com.isharing.isharing,us,en,32942824,10000000,4.5358047,248270,2231
@@ -1955,6 +1978,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.isharing.isharing,us,en,33798818,10000000,4.533499,255548,2254
 2026-12-31,com.isharing.isharing,us,en,33808056,10000000,4.5342693,255621,2255
 2027-01-01,com.isharing.isharing,us,en,33817150,10000000,4.5342693,255700,2255
+2027-01-02,com.isharing.isharing,us,en,33826679,10000000,4.5342693,255756,2256
 2026-10-06,com.life360.android.safetymapd,br,pt,223710409,100000000,4.786204,2438493,81875
 2026-10-07,com.life360.android.safetymapd,br,pt,224233862,100000000,4.7888675,2440563,81897
 2026-10-08,com.life360.android.safetymapd,br,pt,224325751,100000000,4.7910194,2443111,81919
@@ -2041,6 +2065,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.life360.android.safetymapd,br,pt,233302935,100000000,4.793621,2635654,83557
 2026-12-31,com.life360.android.safetymapd,br,pt,233427871,100000000,4.793908,2637943,83571
 2027-01-01,com.life360.android.safetymapd,br,pt,233532136,100000000,4.7935266,2640355,83585
+2027-01-02,com.life360.android.safetymapd,br,pt,233532136,100000000,4.793934,2642038,83586
 2026-10-06,com.life360.android.safetymapd,de,de,223710409,100000000,4.6429505,2438493,10786
 2026-10-07,com.life360.android.safetymapd,de,de,224233862,100000000,4.643139,2440563,10787
 2026-10-08,com.life360.android.safetymapd,de,de,224325751,100000000,4.641228,2443025,10790
@@ -2127,6 +2152,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.life360.android.safetymapd,de,de,233302935,100000000,4.6164107,2635654,11041
 2026-12-31,com.life360.android.safetymapd,de,de,233427871,100000000,4.6176825,2637943,11045
 2027-01-01,com.life360.android.safetymapd,de,de,233532136,100000000,4.6151676,2640357,11048
+2027-01-02,com.life360.android.safetymapd,de,de,233532136,100000000,4.614794,2642104,11051
 2026-10-06,com.life360.android.safetymapd,fr,fr,223710409,100000000,4.6845703,2438493,7534
 2026-10-07,com.life360.android.safetymapd,fr,fr,224233862,100000000,4.6845965,2440563,7536
 2026-10-08,com.life360.android.safetymapd,fr,fr,224325751,100000000,4.6904297,2443111,7538
@@ -2213,6 +2239,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.life360.android.safetymapd,fr,fr,233302935,100000000,4.6650314,2635654,7732
 2026-12-31,com.life360.android.safetymapd,fr,fr,233427871,100000000,4.666964,2637943,7735
 2027-01-01,com.life360.android.safetymapd,fr,fr,233532136,100000000,4.667557,2640355,7737
+2027-01-02,com.life360.android.safetymapd,fr,fr,233532136,100000000,4.6715684,2642104,7739
 2026-10-06,com.life360.android.safetymapd,gb,en,223710409,100000000,4.734661,2438493,28151
 2026-10-07,com.life360.android.safetymapd,gb,en,224233862,100000000,4.7362037,2440563,28159
 2026-10-08,com.life360.android.safetymapd,gb,en,224325751,100000000,4.7374024,2443025,28170
@@ -2299,6 +2326,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.life360.android.safetymapd,gb,en,233302935,100000000,4.6975656,2635654,28978
 2026-12-31,com.life360.android.safetymapd,gb,en,233427871,100000000,4.694462,2637943,28989
 2027-01-01,com.life360.android.safetymapd,gb,en,233532136,100000000,4.691603,2640249,28996
+2027-01-02,com.life360.android.safetymapd,gb,en,233532136,100000000,4.6931834,2642104,29005
 2026-10-06,com.life360.android.safetymapd,pl,pl,223710409,100000000,4.5659575,2438493,1959
 2026-10-07,com.life360.android.safetymapd,pl,pl,224233862,100000000,4.5655913,2440563,1960
 2026-10-08,com.life360.android.safetymapd,pl,pl,224325751,100000000,4.5803,2443025,1960
@@ -2385,6 +2413,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.life360.android.safetymapd,pl,pl,233302935,100000000,4.7293386,2635654,1986
 2026-12-31,com.life360.android.safetymapd,pl,pl,233427871,100000000,4.729124,2637943,1987
 2027-01-01,com.life360.android.safetymapd,pl,pl,233532136,100000000,4.740741,2640249,1988
+2027-01-02,com.life360.android.safetymapd,pl,pl,233532136,100000000,4.7377048,2642104,1989
 2026-10-06,com.life360.android.safetymapd,us,en,223710409,100000000,4.76128,2438493,312426
 2026-10-07,com.life360.android.safetymapd,us,en,224233862,100000000,4.7620015,2440563,312476
 2026-10-08,com.life360.android.safetymapd,us,en,224325751,100000000,4.762964,2443025,312548
@@ -2471,6 +2500,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.life360.android.safetymapd,us,en,233302935,100000000,4.754131,2635654,317531
 2026-12-31,com.life360.android.safetymapd,us,en,233427871,100000000,4.7523565,2637943,317611
 2027-01-01,com.life360.android.safetymapd,us,en,233532136,100000000,4.7516756,2640355,317664
+2027-01-02,com.life360.android.safetymapd,us,en,233532136,100000000,4.7516255,2642038,317715
 2026-10-09,com.mspy.lite,br,pt,11955432,10000000,3.7636364,13507,634
 2026-10-10,com.mspy.lite,br,pt,11955432,10000000,3.7636364,13512,634
 2026-10-11,com.mspy.lite,br,pt,11958570,10000000,3.7636364,13516,634
@@ -2554,6 +2584,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.mspy.lite,br,pt,12159499,10000000,3.891892,13958,632
 2026-12-31,com.mspy.lite,br,pt,12160889,10000000,3.891892,13963,632
 2027-01-01,com.mspy.lite,br,pt,12162038,10000000,3.9009008,13969,632
+2027-01-02,com.mspy.lite,br,pt,12163035,10000000,3.9009008,13970,632
 2026-10-09,com.mspy.lite,de,de,11955432,10000000,4.09,13507,107
 2026-10-10,com.mspy.lite,de,de,11955432,10000000,4.09,13512,107
 2026-10-11,com.mspy.lite,de,de,11958570,10000000,4.17,13516,108
@@ -2637,6 +2668,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.mspy.lite,de,de,12159499,10000000,4.59,13958,115
 2026-12-31,com.mspy.lite,de,de,12160889,10000000,4.59,13963,115
 2027-01-01,com.mspy.lite,de,de,12162038,10000000,4.59,13969,115
+2027-01-02,com.mspy.lite,de,de,12163035,10000000,4.59,13970,115
 2026-10-09,com.mspy.lite,fr,fr,11955432,10000000,4.08,13507,123
 2026-10-10,com.mspy.lite,fr,fr,11955432,10000000,4.08,13512,123
 2026-10-11,com.mspy.lite,fr,fr,11958570,10000000,4.089109,13515,123
@@ -2720,6 +2752,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.mspy.lite,fr,fr,12159499,10000000,4.6633663,13958,127
 2026-12-31,com.mspy.lite,fr,fr,12160889,10000000,4.6633663,13963,127
 2027-01-01,com.mspy.lite,fr,fr,12162038,10000000,4.6633663,13969,128
+2027-01-02,com.mspy.lite,fr,fr,12163035,10000000,4.6633663,13970,128
 2026-10-09,com.mspy.lite,gb,en,11955432,10000000,3.29,13507,81
 2026-10-10,com.mspy.lite,gb,en,11955432,10000000,3.29,13512,81
 2026-10-11,com.mspy.lite,gb,en,11958570,10000000,3.29,13516,82
@@ -2803,6 +2836,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.mspy.lite,gb,en,12159499,10000000,4.09,13958,91
 2026-12-31,com.mspy.lite,gb,en,12160889,10000000,4.09,13963,92
 2027-01-01,com.mspy.lite,gb,en,12162038,10000000,4.12,13969,92
+2027-01-02,com.mspy.lite,gb,en,12163035,10000000,4.12,13970,92
 2026-10-09,com.mspy.lite,pl,pl,11955432,10000000,3.2857144,13507,11
 2026-10-10,com.mspy.lite,pl,pl,11955432,10000000,3.2857144,13512,11
 2026-10-11,com.mspy.lite,pl,pl,11958570,10000000,3.2857144,13516,11
@@ -2886,6 +2920,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.mspy.lite,pl,pl,12159499,10000000,3.2857144,13958,11
 2026-12-31,com.mspy.lite,pl,pl,12160889,10000000,3.2857144,13963,11
 2027-01-01,com.mspy.lite,pl,pl,12162038,10000000,3.2857144,13969,11
+2027-01-02,com.mspy.lite,pl,pl,12163035,10000000,3.2857144,13970,11
 2026-10-09,com.mspy.lite,us,en,11955432,10000000,3.8695652,13507,829
 2026-10-10,com.mspy.lite,us,en,11955432,10000000,3.8447206,13512,832
 2026-10-11,com.mspy.lite,us,en,11958570,10000000,3.8333333,13516,832
@@ -2969,6 +3004,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.mspy.lite,us,en,12159499,10000000,3.9418604,13958,875
 2026-12-31,com.mspy.lite,us,en,12160889,10000000,3.9479768,13963,877
 2027-01-01,com.mspy.lite,us,en,12162038,10000000,3.9651163,13969,877
+2027-01-02,com.mspy.lite,us,en,12163035,10000000,3.9710982,13970,876
 2026-10-09,com.sygic.familywhere.android,br,pt,47168596,10000000,4.5022626,1174828,3446
 2026-10-10,com.sygic.familywhere.android,br,pt,47168790,10000000,4.501699,1175432,3446
 2026-10-11,com.sygic.familywhere.android,br,pt,47168790,10000000,4.501556,1176027,3446
@@ -3052,6 +3088,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.sygic.familywhere.android,br,pt,48479086,10000000,4.515432,1242821,3453
 2026-12-31,com.sygic.familywhere.android,br,pt,48492446,10000000,4.5223126,1243427,3454
 2027-01-01,com.sygic.familywhere.android,br,pt,48504176,10000000,4.5229435,1244066,3454
+2027-01-02,com.sygic.familywhere.android,br,pt,48515575,10000000,4.5233436,1244493,3453
 2026-10-09,com.sygic.familywhere.android,de,de,47168596,10000000,4.0858088,1174828,694
 2026-10-10,com.sygic.familywhere.android,de,de,47168790,10000000,4.0858088,1175432,694
 2026-10-11,com.sygic.familywhere.android,de,de,47168790,10000000,4.089109,1176027,694
@@ -3135,6 +3172,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.sygic.familywhere.android,de,de,48479086,10000000,4.1221123,1242821,695
 2026-12-31,com.sygic.familywhere.android,de,de,48492446,10000000,4.125,1243427,695
 2027-01-01,com.sygic.familywhere.android,de,de,48504176,10000000,4.1155114,1244071,695
+2027-01-02,com.sygic.familywhere.android,de,de,48515575,10000000,4.1155114,1244493,695
 2026-10-09,com.sygic.familywhere.android,fr,fr,47168596,10000000,4.2763157,1174895,454
 2026-10-10,com.sygic.familywhere.android,fr,fr,47168790,10000000,4.2849603,1175432,454
 2026-10-11,com.sygic.familywhere.android,fr,fr,47168790,10000000,4.286842,1176027,454
@@ -3218,6 +3256,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.sygic.familywhere.android,fr,fr,48479086,10000000,4.263021,1242821,456
 2026-12-31,com.sygic.familywhere.android,fr,fr,48492446,10000000,4.2617803,1243427,456
 2027-01-01,com.sygic.familywhere.android,fr,fr,48504176,10000000,4.2617803,1244067,456
+2027-01-02,com.sygic.familywhere.android,fr,fr,48515575,10000000,4.2617803,1244493,456
 2026-10-09,com.sygic.familywhere.android,gb,en,47168596,10000000,4.4753623,1174828,829
 2026-10-10,com.sygic.familywhere.android,gb,en,47168790,10000000,4.4753623,1175432,829
 2026-10-11,com.sygic.familywhere.android,gb,en,47168790,10000000,4.4651165,1176027,829
@@ -3301,6 +3340,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.sygic.familywhere.android,gb,en,48479086,10000000,4.427746,1242821,831
 2026-12-31,com.sygic.familywhere.android,gb,en,48492446,10000000,4.427746,1243427,831
 2027-01-01,com.sygic.familywhere.android,gb,en,48504176,10000000,4.426087,1244071,831
+2027-01-02,com.sygic.familywhere.android,gb,en,48515575,10000000,4.426513,1244493,831
 2026-10-09,com.sygic.familywhere.android,pl,pl,47168596,10000000,4.41,1174828,241
 2026-10-10,com.sygic.familywhere.android,pl,pl,47168790,10000000,4.45,1175432,241
 2026-10-11,com.sygic.familywhere.android,pl,pl,47168790,10000000,4.455446,1176027,241
@@ -3384,6 +3424,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.sygic.familywhere.android,pl,pl,48479086,10000000,4.42,1242822,242
 2026-12-31,com.sygic.familywhere.android,pl,pl,48492446,10000000,4.42,1243427,242
 2027-01-01,com.sygic.familywhere.android,pl,pl,48504176,10000000,4.42,1244066,242
+2027-01-02,com.sygic.familywhere.android,pl,pl,48515575,10000000,4.42,1244493,242
 2026-10-09,com.sygic.familywhere.android,us,en,47168596,10000000,4.3698015,1174895,6479
 2026-10-10,com.sygic.familywhere.android,us,en,47168790,10000000,4.3699346,1175432,6479
 2026-10-11,com.sygic.familywhere.android,us,en,47168790,10000000,4.369245,1176027,6479
@@ -3467,6 +3508,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,com.sygic.familywhere.android,us,en,48479086,10000000,4.392139,1242822,6500
 2026-12-31,com.sygic.familywhere.android,us,en,48492446,10000000,4.392739,1243427,6500
 2027-01-01,com.sygic.familywhere.android,us,en,48504176,10000000,4.39479,1244071,6499
+2027-01-02,com.sygic.familywhere.android,us,en,48515575,10000000,4.3942857,1244493,6499
 2026-10-21,find.my.friends.family.phone.gps.location.device.tracker.locator,br,pt,4183943,1000000,4.393651,19158,230
 2026-10-22,find.my.friends.family.phone.gps.location.device.tracker.locator,br,pt,4187609,1000000,4.381877,19166,230
 2026-10-23,find.my.friends.family.phone.gps.location.device.tracker.locator,br,pt,4191078,1000000,4.39172,19180,230
@@ -3538,6 +3580,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,find.my.friends.family.phone.gps.location.device.tracker.locator,br,pt,4363377,1000000,4.3700304,19760,251
 2026-12-31,find.my.friends.family.phone.gps.location.device.tracker.locator,br,pt,4363377,1000000,4.3742332,19769,251
 2027-01-01,find.my.friends.family.phone.gps.location.device.tracker.locator,br,pt,4367308,1000000,4.378049,19771,251
+2027-01-02,find.my.friends.family.phone.gps.location.device.tracker.locator,br,pt,4367308,1000000,4.3773007,19775,251
 2026-10-21,find.my.friends.family.phone.gps.location.device.tracker.locator,de,de,4183943,1000000,4.23,19158,11
 2026-10-22,find.my.friends.family.phone.gps.location.device.tracker.locator,de,de,4187609,1000000,4.23,19166,11
 2026-10-23,find.my.friends.family.phone.gps.location.device.tracker.locator,de,de,4191078,1000000,4.23,19180,11
@@ -3609,6 +3652,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,find.my.friends.family.phone.gps.location.device.tracker.locator,de,de,4363377,1000000,4.25,19760,12
 2026-12-31,find.my.friends.family.phone.gps.location.device.tracker.locator,de,de,4363377,1000000,4.25,19769,12
 2027-01-01,find.my.friends.family.phone.gps.location.device.tracker.locator,de,de,4367308,1000000,4.25,19771,12
+2027-01-02,find.my.friends.family.phone.gps.location.device.tracker.locator,de,de,4367308,1000000,4.25,19775,12
 2026-10-21,find.my.friends.family.phone.gps.location.device.tracker.locator,fr,fr,4183943,1000000,4.05,19158,14
 2026-10-22,find.my.friends.family.phone.gps.location.device.tracker.locator,fr,fr,4187609,1000000,4.05,19166,14
 2026-10-23,find.my.friends.family.phone.gps.location.device.tracker.locator,fr,fr,4191078,1000000,4.04,19180,14
@@ -3680,6 +3724,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,find.my.friends.family.phone.gps.location.device.tracker.locator,fr,fr,4363377,1000000,4.02,19760,15
 2026-12-31,find.my.friends.family.phone.gps.location.device.tracker.locator,fr,fr,4363377,1000000,4.02,19769,15
 2027-01-01,find.my.friends.family.phone.gps.location.device.tracker.locator,fr,fr,4367308,1000000,4.02,19771,15
+2027-01-02,find.my.friends.family.phone.gps.location.device.tracker.locator,fr,fr,4367308,1000000,4.02,19775,15
 2026-10-21,find.my.friends.family.phone.gps.location.device.tracker.locator,gb,en,4183943,1000000,4.257576,19158,6
 2026-10-22,find.my.friends.family.phone.gps.location.device.tracker.locator,gb,en,4187609,1000000,4.257576,19166,6
 2026-10-23,find.my.friends.family.phone.gps.location.device.tracker.locator,gb,en,4191078,1000000,4.257576,19180,6
@@ -3751,6 +3796,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,find.my.friends.family.phone.gps.location.device.tracker.locator,gb,en,4363377,1000000,4.220588,19760,6
 2026-12-31,find.my.friends.family.phone.gps.location.device.tracker.locator,gb,en,4363377,1000000,4.220588,19769,6
 2027-01-01,find.my.friends.family.phone.gps.location.device.tracker.locator,gb,en,4367308,1000000,4.220588,19771,6
+2027-01-02,find.my.friends.family.phone.gps.location.device.tracker.locator,gb,en,4367308,1000000,4.220588,19775,6
 2026-10-21,find.my.friends.family.phone.gps.location.device.tracker.locator,pl,pl,4183943,1000000,3.8636363,19158,12
 2026-10-22,find.my.friends.family.phone.gps.location.device.tracker.locator,pl,pl,4187609,1000000,3.8636363,19166,12
 2026-10-23,find.my.friends.family.phone.gps.location.device.tracker.locator,pl,pl,4191078,1000000,3.8636363,19180,12
@@ -3822,6 +3868,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,find.my.friends.family.phone.gps.location.device.tracker.locator,pl,pl,4363377,1000000,3.9130435,19760,12
 2026-12-31,find.my.friends.family.phone.gps.location.device.tracker.locator,pl,pl,4363377,1000000,3.9130435,19769,12
 2027-01-01,find.my.friends.family.phone.gps.location.device.tracker.locator,pl,pl,4367308,1000000,3.9130435,19771,12
+2027-01-02,find.my.friends.family.phone.gps.location.device.tracker.locator,pl,pl,4367308,1000000,3.9130435,19775,12
 2026-10-21,find.my.friends.family.phone.gps.location.device.tracker.locator,us,en,4183943,1000000,4.094203,19158,118
 2026-10-22,find.my.friends.family.phone.gps.location.device.tracker.locator,us,en,4187609,1000000,4.1102943,19166,118
 2026-10-23,find.my.friends.family.phone.gps.location.device.tracker.locator,us,en,4191078,1000000,4.1102943,19180,118
@@ -3893,6 +3940,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,find.my.friends.family.phone.gps.location.device.tracker.locator,us,en,4363377,1000000,4.115108,19760,118
 2026-12-31,find.my.friends.family.phone.gps.location.device.tracker.locator,us,en,4363377,1000000,4.115108,19769,118
 2027-01-01,find.my.friends.family.phone.gps.location.device.tracker.locator,us,en,4367308,1000000,4.115108,19771,118
+2027-01-02,find.my.friends.family.phone.gps.location.device.tracker.locator,us,en,4367308,1000000,4.130435,19775,118
 2026-10-09,net.familo.android,br,pt,24239943,10000000,4.581826,667224,3325
 2026-10-10,net.familo.android,br,pt,24240136,10000000,4.5918274,668226,3337
 2026-10-11,net.familo.android,br,pt,24240136,10000000,4.592216,669282,3342
@@ -3976,6 +4024,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.familo.android,br,pt,25407846,10000000,4.5470557,727900,3812
 2026-12-31,net.familo.android,br,pt,25420857,10000000,4.5502067,728636,3819
 2027-01-01,net.familo.android,br,pt,25433257,10000000,4.557483,729313,3827
+2027-01-02,net.familo.android,br,pt,25446152,10000000,4.5555916,729856,3831
 2026-10-09,net.familo.android,de,de,24239943,10000000,4.0416665,667224,3319
 2026-10-10,net.familo.android,de,de,24240136,10000000,4.0430417,668226,3320
 2026-10-11,net.familo.android,de,de,24240136,10000000,4.0430417,669282,3319
@@ -4059,6 +4108,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.familo.android,de,de,25407846,10000000,4.049254,727900,3320
 2026-12-31,net.familo.android,de,de,25420857,10000000,4.049254,728636,3320
 2027-01-01,net.familo.android,de,de,25433257,10000000,4.0506706,729313,3321
+2027-01-02,net.familo.android,de,de,25446152,10000000,4.0520835,729856,3321
 2026-10-09,net.familo.android,fr,fr,24239943,10000000,4.1192985,667224,284
 2026-10-10,net.familo.android,fr,fr,24240136,10000000,4.131488,668177,284
 2026-10-11,net.familo.android,fr,fr,24240136,10000000,4.134483,669282,284
@@ -4142,6 +4192,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.familo.android,fr,fr,25407846,10000000,4.090604,727900,290
 2026-12-31,net.familo.android,fr,fr,25420857,10000000,4.090604,728636,290
 2027-01-01,net.familo.android,fr,fr,25433257,10000000,4.0996566,729313,290
+2027-01-02,net.familo.android,fr,fr,25446152,10000000,4.0996566,729856,290
 2026-10-09,net.familo.android,gb,en,24239943,10000000,4.251701,667224,225
 2026-10-10,net.familo.android,gb,en,24240136,10000000,4.251701,668177,225
 2026-10-11,net.familo.android,gb,en,24240136,10000000,4.256757,669282,225
@@ -4225,6 +4276,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.familo.android,gb,en,25407846,10000000,4.26,727900,228
 2026-12-31,net.familo.android,gb,en,25420857,10000000,4.2649007,728636,228
 2027-01-01,net.familo.android,gb,en,25433257,10000000,4.2649007,729315,228
+2027-01-02,net.familo.android,gb,en,25446152,10000000,4.2649007,729856,228
 2026-10-09,net.familo.android,pl,pl,24239943,10000000,4.392157,667224,81
 2026-10-10,net.familo.android,pl,pl,24240136,10000000,4.392157,668177,81
 2026-10-11,net.familo.android,pl,pl,24240136,10000000,4.4117646,669282,81
@@ -4308,6 +4360,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.familo.android,pl,pl,25407846,10000000,4.4414415,727900,82
 2026-12-31,net.familo.android,pl,pl,25420857,10000000,4.4414415,728636,82
 2027-01-01,net.familo.android,pl,pl,25433257,10000000,4.4414415,729312,82
+2027-01-02,net.familo.android,pl,pl,25446152,10000000,4.4324327,729856,82
 2026-10-09,net.familo.android,us,en,24239943,10000000,4.382424,667224,1768
 2026-10-10,net.familo.android,us,en,24240136,10000000,4.382907,668226,1768
 2026-10-11,net.familo.android,us,en,24240136,10000000,4.3825374,669282,1769
@@ -4391,6 +4444,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.familo.android,us,en,25407846,10000000,4.411233,727900,1779
 2026-12-31,net.familo.android,us,en,25420857,10000000,4.415597,728636,1779
 2027-01-01,net.familo.android,us,en,25433257,10000000,4.4118767,729312,1779
+2027-01-02,net.familo.android,us,en,25446152,10000000,4.413416,729856,1778
 2026-10-09,net.zenrindatacom.itsmodelivery,br,pt,416306,100000,,,
 2026-10-10,net.zenrindatacom.itsmodelivery,br,pt,416306,100000,,,
 2026-10-11,net.zenrindatacom.itsmodelivery,br,pt,416310,100000,,,
@@ -4474,6 +4528,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.zenrindatacom.itsmodelivery,br,pt,426957,100000,,,
 2026-12-31,net.zenrindatacom.itsmodelivery,br,pt,427194,100000,,,
 2027-01-01,net.zenrindatacom.itsmodelivery,br,pt,427194,100000,,,
+2027-01-02,net.zenrindatacom.itsmodelivery,br,pt,427316,100000,,,
 2026-10-09,net.zenrindatacom.itsmodelivery,de,de,416306,100000,,,
 2026-10-10,net.zenrindatacom.itsmodelivery,de,de,416306,100000,,,
 2026-10-11,net.zenrindatacom.itsmodelivery,de,de,416310,100000,,,
@@ -4557,6 +4612,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.zenrindatacom.itsmodelivery,de,de,427116,100000,,,
 2026-12-31,net.zenrindatacom.itsmodelivery,de,de,427194,100000,,,
 2027-01-01,net.zenrindatacom.itsmodelivery,de,de,427194,100000,,,
+2027-01-02,net.zenrindatacom.itsmodelivery,de,de,427316,100000,,,
 2026-10-09,net.zenrindatacom.itsmodelivery,fr,fr,416306,100000,,,
 2026-10-10,net.zenrindatacom.itsmodelivery,fr,fr,416306,100000,,,
 2026-10-11,net.zenrindatacom.itsmodelivery,fr,fr,416310,100000,,,
@@ -4640,6 +4696,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.zenrindatacom.itsmodelivery,fr,fr,426957,100000,,,
 2026-12-31,net.zenrindatacom.itsmodelivery,fr,fr,427194,100000,,,
 2027-01-01,net.zenrindatacom.itsmodelivery,fr,fr,427194,100000,,,
+2027-01-02,net.zenrindatacom.itsmodelivery,fr,fr,427316,100000,,,
 2026-10-09,net.zenrindatacom.itsmodelivery,gb,en,416306,100000,,,
 2026-10-10,net.zenrindatacom.itsmodelivery,gb,en,416306,100000,,,
 2026-10-11,net.zenrindatacom.itsmodelivery,gb,en,416310,100000,,,
@@ -4723,6 +4780,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.zenrindatacom.itsmodelivery,gb,en,427116,100000,,,
 2026-12-31,net.zenrindatacom.itsmodelivery,gb,en,427194,100000,,,
 2027-01-01,net.zenrindatacom.itsmodelivery,gb,en,427194,100000,,,
+2027-01-02,net.zenrindatacom.itsmodelivery,gb,en,427263,100000,,,
 2026-10-09,net.zenrindatacom.itsmodelivery,pl,pl,416306,100000,,,
 2026-10-10,net.zenrindatacom.itsmodelivery,pl,pl,416306,100000,,,
 2026-10-11,net.zenrindatacom.itsmodelivery,pl,pl,416310,100000,,,
@@ -4806,6 +4864,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.zenrindatacom.itsmodelivery,pl,pl,426957,100000,,,
 2026-12-31,net.zenrindatacom.itsmodelivery,pl,pl,427194,100000,,,
 2027-01-01,net.zenrindatacom.itsmodelivery,pl,pl,427194,100000,,,
+2027-01-02,net.zenrindatacom.itsmodelivery,pl,pl,427263,100000,,,
 2026-10-09,net.zenrindatacom.itsmodelivery,us,en,416306,100000,,,
 2026-10-10,net.zenrindatacom.itsmodelivery,us,en,416306,100000,,,
 2026-10-11,net.zenrindatacom.itsmodelivery,us,en,416310,100000,,,
@@ -4889,6 +4948,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,net.zenrindatacom.itsmodelivery,us,en,427116,100000,,,
 2026-12-31,net.zenrindatacom.itsmodelivery,us,en,427194,100000,,,
 2027-01-01,net.zenrindatacom.itsmodelivery,us,en,427194,100000,,,
+2027-01-02,net.zenrindatacom.itsmodelivery,us,en,427316,100000,,,
 2026-10-06,org.findmykids.app,br,pt,82880689,50000000,4.8076897,2058269,30189
 2026-10-07,org.findmykids.app,br,pt,82958346,50000000,4.808381,2058654,30194
 2026-10-08,org.findmykids.app,br,pt,82958346,50000000,4.8084135,2059153,30205
@@ -4975,6 +5035,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,org.findmykids.app,br,pt,83985294,50000000,4.81744,2088135,30798
 2026-12-31,org.findmykids.app,br,pt,84001786,50000000,,,
 2027-01-01,org.findmykids.app,br,pt,84013100,50000000,4.819038,2089141,30822
+2027-01-02,org.findmykids.app,br,pt,84014181,50000000,4.819719,2089405,30826
 2026-10-06,org.findmykids.app,de,de,82880689,50000000,4.224599,2058269,4994
 2026-10-07,org.findmykids.app,de,de,82958346,50000000,4.225994,2058654,4994
 2026-10-08,org.findmykids.app,de,de,82958346,50000000,4.2242217,2059168,4994
@@ -5061,6 +5122,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,org.findmykids.app,de,de,83985294,50000000,4.284553,2088135,5041
 2026-12-31,org.findmykids.app,de,de,84001786,50000000,4.284895,2088638,5042
 2027-01-01,org.findmykids.app,de,de,84013100,50000000,4.286329,2089144,5043
+2027-01-02,org.findmykids.app,de,de,84014181,50000000,4.2879004,2089405,5045
 2026-10-06,org.findmykids.app,fr,fr,82880689,50000000,4.5854516,2058269,12292
 2026-10-07,org.findmykids.app,fr,fr,82958346,50000000,4.5848885,2058654,12291
 2026-10-08,org.findmykids.app,fr,fr,82958346,50000000,4.5852876,2059153,12293
@@ -5147,6 +5209,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,org.findmykids.app,fr,fr,83985294,50000000,4.5785813,2088135,12442
 2026-12-31,org.findmykids.app,fr,fr,84001786,50000000,4.5794716,2088638,12446
 2027-01-01,org.findmykids.app,fr,fr,84013100,50000000,4.579234,2089142,12447
+2027-01-02,org.findmykids.app,fr,fr,84014181,50000000,4.5796947,2089405,12447
 2026-10-06,org.findmykids.app,gb,en,82880689,50000000,4.6155086,2058269,10505
 2026-10-07,org.findmykids.app,gb,en,82958346,50000000,4.6159215,2058654,10513
 2026-10-08,org.findmykids.app,gb,en,82958346,50000000,4.6156464,2059168,10520
@@ -5233,6 +5296,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,org.findmykids.app,gb,en,83985294,50000000,4.626506,2088136,10600
 2026-12-31,org.findmykids.app,gb,en,84001786,50000000,4.6272984,2088638,10600
 2027-01-01,org.findmykids.app,gb,en,84013100,50000000,4.628769,2089144,10600
+2027-01-02,org.findmykids.app,gb,en,84014181,50000000,4.6288095,2089382,10600
 2026-10-06,org.findmykids.app,pl,pl,82880689,50000000,4.7320185,2058269,18809
 2026-10-07,org.findmykids.app,pl,pl,82958346,50000000,4.732601,2058654,18811
 2026-10-08,org.findmykids.app,pl,pl,82958346,50000000,4.7325807,2059168,18814
@@ -5319,6 +5383,7 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,org.findmykids.app,pl,pl,83985294,50000000,4.728082,2088136,18985
 2026-12-31,org.findmykids.app,pl,pl,84001786,50000000,4.728732,2088638,18986
 2027-01-01,org.findmykids.app,pl,pl,84013100,50000000,4.7290883,2089142,18987
+2027-01-02,org.findmykids.app,pl,pl,84014181,50000000,4.7293677,2089405,18988
 2026-10-06,org.findmykids.app,us,en,82880689,50000000,4.633693,2058269,12985
 2026-10-07,org.findmykids.app,us,en,82958346,50000000,4.6334248,2058654,12985
 2026-10-08,org.findmykids.app,us,en,82958346,50000000,4.633679,2059168,12987
@@ -5405,3 +5470,4 @@ date,app_id,country,lang,realInstalls,minInstalls,score,ratings,reviews
 2026-12-30,org.findmykids.app,us,en,83985294,50000000,4.633143,2088135,13106
 2026-12-31,org.findmykids.app,us,en,84001786,50000000,4.6337523,2088679,13105
 2027-01-01,org.findmykids.app,us,en,84013100,50000000,4.635106,2089142,13108
+2027-01-02,org.findmykids.app,us,en,84014181,50000000,4.6354284,2089405,13110
